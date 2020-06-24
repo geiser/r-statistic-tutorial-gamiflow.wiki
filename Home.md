@@ -7,4 +7,4 @@ Seja bem-vindo ao tutorial de **análises estatistica** em R para pesquisas de g
 [![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://www.youtube.com/embed/cfwn_aJ2o7s)
 
 
-[![Watch the video](https://youtu.be/cfwn_aJ2o7s)](https://youtu.be/cfwn_aJ2o7s)
+[![Watch the video](https://img.youtube.com/vi/cfwn_aJ2o7s/hqdefault.jpg)](https://youtu.be/cfwn_aJ2o7s)
