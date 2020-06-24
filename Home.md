@@ -19,13 +19,22 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 ### Coleta dos dados brutos
 
-* Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-dfs.csv>
+* Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-dfs.csv>
 
 
 
-* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-fss.csv>
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
 
-* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
+
+* Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu [Google Forms](https://docs.google.com/forms/)
+  e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
 
 * Estabelecer a tabela com informação dos participantes no arquivo <../raw-data/participants.csv>
 
@@ -42,10 +51,78 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
   no qual os participantes foram atribuidos durante o experimento.
   Isso é indicar, se ele fez parte do grupo de intervenção (gamificado) ou controle (não gamificado).
 
+* Estabelecer a tabela com informação dos resultado da provinha durante o pré-teste no arquivo <../raw-data/pre-test.csv>
+
+  nome | email | ... | `nota` 
+  -----|-------|-----|----------
+  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 4.00
+  Jamila Weeks | jamila2003@gmail.com | ... | 8.50
+  Albert Silva | albert.silva@hotmail.com | ... | 3.20
+  Ellie-May Cervantes | eliane@yahoo.com | ... | 5.00
+  ... | ...| ...  | ... | ... 
+
+  Além de definir as informações que permitiram identificar os respondentes da provinha,
+  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
+  Para indicar as notas, você deve usar ponto "." como separador decimal.
+
+* Estabelecer a tabela com informação dos resultado da provinha durante o pós-teste no arquivo <../raw-data/pos-test.csv>
+
+  nome | email | ... | `nota` 
+  -----|-------|-----|----------
+  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 10.00
+  Jamila Weeks | jamila2003@gmail.com | ... | 9.50
+  Albert Silva | albert.silva@hotmail.com | ... | 5.20
+  Ellie-May Cervantes | eliane@yahoo.com | ... | 6.00
+  ... | ...| ...  | ... | ... 
+
+  Além de definir as informações que permitiram identificar os respondentes da provinha,
+  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pós-teste. 
+  Para indicar as notas, você deve usar ponto "." como separador decimal.
+
 ### Anonimização dos dados
 
+Para a anonimição dos dados, empregamos o pacote `digest`, enquanto os pacotes `readr` e `dplyr` serão utilizados respetivamente para leitura de arquivos CVS e manipulação de tabelas _data.frame_
+
+```r
+wants <- c('digest', 'readr', 'dplyr')           # definir pacotes necessários
+has <- wants %in% rownames(installed.packages()) # procurar pacote faltantes
+if (any(!has)) install.packages(wants[!has])     # instalar pacote faltante
+
+library(readr)      # carregar funçoes para leitura de arquivos CVS
+library(digest)     # carregar funçoes para anonimizar dados
+library(dplyr)      # carregar funçoes para manipular data.frames
+```
+
+Fazer leitura do arquivo CSV de participantes e sua distribuição entre cenários gamificados e não gamificados
+
+```r
+participants <- read_csv("raw-data/participants.csv")
+```
+
+Geração de identificadores únicos dos usuários baseado nos nomes dos participantes, coluna "nome" obtida pela variável ``participants$nome``
+
+```r
+participants[["UserID"]] <- sapply(participants$nome, FUN = function(x) {
+  digest(x, algo = "crc32")
+})
+```
+
+O algoritmo usado é "crc32", mas você pode trocar pelos algoritmos "md5", "sha1", "crc32", "sha256", "sha512", "xxhash32", "xxhash64", "murmur32" ou "spookyhash".
+As seguintes linhas efetuam a geração de identificadores únicos dos usuários na columna ``UserID`` com base na variável ``participants$email``.
+
+```r
+participants[["UserID"]] <- sapply(participants$email, FUN = function(x) { # anonimizando por email
+  digest(x, algo = "crc32")
+})
+```
+Uma vez gerados os identificadores únicos, podemos salvar os dados da distribuição dos participantes por cenário (não gamificado e gamificado) no arquivo <../data/participants.csv>. Apenas as columnas de identificador de usuário (``UserID``) e cenário (``cenario``) são relevantes.
+
+```r
+write_csv(participants[,c("UserID","cenario")], "data/participants.csv") # escrevendo resultados anonimizados
+```
 
 ### Removendo respostas descuidadas
+
 
 ## 2da Etapa: Realizando os testes de hipóteses para a média
 
