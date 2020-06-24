@@ -19,6 +19,17 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 ### Coleta dos dados brutos
 
+* Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-dfs.csv>
+
+
+
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+* Estabelecer ou definir as tabelas com informação dos participantes no arquivo com o nome <../raw-data/participants.csv>
+
+
 
 ### Anonimização dos dados
 
