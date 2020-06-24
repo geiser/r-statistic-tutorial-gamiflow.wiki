@@ -2,7 +2,7 @@
 
 Seja bem-vindo ao tutorial de **análises estatistica** em R para pesquisas de gamificação na educação com o framework **Gamiflow** 
 
-Prévio a seguir com o tutorial, você deve ter alguma familiaridade básica com R e conceitos básicos de estatística, recomendamos assistir o material seguinte .
+Prévio a seguir com o tutorial, você deve ter alguma familiaridade básica com R, assim recomendamos assistir o [material de apoio](material-apoio).
 
 ## Tratamento prévio dos dados
 
