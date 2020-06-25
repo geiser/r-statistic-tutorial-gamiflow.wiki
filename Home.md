@@ -185,7 +185,7 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 ### Pré-requisitos: Dados anonimizados e sem respostas descuidadas
 
-* Tabela das respostas do questionario de predisposição ao fluxo (DFS) na pasta "data" do projeto com o nome <../data/dfs.csv>
+* Respostas do questionario de predisposição (DFS) na pasta "data" do projeto com o nome <../data/dfs.csv>
 
   `UserID` | `cenario` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 | ... 
   ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----
@@ -195,10 +195,47 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
   500813fb | não gamificado | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 | ...
   ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
 
+  Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `cenario` indicam se o participante fez parte do cenário `gamificado` ou `não gamificado` durante o experimento 
+  * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
+  * Os valores da coluna `dimensao1` apresentam a predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse
+  * Os valores da coluna `dimensao2` apresentam a predisposição para perceber _fusão ação e atenção_ na atividade de interesse
+  * Os valores da coluna `dimensao3` apresentam a predisposição para perceber _objetivos claros_ na atividade de interesse
+  * Os valores da coluna `dimensao4` apresentam a predisposição para perceber _feedback_ na atividade de interesse
+  * Os valores da coluna `dimensao5` apresentam a predisposição para perceber _concentração_ na atividade de interesse
+  * Os valores da coluna `dimensao6` apresentam a predisposição para perceber _controle_ na atividade de interesse
+  * Os valores da coluna `dimensao7` apresentam a predisposição para perceber _perda autoconsciência_ na atividade de interesse
+  * Os valores da coluna `dimensao8` apresentam a predisposição para perceber _transformação do tempo_ na atividade de interesse
+  * Os valores da coluna `dimensao9` apresentam a predisposição para perceber _experiência autotélica_ na atividade de interesse
 
-* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+* Respostas do questionario de experiência de fluxo (FSS) na pasta "data" do projeto com o nome <../data/fss.csv>
 
+  `UserID` | `cenario` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 | ... 
+  ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----
+  c0ec43e5 | gamificado | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00 | ...
+  edc27f35 | gamificado | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00 | ...
+  8d9eca7e | não gamificado | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33 | ...
+  500813fb | não gamificado | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 | ...
+  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+
+  Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `cenario` indicam se o participante fez parte do cenário `gamificado` ou `não gamificado` durante o experimento 
+  * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
+  * Os valores da coluna `dimensao1` apresentam a informação de como os participantes perceberam _balanço de desafio/habilidade_ na atividade de interesse
+  * Os valores da coluna `dimensao2` apresentam a informação de como os participantes perceberam a _fusão ação e atenção_ na atividade de interesse
+  * Os valores da coluna `dimensao3` apresentam a informação de como os participantes perceberam os _objetivos claros_ na atividade de interesse
+  * Os valores da coluna `dimensao4` apresentam a informação de como os participantes perceberam o _feedback_ na atividade de interesse
+  * Os valores da coluna `dimensao5` apresentam a informação de como os participantes perceberam a _concentração_ na atividade de interesse
+  * Os valores da coluna `dimensao6` apresentam a informação de como os participantes perceberam o _controle_ na atividade de interesse
+  * Os valores da coluna `dimensao7` apresentam a informação de como os participantes perceberam a _perda autoconsciência_ na atividade de interesse
+  * Os valores da coluna `dimensao8` apresentam a informação de como os participantes perceberam a _transformação do tempo_ na atividade de interesse
+  * Os valores da coluna `dimensao9` apresentam a informação de como os participantes perceberam a _experiência autotélica_ na atividade de interesse
 
 
 * Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
