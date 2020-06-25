@@ -489,6 +489,17 @@ Nesse casso, os gráficos são gerados um a um de acordo a lista ``list(...)`` e
 
 #### Escolha do teste estatístico
 
+De acordo com as características das variáveis dependentes e independêntes, o teste de hipóteses para a média pode ser efeituado mediante o t-test (parâmetrico) ou wilcoxon teste.
+
+Para a execução do teste paramêtrico t-test, as seguintes premissas devem ser satisfeitas:
+- Independência das observações: cada sujeito deve pertencer apenas a um grupo.
+- Não outliers: remover dados que apresentam diferenças drasticamente diferentes de todos os outros em cada grupo.
+- Normalidade: os dados de cada grupo devem apresentar uma distribuíção aproximadamente normal.
+- Homogeneidade: a variação da variável dependente em cada grupo deve ser igual em cada grupo.
+  Se está premissa não é satisfeita podemos executar o _Weltch t-test_, uma a variante do _Student t-test_
+
+
+
 #### Realização do teste estatístico
 
 #### Escrevendo o relatório
