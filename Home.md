@@ -323,7 +323,32 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 ### Como é feito usando o pacote rstatix
 
-#### Realizando estatística descritiva
+Para efetuar os testes de hipóteses estatísticos com média dos dados, empregamos o pacote `rstatix`, enquanto os pacotes `readr`, `dplyr` e `plotly` serão utilizados respetivamente para leitura de arquivos CSV, manipulação de tabelas e geração de gráficas estatísticas.
+
+```r
+wants <- c('plotly','dplyr','rstatix','readr')   # pacotes necessários
+has <- wants %in% rownames(installed.packages()) # procurar pacotes faltantes
+if (any(!has)) install.packages(wants[!has])     # instalar pacotes faltantes
+options(scipen = 999)                            # especificar tamanho de decimais
+
+library(plotly)   # carregar funções de efetuar gráficas estatísticas
+library(readr)    # carregar funções de leitura de arquivos CSV
+library(dplyr)    # carregar funções de manipulação de tabelas
+library(rstatix)  # carregar funções de testes de hipótese estatísticos
+```
+
+Fazer leitura dos dados da experiência de fluxo (FSS) e a distribuição dos participantes entre cenários gamificados e não gamificados.
+Os dados serão combinados mediante a função `merge()` pela coluna `UserID`.
+
+```r
+fss <- read_csv("data/fss.csv")
+participants <- read_csv("data/participants.csv")
+dat <- merge(participants, fss, by="UserID")
+```
+
+#### Realizando a estatística descritiva dos dados
+
+
 
 #### Visualização dos dados
 
@@ -333,4 +358,4 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 #### Escrevendo o relatório
 
-#### Scripts para os testes de hipóteses
+### Scripts para os testes de hipóteses
