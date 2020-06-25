@@ -14,7 +14,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
     * [Como é feito usando o pacote careless](#como-é-feito-usando-o-pacote-careless)
     * [Exemplificando a remoção de respostas descuidadas no FSS](#exemplificando-a-remoção-de-respostas-descuidadas-no-fss)
 * [2da Etapa: Realizando os testes de hipóteses para a média](#2da-etapa-realizando-os-testes-de-hipóteses-para-a-média)
-  * [Pré-requisitos: Dados anonimizados e sem respostas descuidadas](#pré-requisito-dados-anonimizados-e-sem-respostas-descuidadas)
+  * [Pré-requisitos: Dados anonimizados e sem respostas descuidadas](#pré-requisitos-dados-anonimizados-e-sem-respostas-descuidadas)
   * [Como é feito usando o pacote rstatix](#como-é-feito-usando-o-pacote-rstatix)
     * [Realizando estatística descritiva](#coleta-dos-dados-brutos)
     * [Visualização dos dados](#visualização-dos-dados)
@@ -24,6 +24,17 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
   * [Scripts e pré-requisitos para os testes de hipóteses](#scripts-e-pré-requisitos-para-os-testes-de-hipóteses)
 
 ## 1ra Etapa: Tratamento prévio dos dados
+
+Está primeira etapa do análises estátisco é necessária para identificar e remover dados sensíveis da coleta de dados durante seu estudo empírico.
+Por dados sensíveis, nos referimos aos dados indicados no art. 5º, inciso I, da "Lei Geral de Proteção de Dados Pessoais" (LGPD ou LGPDP), Lei nº 13.709/2018. Dados conceituados como dados pessoais como: "informação relacionada a pessoa natural identificada ou identificável".
+Ou seja, aqueles dados como email, nome, que podem levar a identificação de uma pessoa, esses dados devem ser considerados e tratados como dados sensíveis.
+
+Além disso, nesta etapa também serão removidos as respostas descuidadas dos participantes (**careless responses**), respostas de participantes desmotivados, no qual os respondentes não prestam atenção aos itens ou as instruções do questionario.
+
+Esse tratamento prévio dos dados pode ser feito em R ou também utilizando qualquer programa de planilha eletrônica (excel, spreadsheet).
+Simplesmente preste atenção ao processo detalhado aqui.
+O resultado esperado de toda esta primeira etapa deve ser o conjunto de tabelas indicadas na segunda etapa como:
+ * [Pré-requisitos: Dados anonimizados e sem respostas descuidadas](#pré-requisitos-dados-anonimizados-e-sem-respostas-descuidadas)
 
 ### Coleta dos dados brutos
 
@@ -88,8 +99,6 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
   Para indicar as notas, você deve usar ponto "." como separador decimal.
 
 ### Anonimização dos dados
-
-
 
 #### Como é feito usando o pacote digest
 
@@ -166,9 +175,9 @@ Os dados não sensíveis do FSS são considerados:
  - as colunas que iniciam com o termo ``dimensao`` (``dimensao1`` ... ``dimensao9``) referidas os valores das dimensões no questionario FSS
  - as colunas que iniciam com o termo ``Q`` (``Q1`` ... ``Q36``) referidas as respostas a cada item do questionario FSS
  
-O script [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta a anonimização de todos os dados dos questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
+O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregando os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
 
-> Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
+> Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção, acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
 
 ### Removendo respostas descuidadas
 
