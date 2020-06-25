@@ -5,17 +5,23 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 **Conteúdo**
 * [1ra Etapa: Tratamento prévio dos dados](#1ra-etapa-tratamento-prévio-dos-dados)
-  * [Coleta dos dados brutos](#coleta-dos-dados-brutos)
-  * [Anonimização dos dados](#anonimização-dos-dados)
+   * [Anonimização dos dados](#anonimização-dos-dados)
+    * [Pré-requisitos: Coleta dos dados brutos](#pré-requisito-coleta-dos-dados-brutos)
     * [Como é feito usando o pacote digest](#como-é-feito-usando-o-pacote-digest)
     * [Exemplificando a anonimização com respostas do FSS](#exemplificando-a-anonimização-com-respostas-do-fss)
   * [Removendo respostas descuidadas](#removendo-respostas-descuidadas)
+    * [Pré-requisitos: Dados anonimizados](#pré-requisito-dados-anonimizados)
+    * [Como é feito usando o pacote careless](#como-é-feito-usando-o-pacote-careless)
+    * [Exemplificando a remoção de respostas descuidadas no FSS](#exemplificando-a-remoção-de-respostas-descuidadas-no-fss)
 * [2da Etapa: Realizando os testes de hipóteses para a média](#2da-etapa-realizando-os-testes-de-hipóteses-para-a-média)
-  * [Realizando estatística descritiva](#coleta-dos-dados-brutos)
-  * [Visualização dos dados](#visualização-dos-dados)
-  * [Escolha do teste estatístico](#anonimização-dos-dados)
-  * [Realização do teste estatístico](#removendo-respostas-descuidadas)
-  * [Escrevendo o relatório](#removendo-respostas-descuidadas)
+  * [Pré-requisitos: Dados anonimizados e sem respostas descuidadas](#pré-requisito-dados-anonimizados-e-sem-respostas-descuidadas)
+  * [Como é feito usando o pacote rstatix](#como-é-feito-usando-o-pacote-rstatix)
+    * [Realizando estatística descritiva](#coleta-dos-dados-brutos)
+    * [Visualização dos dados](#visualização-dos-dados)
+    * [Escolha do teste estatístico](#anonimização-dos-dados)
+    * [Realização do teste estatístico](#removendo-respostas-descuidadas)
+    * [Escrevendo o relatório](#removendo-respostas-descuidadas)
+  * [Scripts e pré-requisitos para os testes de hipóteses](#scripts-e-pré-requisitos-para-os-testes-de-hipóteses)
 
 ## 1ra Etapa: Tratamento prévio dos dados
 
@@ -83,6 +89,8 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 ### Anonimização dos dados
 
+
+
 #### Como é feito usando o pacote digest
 
 Para a anonimição dos dados, empregamos o pacote `digest`, enquanto os pacotes `readr` e `dplyr` serão utilizados respetivamente para leitura de arquivos CVS e manipulação de tabelas _data.frame_
@@ -143,11 +151,24 @@ Essa especificação é feita mediante o parâmetro ``by`` - no exemplo decidimo
 fss <- merge(participants, pre_fss, by='email')
 ```
 
-Finalmente, salvamos os dados do questionario FSS anonimizado - dados não sensíveis - na pasta "data" no arquivo <../raw-data/survey-fss.csv>
+Finalmente, salvamos os dados do FSS anonimizado - apenas dados não sensíveis - na pasta "data" no arquivo <../data/survey-fss.csv>
 
 ```r
+dfs <- select(dfs, starts_with("UserID"), starts_with("cenario")
+              , starts_with("media"), starts_with("dimensao"), starts_with("Q"))
 write_csv(fss, "data/survey-fss.csv")
 ```
+
+Os dados não sensíveis do FSS são considerados:
+ - a coluna ``UserID`` com o identificador único do usuário 
+ - a coluna ``cenário`` no qual é indicado se o participante fez parte do cenário "gamificao" ou "não gamificado"
+ - a coluna ``media`` que apresenta a média da experiência de fluxo
+ - as colunas que iniciam com o termo ``dimensao`` (``dimensao1`` ... ``dimensao9``) referidas os valores das dimensões no questionario FSS
+ - as colunas que iniciam com o termo ``Q`` (``Q1`` ... ``Q36``) referidas as respostas a cada item do questionario FSS
+ 
+O script [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta a anonimização de todos os dados dos questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
+
+> Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
 
 ### Removendo respostas descuidadas
 
