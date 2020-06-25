@@ -7,6 +7,8 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 * [1ra Etapa: Tratamento prévio dos dados](#1ra-etapa-tratamento-prévio-dos-dados)
   * [Coleta dos dados brutos](#coleta-dos-dados-brutos)
   * [Anonimização dos dados](#anonimização-dos-dados)
+    * [Como é feito usando o pacote digest](#como-é-feito-usando-o-pacote-digest)
+    * [Exemplificando a anonimização com respostas do FSS](#exemplificando-a-anonimização-com-respostas-do-fss)
   * [Removendo respostas descuidadas](#removendo-respostas-descuidadas)
 * [2da Etapa: Realizando os testes de hipóteses para a média](#2da-etapa-realizando-os-testes-de-hipóteses-para-a-média)
   * [Realizando estatística descritiva](#coleta-dos-dados-brutos)
@@ -81,6 +83,8 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 ### Anonimização dos dados
 
+#### Como é feito usando o pacote digest
+
 Para a anonimição dos dados, empregamos o pacote `digest`, enquanto os pacotes `readr` e `dplyr` serão utilizados respetivamente para leitura de arquivos CVS e manipulação de tabelas _data.frame_
 
 ```r
@@ -111,14 +115,38 @@ O algoritmo usado é "crc32", mas você pode trocar pelos algoritmos "md5", "sha
 As seguintes linhas efetuam a geração de identificadores únicos dos usuários na columna ``UserID`` com base na variável ``participants$email``.
 
 ```r
-participants[["UserID"]] <- sapply(participants$email, FUN = function(x) { # anonimizando por email
+participants[["UserID"]] <- sapply(participants$email, FUN = function(x) { 
   digest(x, algo = "crc32")
 })
 ```
 Uma vez gerados os identificadores únicos, podemos salvar os dados da distribuição dos participantes por cenário (não gamificado e gamificado) no arquivo <../data/participants.csv>. Apenas as columnas de identificador de usuário (``UserID``) e cenário (``cenario``) são relevantes.
 
 ```r
-write_csv(participants[,c("UserID","cenario")], "data/participants.csv") # escrevendo resultados anonimizados
+write_csv(participants[,c("UserID","cenario")], "data/participants.csv")
+```
+
+#### Exemplificando a anonimização com respostas do FSS
+
+Primeiro fazemos a leitura do arquivo CSV com as respostas coletadas no questionario da experiência de fluxo (FSS)
+
+```r
+pre_fss <- read_csv("raw-data/survey-0-fss.csv")
+```
+
+Depois de:
+ - obtida a tabela com as respostas coletadas no questionario FSS na variável ``pre_fss`` e
+ - anonimizada a tabela participantes na variável ``participants`` como indicado na [subseção anterior](#como-é-feito-usando-o-pacote-digest),
+O seguinte passo é combinar as duas tabelas usando como especificação colunas de combinação presentes em ambas tabelas.
+Essa especificação é feita mediante o parâmetro ``by`` - no exemplo decidimos utilizar o email como coluna de combinação.
+
+```r
+fss <- merge(participants, pre_fss, by='email')
+```
+
+Finalmente, salvamos os dados do questionario FSS anonimizado - dados não sensíveis - na pasta "data" no arquivo <../raw-data/survey-fss.csv>
+
+```r
+write_csv(fss, "data/survey-fss.csv")
 ```
 
 ### Removendo respostas descuidadas
