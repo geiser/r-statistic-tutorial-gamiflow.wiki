@@ -21,7 +21,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
     * [Escolha do teste estatístico](#anonimização-dos-dados)
     * [Realização do teste estatístico](#removendo-respostas-descuidadas)
     * [Escrevendo o relatório](#removendo-respostas-descuidadas)
-  * [Scripts e pré-requisitos para os testes de hipóteses](#scripts-e-pré-requisitos-para-os-testes-de-hipóteses)
+  * [Scripts para os testes de hipóteses](#scripts-para-os-testes-de-hipóteses)
 
 ## 1ra Etapa: Tratamento prévio dos dados
 
@@ -163,14 +163,12 @@ fss <- merge(participants, pre_fss, by='email')
 Finalmente, salvamos os dados do FSS anonimizado - apenas dados não sensíveis - na pasta "data" no arquivo <../data/survey-fss.csv>
 
 ```r
-dfs <- select(dfs, starts_with("UserID"), starts_with("cenario")
-              , starts_with("media"), starts_with("dimensao"), starts_with("Q"))
+dfs <- select(dfs, starts_with("UserID"), starts_with("media"), starts_with("dimensao"), starts_with("Q"))
 write_csv(fss, "data/survey-fss.csv")
 ```
 
 Os dados não sensíveis do FSS são considerados:
  - a coluna ``UserID`` com o identificador único do usuário 
- - a coluna ``cenário`` no qual é indicado se o participante fez parte do cenário "gamificao" ou "não gamificado"
  - a coluna ``media`` que apresenta a média da experiência de fluxo
  - as colunas que iniciam com o termo ``dimensao`` (``dimensao1`` ... ``dimensao9``) referidas os valores das dimensões no questionario FSS
  - as colunas que iniciam com o termo ``Q`` (``Q1`` ... ``Q36``) referidas as respostas a cada item do questionario FSS
@@ -187,19 +185,32 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 * Respostas do questionario de predisposição (DFS) na pasta "data" do projeto com o nome <../data/dfs.csv>
 
-  `UserID` | `cenario` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 | ... 
-  ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----
-  c0ec43e5 | gamificado | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00 | ...
-  edc27f35 | gamificado | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00 | ...
-  8d9eca7e | não gamificado | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33 | ...
-  500813fb | não gamificado | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 | ...
-  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+  `UserID` | `cenario`  
+  ---------|-----------
+  c0ec43e5 | gamificado 
+  edc27f35 | gamificado 
+  8d9eca7e | não gamificado 
+  500813fb | não gamificado
+  ... | ... 
+
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `cenario` indicam se o participante fez parte do cenário `gamificado` ou `não gamificado` durante o experimento 
+
+* Tabela de predisposição ao fluxo (DFS) na pasta "data" do projeto com o nome <../data/dfs.csv>
+
+  `UserID` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9  
+  ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|----------
+  c0ec43e5 | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00 
+  edc27f35 | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00 
+  8d9eca7e | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33 
+  500813fb | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 
+  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... 
 
   Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `cenario` indicam se o participante fez parte do cenário `gamificado` ou `não gamificado` durante o experimento 
   * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
   * Os valores da coluna `dimensao1` apresentam a predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse
   * Os valores da coluna `dimensao2` apresentam a predisposição para perceber _fusão ação e atenção_ na atividade de interesse
@@ -211,21 +222,20 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
   * Os valores da coluna `dimensao8` apresentam a predisposição para perceber _transformação do tempo_ na atividade de interesse
   * Os valores da coluna `dimensao9` apresentam a predisposição para perceber _experiência autotélica_ na atividade de interesse
 
-* Respostas do questionario de experiência de fluxo (FSS) na pasta "data" do projeto com o nome <../data/fss.csv>
+* Tabela da experiência de fluxo (FSS) na pasta "data" do projeto com o nome <../data/fss.csv>
 
-  `UserID` | `cenario` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 | ... 
-  ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----
-  c0ec43e5 | gamificado | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00 | ...
-  edc27f35 | gamificado | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00 | ...
-  8d9eca7e | não gamificado | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33 | ...
-  500813fb | não gamificado | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 | ...
-  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+  `UserID` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 
+  ---------|------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------
+  c0ec43e5 | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00
+  edc27f35 | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00
+  8d9eca7e | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33
+  500813fb | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20
+  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... 
 
   Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `cenario` indicam se o participante fez parte do cenário `gamificado` ou `não gamificado` durante o experimento 
   * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
   * Os valores da coluna `dimensao1` apresentam a informação de como os participantes perceberam _balanço de desafio/habilidade_ na atividade de interesse
   * Os valores da coluna `dimensao2` apresentam a informação de como os participantes perceberam a _fusão ação e atenção_ na atividade de interesse
@@ -237,68 +247,90 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
   * Os valores da coluna `dimensao8` apresentam a informação de como os participantes perceberam a _transformação do tempo_ na atividade de interesse
   * Os valores da coluna `dimensao9` apresentam a informação de como os participantes perceberam a _experiência autotélica_ na atividade de interesse
 
+* Tabela de perfil de jogador (QPJ-Br) na pasta "data" do projeto com o nome <../data/qpj.csv>
 
-* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+  `UserID` | realizacao | social | imersao
+  ---------|------------|--------|---------
+  c0ec43e5 | 3.25 | 4.25 | 3.75 
+  edc27f35 | 2.35 | 1.20 | 2.25 
+  8d9eca7e | 4.33 | 4.00 | 1.25 
+  500813fb | 2.00 | 1.25 | 1.33 
+  ... | ... | ... | ... 
 
+  Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2`
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
 
+  Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
+  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
+  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
+  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
+  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
+  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
+  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
+  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
+  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
+  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
+  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
+  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
+  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
+  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
+  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
-* Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu [Google Forms](https://docs.google.com/forms/)
-  e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+* Tabela com informação dos resultado da provinha durante o pré-teste no arquivo <../data/pre-test.csv>
 
+  UserID | `nota` 
+  -------|-------
+  c0ec43e5 | 2.50 
+  edc27f35 | 1.00 
+  8d9eca7e | 5.30 
+  500813fb | 7.20 
+  ... | ... 
+  
+  Para indicar as notas da provinha de conhecimento no pré-teste usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pré-teste na provinha de conhecimento.
 
+* Tabela com informação dos resultado da provinha durante o pós-teste no arquivo <../data/pos-test.csv>
 
-* Estabelecer a tabela com informação dos participantes no arquivo <../data/participants.csv>
-
-  nome | email | ... | `cenario` 
-  -----|-------|-----|----------
-  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | gamificado
-  Jamila Weeks | jamila2003@gmail.com | ... | não gamificado
-  Albert Silva | albert.silva@hotmail.com | ... | gamificado
-  Ellie-May Cervantes | eliane@yahoo.com | ... | não gamificado
-  ... | ...| ...  | ... | ... 
-
-  Além de definir as informações que permitiram identificar os respondentes dos questionários,
-  o mais importante aqui é definir adequadamente a informação do **cenario** (gamificado ou não gamificado)
-  no qual os participantes foram atribuidos durante o experimento.
-  Isso é indicar, se ele fez parte do grupo de intervenção (gamificado) ou controle (não gamificado).
-
-* Estabelecer a tabela com informação dos resultado da provinha durante o pré-teste no arquivo <../raw-data/pre-test.csv>
-
-  nome | email | ... | `nota` 
-  -----|-------|-----|----------
-  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 4.00
-  Jamila Weeks | jamila2003@gmail.com | ... | 8.50
-  Albert Silva | albert.silva@hotmail.com | ... | 3.20
-  Ellie-May Cervantes | eliane@yahoo.com | ... | 5.00
-  ... | ...| ...  | ... | ... 
-
-  Além de definir as informações que permitiram identificar os respondentes da provinha,
-  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
-  Para indicar as notas, você deve usar ponto "." como separador decimal.
-
-* Estabelecer a tabela com informação dos resultado da provinha durante o pós-teste no arquivo <../raw-data/pos-test.csv>
-
-  nome | email | ... | `nota` 
-  -----|-------|-----|----------
-  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 10.00
-  Jamila Weeks | jamila2003@gmail.com | ... | 9.50
-  Albert Silva | albert.silva@hotmail.com | ... | 5.20
-  Ellie-May Cervantes | eliane@yahoo.com | ... | 6.00
-  ... | ...| ...  | ... | ... 
-
-  Além de definir as informações que permitiram identificar os respondentes da provinha,
-  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pós-teste. 
-  Para indicar as notas, você deve usar ponto "." como separador decimal.
+  UserID | `nota` 
+  -------|-------
+  c0ec43e5 | 2.50 
+  edc27f35 | 1.00 
+  8d9eca7e | 5.30 
+  500813fb | 7.20 
+  ... | ... 
+  
+  Para indicar as notas da provinha de conhecimento no pós-teste usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pós-teste na provinha de conhecimento.
 
 ### Como é feito usando o pacote rstatix
 
-### Realizando estatística descritiva
+#### Realizando estatística descritiva
 
-### Visualização dos dados
+#### Visualização dos dados
 
-### Escolha do teste estatístico
+#### Escolha do teste estatístico
 
-### Realização do teste estatístico
+#### Realização do teste estatístico
 
-### Escrevendo o relatório
+#### Escrevendo o relatório
 
+#### Scripts para os testes de hipóteses
