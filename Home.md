@@ -185,6 +185,74 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 ### Pré-requisitos: Dados anonimizados e sem respostas descuidadas
 
+* Tabela das respostas do questionario de predisposição ao fluxo (DFS) na pasta "data" do projeto com o nome <../data/dfs.csv>
+
+  `UserID` | `cenario` | media | dimensao1 | dimensao2 | dimensao3 | dimensao4 | dimensao5 | dimensao6 | dimensao7 | dimensao8 | dimensao9 | ... 
+  ---------|-----------|-------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----
+  c0ec43e5 | gamificado | 3.25 | 4.25 | 3.75 | 4.50 | 5.00 | 1.25 | 4.25 | 4.00 | 1.25 | 4.00 | ...
+  edc27f35 | gamificado | 2.50 | 2.20 | 2.25 | 3.25 | 2.35 | 1.20 | 2.25 | 2.50 | 3.25 | 4.00 | ...
+  8d9eca7e | não gamificado | 4.33 | 4.00 | 1.25 | 2.25 | 5.00 | 4.20 | 3.25 | 4.20 | 3.25 | 4.33 | ...
+  500813fb | não gamificado | 1.25 | 1.20 | 1.25 | 4.00 | 2.00 | 1.25 | 1.33 | 2.00 | 1.25 | 1.20 | ...
+  ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
+
+  
+
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
+
+* Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
+
+* Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu [Google Forms](https://docs.google.com/forms/)
+  e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+
+
+
+* Estabelecer a tabela com informação dos participantes no arquivo <../data/participants.csv>
+
+  nome | email | ... | `cenario` 
+  -----|-------|-----|----------
+  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | gamificado
+  Jamila Weeks | jamila2003@gmail.com | ... | não gamificado
+  Albert Silva | albert.silva@hotmail.com | ... | gamificado
+  Ellie-May Cervantes | eliane@yahoo.com | ... | não gamificado
+  ... | ...| ...  | ... | ... 
+
+  Além de definir as informações que permitiram identificar os respondentes dos questionários,
+  o mais importante aqui é definir adequadamente a informação do **cenario** (gamificado ou não gamificado)
+  no qual os participantes foram atribuidos durante o experimento.
+  Isso é indicar, se ele fez parte do grupo de intervenção (gamificado) ou controle (não gamificado).
+
+* Estabelecer a tabela com informação dos resultado da provinha durante o pré-teste no arquivo <../raw-data/pre-test.csv>
+
+  nome | email | ... | `nota` 
+  -----|-------|-----|----------
+  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 4.00
+  Jamila Weeks | jamila2003@gmail.com | ... | 8.50
+  Albert Silva | albert.silva@hotmail.com | ... | 3.20
+  Ellie-May Cervantes | eliane@yahoo.com | ... | 5.00
+  ... | ...| ...  | ... | ... 
+
+  Além de definir as informações que permitiram identificar os respondentes da provinha,
+  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
+  Para indicar as notas, você deve usar ponto "." como separador decimal.
+
+* Estabelecer a tabela com informação dos resultado da provinha durante o pós-teste no arquivo <../raw-data/pos-test.csv>
+
+  nome | email | ... | `nota` 
+  -----|-------|-----|----------
+  Sia Wainwright | sia_wainwirght1992@gmail.com | ... | 10.00
+  Jamila Weeks | jamila2003@gmail.com | ... | 9.50
+  Albert Silva | albert.silva@hotmail.com | ... | 5.20
+  Ellie-May Cervantes | eliane@yahoo.com | ... | 6.00
+  ... | ...| ...  | ... | ... 
+
+  Além de definir as informações que permitiram identificar os respondentes da provinha,
+  o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pós-teste. 
+  Para indicar as notas, você deve usar ponto "." como separador decimal.
+
 ### Como é feito usando o pacote rstatix
 
 ### Realizando estatística descritiva
