@@ -429,6 +429,7 @@ O resultado do commando é a tabela ``summary`` com os valores
 </pre>
 
 Finalmente, salvar as análises da estatística descritiva nos arquivos ``frequency.csv`` e ``summary.csv``
+na pasta do projeto "../report/h1-experiencia-fluxo/"
 
 ```r
 write_csv(frequency, 'report/h1-experiencia-fluxo/frequency.csv')
@@ -436,6 +437,55 @@ write_csv(summary, 'report/h1-experiencia-fluxo/summary.csv')
 ```
 
 #### Visualização dos dados
+
+Para visualização dos dados, empregamos a função ``plot_ly()`` com os seguintes parâmetros:
+- **data** para indicar a tabela com os dados `dat`
+- **type** para indicar o tipo de gráfico - neste caso a "box" plot
+- **boxpoints** para indicar que "all" (todos) os dados pontos serão visualizados
+- **jitter** para indicar a distância de separação entre os pontos e o box plot
+- **x** para indicar a variável ``cenario`` como variável de interesse a ser usada como eixo das abcissas - eixo horizontal
+- **y** para indicar a variável ``media`` como variável de interesse a ser usada como eixo das ordenadas - eixo vertical
+- **color** para indicar a variável ``cenario`` como variável de agrupamento para gerar diferentes cores
+- **text** para indicar a variável ``UserID`` como etiqueta em cada ponto
+
+```r
+p <- plot_ly(data=dat, type = "box", boxpoints = "all", jitter = 0.3
+             , x=~cenario, y=~media, color=~cenario, text=~UserID)
+p <- layout(p, yaxis = list(title="média do fluxo"), showlegend = F)
+print(p)
+```
+
+A função ``layout()`` é usada para mudar o título usado no eixo das ordenadas com o valor "média do fluxo" e ocultar as legendas.
+Finalmente imprimimos o gráfico mediante a função ``print(p)`` na aba **Viewer** conforme a tela mostrada a seguir.
+Nesta aba, você pode exportar o gráfico para formato ``.html`` ou ``.png`` para escrever seu relatorio.
+
+![imagem](url)
+
+Para maior informação da função ``plot_ly()`` e como gerar outros gráficos estatisticos em R, você pode consultar o tutorial do plotly no website: [https://plotly.com/r/](https://plotly.com/r/)
+
+O seguinte conjunto de instruções, faz a geração de gráficos iterativamente para todas as variáveis observadas no questionario da experiência de fluxo (FSS).
+
+```r
+for (param in list(list("dimensao1", "balanço desafio/habilidade")
+                   , list("dimensao2", "fusão ação e atenção")
+                   , list("dimensao3", "objetivos claros")
+                   , list("dimensao4", "feedback")
+                   , list("dimensao5", "concentração")
+                   , list("dimensao6", "controle")
+                   , list("dimensao7", "perda autoconsciência")
+                   , list("dimensao8", "transformação do tempo")
+                   , list("dimensao9", "experiência autotélica")
+                   , list("media", "média do fluxo"))) {
+  p <- plot_ly(data=dat, type = "box", boxpoints = "all", jitter = 0.3
+               , x=~cenario, y=as.formula(paste0("~", param[[1]])), color=~cenario, text=~UserID)
+  p <- layout(p, yaxis = list(title=param[[2]]), showlegend = F)
+  print(p)
+  
+  readline(prompt=paste0("Current graph: ",param[[1]]," >> Press [enter] to continue"))
+}
+```
+
+Nesse casso, os gráficos são gerados um a um de acordo a lista ``list(...)`` e depois da geração é solicitado ao usuário a pulsar a tecla [enter]  na consola do R-studio.
 
 #### Escolha do teste estatístico
 
