@@ -331,10 +331,10 @@ has <- wants %in% rownames(installed.packages()) # procurar pacotes faltantes
 if (any(!has)) install.packages(wants[!has])     # instalar pacotes faltantes
 options(scipen = 999)                            # especificar tamanho de decimais
 
-library(plotly)   # carregar funções de efetuar gráficas estatísticas
-library(readr)    # carregar funções de leitura de arquivos CSV
-library(dplyr)    # carregar funções de manipulação de tabelas
-library(rstatix)  # carregar funções de testes de hipótese estatísticos
+library(plotly)   # carregar funções para efetuar gráficas estatísticas
+library(readr)    # carregar funções para leitura de arquivos CSV
+library(dplyr)    # carregar funções para manipulação de tabelas
+library(rstatix)  # carregar funções para testes de hipótese estatísticos
 ```
 
 Fazer leitura dos dados da experiência de fluxo (FSS) e a distribuição dos participantes entre cenários gamificados e não gamificados.
@@ -346,9 +346,94 @@ participants <- read_csv("data/participants.csv")
 dat <- merge(participants, fss, by="UserID")
 ```
 
+Codificar os dados da coluna `cenario` como um vetor de _tipo enumerado_ conhecido como fatores
+
+```r
+dat$cenario <- factor(dat$cenario)
+```
+
+Agora já temos os dados prontos na tabela `dat` para efetuar os testes de hipóteses, e podemos visualizar eles mediante o commando
+
+```r
+View(dat)
+```
+
 #### Realizando a estatística descritiva dos dados
 
+Para determinar a frequencia dos dados da tabela `dat` em cada cenário empregue a função ``freq_table(data, ...)``, no qual:
+* O primeiro atributo ``data`` indica a tabela de dados no qual calcular as frequências
+* Os restantes de atributos ``...`` indicam as variáveis (colunas) de interesse com as quais calcular as frequências
 
+```r
+(frequency <- freq_table(dat, cenario))
+```
+
+O resultado a seguir apresenta a informação de que existem dois tipos de cenários, o gamificado e não gamificado, ambos com 28 elementos,
+representando uma proporção de 50% e 50% para cada grupo. 
+
+<pre>
+# A tibble: 2 x 3
+  cenario            n  prop
+1 gamificado        28    50
+2 não gamificado    28    50
+</pre>
+
+Para calcular as estatísticas descritivas, empregamos a função ``get_summary_stats(data, ...)`` na qual:
+* O primeiro atributo ``data`` indica a tabela de dados no qual efetuar as estatísticas descritivas
+* Os restantes de atributos ``...`` indicam as variáveis (colunas) de interesse
+
+Previamente a fazer as estatísticas descritivas, grupamos os dados por cada cenário usando a função ``group_by(data, ...)``
+, especificando que o agrupamento de dados é feito pela variável ``cenario``.
+Assim, a análises descritiva é efetuado usando a seguinte função
+
+```r
+(summary <- get_summary_stats(group_by(dat, cenario)))
+```
+
+O resultado do commando é a tabela ``summary`` com os valores
+- **n**: número de indivíduos
+- **min**: valor mínimo
+- **max**: valor máximo
+- **median**: mediana
+- **mean**: média
+- **q1**, **q3**: o primeiro e o terceiro quartil, respectivamente.
+- **iqr**: intervalo interquartil
+- **mad**: desvio absoluto médio (MAD)
+- **sd**: desvio padrão da média
+- **se**: erro padrão da média
+- **ci**: intervalo de confiança com valor de 95% da média
+
+<pre>
+# A tibble: 20 x 14
+   cenario        variable      n   min   max median    q1    q3   iqr   mad  mean    sd    se    ci
+ 1 gamificado     dimensao1    28  1.5   4.75   3.75  3     4.25 1.25  0.741  3.66 0.776 0.147 0.301
+ 2 gamificado     dimensao2    28  1.5   5      3.5   2.94  4.5  1.56  1.11   3.56 0.927 0.175 0.359
+ 3 gamificado     dimensao3    28  2     4.75   4.25  3.19  4.5  1.31  0.741  3.76 0.888 0.168 0.344
+ 4 gamificado     dimensao4    28  1.5   4.75   3.75  2.75  4.06 1.31  0.778  3.45 0.906 0.171 0.351
+ 5 gamificado     dimensao5    28  2     4.75   3.5   3     4.06 1.06  0.741  3.54 0.704 0.133 0.273
+ 6 gamificado     dimensao6    28  2     4.75   3.88  3     4.25 1.25  0.927  3.70 0.727 0.137 0.282
+ 7 gamificado     dimensao7    28  2.25  5      3.75  3.19  4    0.812 0.556  3.57 0.745 0.141 0.289
+ 8 gamificado     dimensao8    28  2     5      3.62  3.25  4.31 1.06  0.927  3.64 0.806 0.152 0.313
+ 9 gamificado     dimensao9    28  1.5   4.25   3.5   3.12  3.81 0.688 0.556  3.33 0.73  0.138 0.283
+10 gamificado     media        28  2.81  4.39   3.53  3.08  4.04 0.965 0.741  3.58 0.497 0.094 0.193
+11 não gamificado dimensao1    28  1     3.75   2.12  1.5   2.75 1.25  0.927  2.17 0.788 0.149 0.305
+12 não gamificado dimensao2    28  1.25  5      2.25  1.5   3.75 2.25  1.11   2.63 1.17  0.222 0.455
+13 não gamificado dimensao3    28  1.25  4.5    2.5   1.75  3.56 1.81  1.30   2.64 1.04  0.196 0.403
+14 não gamificado dimensao4    28  1.25  4      2.25  1.94  3.5  1.56  1.11   2.54 0.948 0.179 0.368
+15 não gamificado dimensao5    28  1     4.5    2.62  1.94  3.56 1.62  1.30   2.69 1.00  0.19  0.389
+16 não gamificado dimensao6    28  1     4.5    2.12  1.75  2.75 1     0.927  2.31 0.949 0.179 0.368
+17 não gamificado dimensao7    28  1.25  4.75   2.25  2     2.81 0.812 0.741  2.55 0.885 0.167 0.343
+18 não gamificado dimensao8    28  1     4.25   2.38  1.94  3.25 1.31  0.927  2.49 0.934 0.177 0.362
+19 não gamificado dimensao9    28  1     4.25   3     1.94  3.5  1.56  1.11   2.80 0.908 0.172 0.352
+20 não gamificado media        28  1.75  3.97   2.44  2.15  2.69 0.542 0.391  2.54 0.563 0.106 0.218
+</pre>
+
+Finalmente, salvar as análises da estatística descritiva nos arquivos ``frequency.csv`` e ``summary.csv``
+
+```r
+write_csv(frequency, 'report/h1-experiencia-fluxo/frequency.csv')
+write_csv(summary, 'report/h1-experiencia-fluxo/summary.csv')
+```
 
 #### Visualização dos dados
 
