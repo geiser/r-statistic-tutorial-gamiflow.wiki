@@ -181,8 +181,11 @@ O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-
 
 ### Removendo respostas descuidadas
 
-
 ## 2da Etapa: Realizando os testes de hipóteses para a média
+
+### Pré-requisitos: Dados anonimizados e sem respostas descuidadas
+
+### Como é feito usando o pacote rstatix
 
 ### Realizando estatística descritiva
 
