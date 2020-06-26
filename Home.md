@@ -514,12 +514,172 @@ na qual o argumento ``data`` é usado para indicar o agrupamento dos dados por c
 </pre>
 
 O resultado da tabela ``media_outliers`` indica que os 3 dados anteriores devem ser removidos para efetuar o teste parâmetrico t-test.
-Para isso empregamos a seguinte função 
+Para isso empregamos a seguinte função, na qual são removidos os valores da columna UserID não presentes na tabela media_outliers,
+mediante a função ``!dat$UserID %in% media_outliers$UserID``
 
 ```r
 media_dat <- dat[!dat$UserID %in% media_outliers$UserID,]
 ```
 
+Para testar a normalidade dos dados em cada grupo executamos a função ``shapiro_test()`` com:
+- o primeiro parâmetro indicando os dados agrupados pela coluna "cenario" mediante a função ``group_by(media_dat, cenario)``
+- o segundo parâmetro indicando que na variável dependente ``media`` é verificada a distribuição normal
+
+```r
+shapiro_test(group_by(media_dat, cenario), media)
+```
+
+<pre>
+# A tibble: 2 x 4
+  cenario        variable statistic      p
+1 gamificado     media        0.913 0.0227
+2 não gamificado media        0.979 0.864 
+</pre>
+
+O resultado do teste de normalidade é rejeitado no caso do cenário gamificado com valor ``p < 0.05``.
+Assim precissaremos remover os dados que estão causando a falha na normalidade nesse grupo,
+para identificar esses dados podemos fazer uso da função ``car::qqPlot()`` que é um método gráfico
+para comparar duas distribuições de probabilidade, plotando os quantis teoricos contra os obtidos na amostra.
+Previo a isso, especificamos a etiqueta a ser usada em cada dado como o identificador único do usuário ``UserID``.
+Isso é feito mediante o commando ``rownames(media_dat) <- media_dat$UserID``.
+
+O qqPlot é feito para a variável dependente ``media`` especificado no primeiro parâmetro da função qqPlot,
+e para o subconjunto de dados que pertenecem ao cenário não gamificado especificado no segundo paramêtro
+mediante a função ``subset(media_dat, cenario == "gamificado")``
+
+```r
+rownames(media_dat) <- media_dat$UserID
+car::qqPlot(~media, subset(media_dat, cenario == "gamificado"))
+```
+
+<pre>
+b7c1ac58 a9d87bce 
+      19       17 
+</pre>
+
+O resultado indica que devem ser eliminados os dados dos usuários com identificador ``c("b7c1ac58","a9d87bce")''.
+Para isso, atualizamos a tabela media_dat empregamos o seguinte commando que remove os dados identificados como
+potenciais causantes do problema na distribuição normal.
+
+```r
+media_dat <- media_dat[!media_dat$UserID %in% c("b7c1ac58","a9d87bce"),]
+```
+
+Removidos os dados, efetuamos novamente o teste de distribuiçao normal ``shapiro_test()``.
+
+```r
+shapiro_test(group_by(media_dat, cenario), media)
+```
+
+<pre>
+# A tibble: 2 x 4
+  cenario        variable statistic       p
+1 gamificado     media        0.890 0.00922
+2 não gamificado media        0.979 0.864  
+</pre>
+
+O resultado indica que ainda os dados não apresentam normalidade, então devemos repetir o procedimento
+novamente de efetuar novamente o método grafico ``car::qqPlot()``.
+No entanto para simplificar o trabalho criamos uma função baseado no método bootstrap para identificar automáticamente
+os dados que causam o problema no teste de distribuição normal.
+A função está disponivel no arquivo <../projeto/common/identify_nonnormal.R>, o qual é carregado mediante a função ``source()``.
+
+```r 
+source('common/identify_nonnormal.R')
+```
+
+Para a execução da idenficação de dados que podem estar causando problema no teste de distribuição normal,
+mediante a função ``identify_nonnormal()``, passamos os parâmetros:
+- data: o primeiro parametro, que indica os dados a serem utilizado.
+  Apenas passamos o subconjunto de dados que pertenecem ao cenário gamificado
+- dv: o nome da columna que indica a variável de interesse a ser observada, neste caso é "media"
+- wid: o nome da columna com os identificadores únicos dos dados - nesse casso é o identificado único dos usuário "UserID".
+
+```r
+(non_normal_ids <- identify_nonnormal(subset(media_dat, cenario == "gamificado"), "media", wid = "UserID"))
+```
+<pre>
+[1] "ddc3f0f6" "56af68f5" "3362c235" "0ec7e6c2" "cba08983" "4d27a0e8" "0cacbb98" "4779490d"
+</pre>
+
+Finalmente, removemos da tabela ``media_dat`` os dados que causam problema na distribuição normal e efetuamos
+o teste de normalidade efetuando a função ``shapiro_test()``
+
+```r
+media_dat <- media_dat[!media_dat$UserID %in% c("b7c1ac58","a9d87bce", non_normal_ids),]
+(shapiro <- shapiro_test(group_by(media_dat, cenario), media))
+```
+
+<pre>
+# A tibble: 2 x 4
+  cenario        variable statistic      p
+1 gamificado     media        0.905 0.0700
+2 não gamificado media        0.979 0.864 
+</pre>
+
+O resultado indica que agora ambos grupos, gamificado e não gamificado apresentam distribuição normal.
+Assim, podemos arquivar os dados empregados no arquivo ``media-data.csv`` e o teste shapiro no arquivo ``media-shapiro.csv``.
+
+```r
+write_csv(media_dat, 'report/h1-experiencia-fluxo/media-data.csv')
+write_csv(shapiro, 'report/h1-experiencia-fluxo/media-shapiro.csv')
+```
+
+Como ultimo passo verificamos a homogeneidade dos dados na variação da variável dependente em cada grupo deve ser igual em cada grupo.
+  Se está premissa não é satisfeita podemos executar o _Weltch t-test_, uma a variante do _Student t-test_
+
+
+> (levene <- levene_test(media ~ cenario, data = media_dat))
+# A tibble: 1 x 4
+    df1   df2 statistic     p
+  <int> <int>     <dbl> <dbl>
+1     1    41     0.405 0.528
+> write_csv(levene, 'report/h1-experiencia-fluxo/media-shapiro.csv')
+
+
+> (tt <- t_test(media ~ cenario, data = media_dat))
+# A tibble: 1 x 8
+  .y.   group1     group2            n1    n2 statistic    df        p
+* <chr> <chr>      <chr>          <int> <int>     <dbl> <dbl>    <dbl>
+1 media gamificado não gamificado    18    25      10.7  33.6 2.60e-12
+> (tt <- t_test(media ~ cenario, data = media_dat, alternative = "greater"))
+# A tibble: 1 x 8
+  .y.   group1     group2            n1    n2 statistic    df        p
+* <chr> <chr>      <chr>          <int> <int>     <dbl> <dbl>    <dbl>
+1 media gamificado não gamificado    18    25      10.7  33.6 1.30e-12
+> add_significance(tt)
+# A tibble: 1 x 9
+  .y.   group1     group2            n1    n2 statistic    df        p p.signif
+  <chr> <chr>      <chr>          <int> <int>     <dbl> <dbl>    <dbl> <chr>   
+1 media gamificado não gamificado    18    25      10.7  33.6 1.30e-12 ****    
+> (ez <- cohens_d(media ~ cenario, data = media_dat, var.equal = T))
+# A tibble: 1 x 7
+  .y.   group1     group2         effsize    n1    n2 magnitude
+* <chr> <chr>      <chr>            <dbl> <int> <int> <ord>    
+1 media gamificado não gamificado    3.37    18    25 large    
+> (t_test <- add_significance(merge(tt, ez)))
+    .y.     group1         group2 n1 n2 statistic       df               p  effsize magnitude p.signif
+1 media gamificado não gamificado 18 25  10.65191 33.61316 0.0000000000013 3.367617     large     ****
+> write_csv(t_test, 'report/h1-experiencia-fluxo/media-ttest.csv')
+> ## ... criamos novamente a gráfica do boxplot para a média do fluxo (porque foram removidos dados)
+> p <- plot_ly(data=media_dat, type = "box", boxpoints = "all", jitter = 0.3
++              , x=~cenario, y=~media, color=~cenario, text=~UserID)
+> p <- layout(p, yaxis = list(title="média do fluxo"), showlegend = F)
+> print(p)
+Warning messages:
+1: In RColorBrewer::brewer.pal(N, "Set2") :
+  minimal value for n is 3, returning requested palette with 3 different levels
+
+2: In RColorBrewer::brewer.pal(N, "Set2") :
+  minimal value for n is 3, returning requested palette with 3 different levels
+
+> ## ... criamos novamente a estatistica descritiva da média do fluxo
+> (media_summary <- get_summary_stats(media_dat, media))
+# A tibble: 1 x 13
+  variable     n   min   max median    q1    q3   iqr   mad  mean    sd    se    ci
+  <chr>    <dbl> <dbl> <dbl>  <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>
+1 media       43  1.75  4.11   2.69  2.31  3.44  1.14 0.782  2.88 0.695 0.106 0.214
+> 
 
 #### Realização do teste estatístico
 
