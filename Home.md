@@ -382,7 +382,7 @@ Para calcular as estatísticas descritivas, empregamos a função ``get_summary_
 * O primeiro atributo ``data`` indica a tabela de dados no qual efetuar as estatísticas descritivas
 * Os restantes de atributos ``...`` indicam as variáveis (colunas) de interesse
 
-Previamente a fazer as estatísticas descritivas, grupamos os dados por cada cenário usando a função ``group_by(data, ...)``
+Previamente a fazer as estatísticas descritivas, agrupamos os dados por cada cenário usando a função ``group_by(data, ...)``
 , especificando que o agrupamento de dados é feito pela variável ``cenario``.
 Assim, a análises descritiva é efetuado usando a seguinte função
 
@@ -498,6 +498,27 @@ Para a execução do teste paramêtrico t-test, as seguintes premissas devem ser
 - Homogeneidade: a variação da variável dependente em cada grupo deve ser igual em cada grupo.
   Se está premissa não é satisfeita podemos executar o _Weltch t-test_, uma a variante do _Student t-test_
 
+Para identificação de outliers em referência à variável dependente ``media`` empregamos a função ``identify_outliers(data, media)`` ,
+na qual o argumento ``data`` é usado para indicar o agrupamento dos dados por cada cenário usando a função ``group_by(dat, cenario)``.
+
+```r
+(media_outliers <- identify_outliers(group_by(dat, cenario), media))
+```
+
+<pre>
+# A tibble: 3 x 14
+  cenario        UserID   media dimensao1 dimensao2 dimensao3 dimensao4 dimensao5 dimensao6 dimensao7 dimensao8 dimensao9 is.outlier is.extreme
+1 não gamificado 29f829ab  3.69      2         3.75      4.25         4      3.75       4.5      4.25       3        3.75 TRUE       FALSE     
+2 não gamificado 552973    3.97      3.75      3.75      4            4      4.25       4        3.75       4        4.25 TRUE       FALSE     
+3 não gamificado 90b1796d  3.89      2.75      4.25      4.5          4      4          4.5      4.75       2.5      3.75 TRUE       FALSE     
+</pre>
+
+O resultado da tabela ``media_outliers`` indica que os 3 dados anteriores devem ser removidos para efetuar o teste parâmetrico t-test.
+Para isso empregamos a seguinte função 
+
+```r
+media_dat <- dat[!dat$UserID %in% media_outliers$UserID,]
+```
 
 
 #### Realização do teste estatístico
