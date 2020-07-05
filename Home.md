@@ -10,7 +10,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
      * [Como é feita a anonimização de dados empregando o pacote digest](Anonimização-dos-dados#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
        * [Passo 1: Definir a tabela anonimizada dos participantes](Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
        * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
-  * [Removendo respostas descuidadas](#removendo-respostas-descuidadas)
+  * [Removendo as respostas descuidadas](Removendo-as-respostas-descuidadas)
     * [Pré-requisitos: Dados anonimizados](#pré-requisito-dados-anonimizados)
     * [Como é feito usando o pacote careless](#como-é-feito-usando-o-pacote-careless)
     * [Exemplificando a remoção de respostas descuidadas no FSS](#exemplificando-a-remoção-de-respostas-descuidadas-no-fss)
