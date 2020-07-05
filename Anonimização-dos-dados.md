@@ -6,6 +6,13 @@ Por dados sensíveis, nos referimos aos dados indicados no art. 5º, inciso I, d
 A anonimização de dados pode ser feita em R ou também em qualquer outro programa de planilha eletrônica (excel, spreadsheet).
 Simplesmente preste atenção ao método e processo detalhado aqui em R.
 
+
+**Conteúdo**
+* [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
+* [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
+  * [Passo 1: Definir a tabela anonimizada dos participantes](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
+  * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
+
 ## Pré-requisitos: Tabelas com dados dos experimentos 
 
 ### Tabela de distribuição de participantes (participant.csv)
