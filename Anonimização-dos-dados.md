@@ -11,6 +11,7 @@ Simplesmente preste atenção ao método e processo detalhado aqui em R.
 * [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
   * [Passo 1: Definir a tabela anonimizada dos participantes](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
   * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
+* [Scripts para a anonimização dos dados](#scripts-para-a-anonimização-dos-dados)
 
 ## Pré-requisitos: Tabelas com dados dos experimentos 
 
@@ -278,8 +279,6 @@ Finalmente, salvamos o resultado da tabela anonimizada no arquivo <../data/surve
 write_csv(fss, "data/survey-fss.csv")
 ```
 
-
-***
 ## Scripts para a anonimização dos dados
 
 * O arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregandos os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
