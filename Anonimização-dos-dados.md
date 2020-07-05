@@ -44,6 +44,21 @@ Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [h
   Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lições de matemática | 3.75 | 1.55 | ... | 1.35 | 2.45 | 5 | 1 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
 
+Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
+  * Os valores da coluna `dimensao1` apresentam a predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse
+  * Os valores da coluna `dimensao2` apresentam a predisposição para perceber _fusão ação e atenção_ na atividade de interesse
+  * Os valores da coluna `dimensao3` apresentam a predisposição para perceber _objetivos claros_ na atividade de interesse
+  * Os valores da coluna `dimensao4` apresentam a predisposição para perceber _feedback_ na atividade de interesse
+  * Os valores da coluna `dimensao5` apresentam a predisposição para perceber _concentração_ na atividade de interesse
+  * Os valores da coluna `dimensao6` apresentam a predisposição para perceber _controle_ na atividade de interesse
+  * Os valores da coluna `dimensao7` apresentam a predisposição para perceber _perda autoconsciência_ na atividade de interesse
+  * Os valores da coluna `dimensao8` apresentam a predisposição para perceber _transformação do tempo_ na atividade de interesse
+  * Os valores da coluna `dimensao9` apresentam a predisposição para perceber _experiência autotélica_ na atividade de interesse
+
 ### Tabela com as respostas da experiência do fluxo (survey-0-dfs.csv)
 
 Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) - Site por meio do qual você coletou as respostas e mova o arquivo na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
@@ -57,6 +72,20 @@ Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [h
   Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lição da última semana | 4.25 | 1.45 | ... | 1.35 | 2.45 | 2 | 4 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
 
+Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
+  * Os valores da coluna `dimensao1` apresentam a informação de como os participantes perceberam _balanço de desafio/habilidade_ na atividade de interesse
+  * Os valores da coluna `dimensao2` apresentam a informação de como os participantes perceberam a _fusão ação e atenção_ na atividade de interesse
+  * Os valores da coluna `dimensao3` apresentam a informação de como os participantes perceberam os _objetivos claros_ na atividade de interesse
+  * Os valores da coluna `dimensao4` apresentam a informação de como os participantes perceberam o _feedback_ na atividade de interesse
+  * Os valores da coluna `dimensao5` apresentam a informação de como os participantes perceberam a _concentração_ na atividade de interesse
+  * Os valores da coluna `dimensao6` apresentam a informação de como os participantes perceberam o _controle_ na atividade de interesse
+  * Os valores da coluna `dimensao7` apresentam a informação de como os participantes perceberam a _perda autoconsciência_ na atividade de interesse
+  * Os valores da coluna `dimensao8` apresentam a informação de como os participantes perceberam a _transformação do tempo_ na atividade de interesse
+  * Os valores da coluna `dimensao9` apresentam a informação de como os participantes perceberam a _experiência autotélica_ na atividade de interesse
 
 ### Tabela com as respostas da experiência do fluxo (survey-0-qpj.csv)
 
@@ -70,6 +99,38 @@ e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj
 |  6/16/20 13:56       | Ellie-May Cervantes | Zats | eliane@yahoo.com | 2 | ... | Pouquíssimo tempo |                                                              
 |  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
 | ... | ... | ... | ... | ... | ... | ... |
+
+
+Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2`
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
+
+Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
+  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
+  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
+  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
+  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
+  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
+  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
+  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
+  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
+  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
+  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
+  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
+  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
+  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
+  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 ### Tabela com o resultado da provinha de conhecimento executado no pré-teste (pre-test.csv)
 
@@ -85,7 +146,11 @@ Estabelecer a tabela com informação dos resultado da provinha durante o pré-t
 
 Além de definir as informações que permitiram identificar os respondentes da provinha,
 o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
-Para indicar as notas, você deve usar ponto "." como separador decimal.
+Para indicar as notas da provinha de conhecimento no pré-teste usar ponto "." como separador decimal. 
+  
+* Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+  Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+* Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pré-teste na provinha de conhecimento.
 
 ### Tabela com o resultado da provinha de conhecimento executado no pós-teste (pos-test.csv)
 
@@ -100,8 +165,12 @@ Estabelecer a tabela com informação dos resultado da provinha durante o pós-t
 | ... | ...| ... | ... | ... | 
 
 Além de definir as informações que permitiram identificar os respondentes da provinha,
-o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
-Para indicar as notas, você deve usar ponto "." como separador decimal.
+o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste.
+Para indicar as notas da provinha de conhecimento no pós-teste usar ponto "." como separador decimal. 
+  
+* Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+  Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+* Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pós-teste na provinha de conhecimento.
 
 ### Pacote digest e funções básicas de manipulação de dados (se você empregar o software R)
 
