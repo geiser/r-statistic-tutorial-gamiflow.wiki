@@ -239,7 +239,7 @@ Para fazer a leitura do arquivo CSV das respostas coletadas no questionário FSS
 pre_fss <- read_csv("raw-data/survey-0-fss.csv")
 ```
 
-Para a anonimização das respostas do questionário FSS, devemos combinar os dados da tabela participante ``participants`` com os dados das respostas coletadas no questionário FSS indicados na tabela ``pre_fss''. Para isso, efetuamos o commando:
+Para a anonimização das respostas do questionário FSS, devemos combinar os dados da tabela participante ``participants`` com os dados das respostas coletadas no questionário FSS indicados na tabela ``pre_fss``. Para isso, efetuamos o commando:
 
 ```r
 fss <- merge(participants, pre_fss, by='email')
@@ -249,7 +249,7 @@ A combinação é efetuada mediante o parâmetro ``by`` que indica a columna a s
 O comando ``merge'' faz com que dois conjuntos de dados sejam combinado por meio de um ou mais campos em comum.
 Esses campos em comum são especificados no parâmetro ``by`` e no exemplo anterior ele é o email.
 
-Agora selecionamos apenas os dados não sensíveis do questionario FSS anonimizado mediante o comando ``select''
+Agora selecionamos apenas os dados não sensíveis do questionario FSS anonimizado mediante o comando ``select``
 como mostrado a seguir:
 
 ```r
