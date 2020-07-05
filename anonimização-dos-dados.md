@@ -113,15 +113,19 @@ library(dplyr)      # carregar funçoes para manipular data.frames
 
 ## Como é feita a anonimização de dados empregando o pacote digest
 
-Defina a tabela de participantes e sua distribuição entre cenários gamificados e não gamificados no 
+Os dois passos fundamentais para efetuar a anonimização dos dados são:
+1. Definir a tabela anonimizada dos participantes e sua distribuição entre cenários gamificados e não gamificados
+2. Empregar a tabela anonimizada para remover dados sensiveis de todos os surveys
 
+### Passo 1: Definir a tabela anonimizada dos participantes
 
+Previo a esses dois passos efetuamos a leitura da distribuição dos participantes mediante o comando ``read_csv'' como mostrado a seguir. 
 
 ```r
 participants <- read_csv("raw-data/participants.csv")
 ```
 
-Geração de identificadores únicos dos usuários baseado nos nomes dos participantes, coluna "nome" obtida pela variável ``participants$nome``
+Com a tabela de distribuição dos participantes na variável ``participants'', efetuamos a geração de identificadores únicos dos participantes na columna ``UserID'' mediante o comando digests como mostrado a seguir:
 
 ```r
 participants[["UserID"]] <- sapply(participants$nome, FUN = function(x) {
@@ -129,51 +133,75 @@ participants[["UserID"]] <- sapply(participants$nome, FUN = function(x) {
 })
 ```
 
-O algoritmo usado é "crc32", mas você pode trocar pelos algoritmos "md5", "sha1", "crc32", "sha256", "sha512", "xxhash32", "xxhash64", "murmur32" ou "spookyhash".
-As seguintes linhas efetuam a geração de identificadores únicos dos usuários na columna ``UserID`` com base na variável ``participants$email``.
+No exemplo anterior os valores indicados nas columna ``nome'' são usados para gerar cada um dos identificadores únicos. Para efetuar a geração desses identificadores empregando o ``email'' como base empregamos o seguinte commando:
+
 
 ```r
 participants[["UserID"]] <- sapply(participants$email, FUN = function(x) { 
   digest(x, algo = "crc32")
 })
 ```
+
+O parâmetro ``algo'' é usado para definir o algoritmo a ser usado na geração de identificadores únicos.
+Os valores possíveis para o parâmetro do algo são "md5", "sha1", "crc32", "sha256", "sha512", "xxhash32", "xxhash64", "murmur32" ou "spookyhash".
+
 Uma vez gerados os identificadores únicos, podemos salvar os dados da distribuição dos participantes por cenário (não gamificado e gamificado) no arquivo <../data/participants.csv>. Apenas as columnas de identificador de usuário (``UserID``) e cenário (``cenario``) são relevantes.
 
 ```r
 write_csv(participants[,c("UserID","cenario")], "data/participants.csv")
 ```
 
-#### Exemplificando a anonimização com respostas do FSS
+### Passo 2: Empregar a tabela anonimizada para remover dados sensíveis
 
-Primeiro fazemos a leitura do arquivo CSV com as respostas coletadas no questionario da experiência de fluxo (FSS)
+Vamos exemplificar a anonimização das respostas coletadas usando o questionário FSS (experiência de fluxo)
+
+Para fazer a leitura do arquivo CSV das respostas coletadas no questionário FSS, efetuar o seguinte commando.
 
 ```r
 pre_fss <- read_csv("raw-data/survey-0-fss.csv")
 ```
 
-Depois de:
- - obtida a tabela com as respostas coletadas no questionario FSS na variável ``pre_fss`` e
- - anonimizada a tabela participantes na variável ``participants`` como indicado na [subseção anterior](#como-é-feito-usando-o-pacote-digest),
-O seguinte passo é combinar as duas tabelas usando como especificação colunas de combinação presentes em ambas tabelas.
-Essa especificação é feita mediante o parâmetro ``by`` - no exemplo decidimos utilizar o email como coluna de combinação.
+Para a anonimização das respostas do questionário FSS, devemos combinar os dados da tabela participante ``participants`` com os dados das respostas coletadas no questionário FSS indicados na tabela ``pre_fss''. Para isso, efetuamos o commando:
 
 ```r
 fss <- merge(participants, pre_fss, by='email')
 ```
 
-Finalmente, salvamos os dados do FSS anonimizado - apenas dados não sensíveis - na pasta "data" no arquivo <../data/survey-fss.csv>
+A combinação é efetuada mediante o parâmetro ``by`` que indica a columna a ser usada para efetuar a combinação de dados.
+O comando ``merge'' faz com que dois conjuntos de dados sejam combinado por meio de um ou mais campos em comum.
+Esses campos em comum são especificados no parâmetro ``by`` e no exemplo anterior ele é o email.
+
+Agora selecionamos apenas os dados não sensíveis do questionario FSS anonimizado mediante o comando ``select''
+como mostrado a seguir:
 
 ```r
-dfs <- select(dfs, starts_with("UserID"), starts_with("media"), starts_with("dimensao"), starts_with("Q"))
-write_csv(fss, "data/survey-fss.csv")
+(fss <- select(fss,
+              starts_with("UserID"),     # identificado único
+              starts_with("cenario"),    # distribuição do participante entre cenário gamificado e não gamificado
+              starts_with("media"),      # score da media de fluxo
+              starts_with("dimensao"),   # score da dimensao 1 até 9 
+              starts_with("Q")))         # resposta no item Q1 até Q36
 ```
+
+<pre>
+     UserID        cenario    media dimensao1   ...   dimensao9   Q1   ...   Q36
+1  7b3f904c     gamificado 3.607143      3.00   ...        3.00    4   ...     5
+2  c0ec43e5 não gamificado 2.888889      2.25   ...        2.50    1   ...     4
+...
+</pre>
 
 Os dados não sensíveis do FSS são considerados:
  - a coluna ``UserID`` com o identificador único do usuário 
  - a coluna ``media`` que apresenta a média da experiência de fluxo
  - as colunas que iniciam com o termo ``dimensao`` (``dimensao1`` ... ``dimensao9``) referidas os valores das dimensões no questionario FSS
  - as colunas que iniciam com o termo ``Q`` (``Q1`` ... ``Q36``) referidas as respostas a cada item do questionario FSS
- 
-O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregando os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
 
-> Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção, acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
+Finalmente, salvamos o resultado da tabela anonimizada no arquivo <../data/survey-fss.csv> mediante o comando:
+```r
+write_csv(fss, "data/survey-fss.csv")
+```
+ 
+O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregandos os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
+
+Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção, acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
+
