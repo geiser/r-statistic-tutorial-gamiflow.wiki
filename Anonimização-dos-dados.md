@@ -100,17 +100,6 @@ e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj
 |  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
 | ... | ... | ... | ... | ... | ... | ... |
 
-
-Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
-    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2`
-  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
-    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
-  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
-    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
-
 Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
   * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
@@ -131,6 +120,19 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
   * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
+
+Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
+  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
+    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
+    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
+    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
+    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
 
 ### Tabela com o resultado da provinha de conhecimento executado no pré-teste (pre-test.csv)
 
