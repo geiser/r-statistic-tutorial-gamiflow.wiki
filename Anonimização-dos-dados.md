@@ -6,7 +6,6 @@ Por dados sensíveis, nos referimos aos dados indicados no art. 5º, inciso I, d
 A anonimização de dados pode ser feita em R ou também em qualquer outro programa de planilha eletrônica (excel, spreadsheet).
 Simplesmente preste atenção ao método e processo detalhado aqui em R.
 
-
 **Conteúdo**
 * [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
 * [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
@@ -207,8 +206,3 @@ Finalmente, salvamos o resultado da tabela anonimizada no arquivo <../data/surve
 ```r
 write_csv(fss, "data/survey-fss.csv")
 ```
- 
-O arquivo [**00-anonymizing.R**](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregandos os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
-
-Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção, acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
-
