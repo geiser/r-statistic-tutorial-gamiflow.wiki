@@ -6,9 +6,10 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 **Conteúdo**
 * [1ra Etapa: Tratamento prévio dos dados](#1ra-etapa-tratamento-prévio-dos-dados)
    * [Anonimização dos dados](Anonimização-dos-dados)
-    * [Pré-requisitos: Coleta dos dados brutos](#pré-requisito-coleta-dos-dados-brutos)
-    * [Como é feito usando o pacote digest](#como-é-feito-usando-o-pacote-digest)
-    * [Exemplificando a anonimização com respostas do FSS](#exemplificando-a-anonimização-com-respostas-do-fss)
+     * [Pré-requisitos: Tabelas com dados dos experimentos](Anonimização-dos-dados#pré-requisitos-tabelas-com-dados-dos-experimentos)
+     * [Como é feita a anonimização de dados empregando o pacote digest](Anonimização-dos-dados#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
+       * [Passo 1: Definir a tabela anonimizada dos participantes](Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
+       * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
   * [Removendo respostas descuidadas](#removendo-respostas-descuidadas)
     * [Pré-requisitos: Dados anonimizados](#pré-requisito-dados-anonimizados)
     * [Como é feito usando o pacote careless](#como-é-feito-usando-o-pacote-careless)
