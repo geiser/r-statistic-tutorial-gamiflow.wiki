@@ -5,7 +5,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 **Conteúdo**
 * [1ra Etapa: Tratamento prévio dos dados](#1ra-etapa-tratamento-prévio-dos-dados)
-   * [Anonimização dos dados](#anonimização-dos-dados)
+   * [Anonimização dos dados](anonimização-dos-dados)
     * [Pré-requisitos: Coleta dos dados brutos](#pré-requisito-coleta-dos-dados-brutos)
     * [Como é feito usando o pacote digest](#como-é-feito-usando-o-pacote-digest)
     * [Exemplificando a anonimização com respostas do FSS](#exemplificando-a-anonimização-com-respostas-do-fss)
