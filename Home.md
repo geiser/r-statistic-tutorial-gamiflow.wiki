@@ -5,7 +5,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 **Conteúdo**
 * 1ra Etapa: Tratamento prévio dos dados
-  * [Anonimização dos dados](Anonimização-dos-dados)
+  * [Anonimização dos dados](01-Anonimização-dos-dados)
     * [Pré-requisitos: Tabelas com dados dos experimentos](01-Anonimização-dos-dados#pré-requisitos-tabelas-com-dados-dos-experimentos)
     * [Como é feita a anonimização de dados empregando o pacote digest](01-Anonimização-dos-dados#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
       * [Passo 1: Definir a tabela anonimizada dos participantes](01-Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
