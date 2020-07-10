@@ -1,7 +1,11 @@
-# Removendo as respostas descuidadas
+# Identificação e remoção das respostas descuidadas
 
-* [Pré-requisitos: Tabelas com dados dos anonimizados](Anonimização-dos-dados#pré-requisitos-tabelas-com-dados-dos-experimentos)
-
+**Conteúdo**
+* [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
+* [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
+  * [Passo 1: Definir a tabela anonimizada dos participantes](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
+  * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
+* [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-a-anonimização-dos-dados)
 
 ## Como é feita a remoção de respostas descuidadas empregando o pacote careless
 
@@ -110,7 +114,10 @@ head(careless_irv_df)
 
 De acordo com os resultados obtidos, são respostas descuidadas items que correspondem com as respostas 3, 20, 5 e 6.
 
-## Scripts para a anonimização dos dados
+## Scripts para identificação e remoção de respostas descuidadas
 
-* O arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R) apresenta o script de R para a anonimização de todas as respostas coletadas empregandos os questionários FSS, DFS, pré-teste, pós-teste e QPJ-Br.
-* Se você precisa fazer a anonimização de outras tabelas, pode usar o mesmo processo apresentado nesta seção, acresentando mais linhas no arquivo [00-anonymizing.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-anonymizing.R)
+* O arquivo [00-careless-DFS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-DFS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de predisposição da experiência de fluxo DFS.
+* O arquivo [00-careless-FSS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-FSS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário da experiência de fluxo FSS.
+* O arquivo [00-careless-QPJ.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-QPJ.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de perfil de jogador QPJ-Br.
+
+Se você precisa fazer a identificação e remoção de respostas descuidadas em outros questionários, pode usar o mesmo processo apresentado nesta seção, fazendo copias de alguns dos scripts apresentados nesta seção.
