@@ -12,19 +12,13 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
       * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
     * [Scripts para a anonimização dos dados](Anonimização-dos-dados#scripts-para-a-anonimização-dos-dados)
   * [Removendo as respostas descuidadas](Removendo-as-respostas-descuidadas)
-    * [Pré-requisitos: Dados anonimizados](Removendo-as-respostas-descuidadas#pré-requisito-dados-anonimizados)
-    * [Como é feito usando o pacote careless](Removendo-as-respostas-descuidadas#como-é-feito-usando-o-pacote-careless)
-    * [Exemplificando a remoção de respostas descuidadas no FSS](Removendo-as-respostas-descuidadas#exemplificando-a-remoção-de-respostas-descuidadas-no-fss)
-    * []
-* [2da Etapa: Realizando os testes de hipóteses para a média](#2da-etapa-realizando-os-testes-de-hipóteses-para-a-média)
-  * [Pré-requisitos: Dados anonimizados e sem respostas descuidadas](#pré-requisitos-dados-anonimizados-e-sem-respostas-descuidadas)
-  * [Como é feito usando o pacote rstatix](#como-é-feito-usando-o-pacote-rstatix)
-    * [Realizando estatística descritiva](#coleta-dos-dados-brutos)
-    * [Visualização dos dados](#visualização-dos-dados)
-    * [Escolha do teste estatístico](#anonimização-dos-dados)
-    * [Realização do teste estatístico](#removendo-respostas-descuidadas)
-    * [Escrevendo o relatório](#removendo-respostas-descuidadas)
-  * [Scripts para os testes de hipóteses](#scripts-para-os-testes-de-hipóteses)
+    * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
+    * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
+      * [Método 1: Índice de sequencia repetida mais longa comum](#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
+      * [Método 2: Variabilidade da resposta intraindividual (VRI)](#método-2-variabilidade-da-resposta-intraindividual-vri)
+    * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
+
+
 
 ## 1ra Etapa: Tratamento prévio dos dados
 
