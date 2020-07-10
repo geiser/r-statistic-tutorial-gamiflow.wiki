@@ -4,22 +4,22 @@ Seja bem-vindo ao tutorial de **análises estatistica** em R para pesquisas de g
 Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](material-apoio), para ter alguma familiaridade básica com R e análises estatística.
 
 **Conteúdo**
-* [1ra Etapa: Tratamento prévio dos dados](#1ra-etapa-tratamento-prévio-dos-dados)
+* 1ra Etapa: Tratamento prévio dos dados
   * [Anonimização dos dados](Anonimização-dos-dados)
-    * [Pré-requisitos: Tabelas com dados dos experimentos](Anonimização-dos-dados#pré-requisitos-tabelas-com-dados-dos-experimentos)
-    * [Como é feita a anonimização de dados empregando o pacote digest](Anonimização-dos-dados#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
-      * [Passo 1: Definir a tabela anonimizada dos participantes](Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
-      * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
-    * [Scripts para a anonimização dos dados](Anonimização-dos-dados#scripts-para-a-anonimização-dos-dados)
-  * [Identificação e remoção das respostas descuidadas](Identificação-e-remoção-das-respostas-descuidadas)
-    * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](Identificação-e-remoção-das-respostas-descuidadas#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
-    * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](Identificação-e-remoção-das-respostas-descuidadas#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
-      * [Método 1: Índice de sequencia repetida mais longa comum](Identificação-e-remoção-das-respostas-descuidadas#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
-      * [Método 2: Variabilidade da resposta intraindividual (VRI)](Identificação-e-remoção-das-respostas-descuidadas#método-2-variabilidade-da-resposta-intraindividual-vri)
-    * [Scripts para identificação e remoção de respostas descuidadas](Identificação-e-remoção-das-respostas-descuidadas#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
-* [2da Etapa: Realizando dos testes de hipóteses para as médias](#)
+    * [Pré-requisitos: Tabelas com dados dos experimentos](01-Anonimização-dos-dados#pré-requisitos-tabelas-com-dados-dos-experimentos)
+    * [Como é feita a anonimização de dados empregando o pacote digest](01-Anonimização-dos-dados#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
+      * [Passo 1: Definir a tabela anonimizada dos participantes](01-Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
+      * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](01-Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
+    * [Scripts para a anonimização dos dados](01-Anonimização-dos-dados#scripts-para-a-anonimização-dos-dados)
+  * [Identificação e remoção das respostas descuidadas](02-Identificação-e-remoção-das-respostas-descuidadas)
+    * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](02-Identificação-e-remoção-das-respostas-descuidadas#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
+    * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](02-Identificação-e-remoção-das-respostas-descuidadas#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
+      * [Método 1: Índice de sequencia repetida mais longa comum](02-Identificação-e-remoção-das-respostas-descuidadas#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
+      * [Método 2: Variabilidade da resposta intraindividual (VRI)](02-Identificação-e-remoção-das-respostas-descuidadas#método-2-variabilidade-da-resposta-intraindividual-vri)
+    * [Scripts para identificação e remoção de respostas descuidadas](02-Identificação-e-remoção-das-respostas-descuidadas#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
+* 2da Etapa: Realizando dos testes de hipóteses para as médias
   * [Método 1: Como é feito usando o pacote rstatix](#)
-  * [Método 2: Como é feito usando na app statistic.geiser.tech](Testes-de-hipóteses-para-as-médias-na-statistic.geiser.tech)
+  * [Método 2: Como é feito usando na app statistic.geiser.tech](04-Testes-de-hipóteses-para-as-médias-na-statistic.geiser.tech)
 
 ## 2da Etapa: Realizando dos testes de hipóteses para as médias
 
