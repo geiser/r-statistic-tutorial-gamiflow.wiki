@@ -25,57 +25,59 @@ Para indicar os valores das dimensões/componentes do fluxo, você deve usar pon
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
-  * Os valores da coluna `dimensao1` apresentam a predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse
-  * Os valores da coluna `dimensao2` apresentam a predisposição para perceber _fusão ação e atenção_ na atividade de interesse
-  * Os valores da coluna `dimensao3` apresentam a predisposição para perceber _objetivos claros_ na atividade de interesse
-  * Os valores da coluna `dimensao4` apresentam a predisposição para perceber _feedback_ na atividade de interesse
-  * Os valores da coluna `dimensao5` apresentam a predisposição para perceber _concentração_ na atividade de interesse
-  * Os valores da coluna `dimensao6` apresentam a predisposição para perceber _controle_ na atividade de interesse
-  * Os valores da coluna `dimensao7` apresentam a predisposição para perceber _perda autoconsciência_ na atividade de interesse
-  * Os valores da coluna `dimensao8` apresentam a predisposição para perceber _transformação do tempo_ na atividade de interesse
-  * Os valores da coluna `dimensao9` apresentam a predisposição para perceber _experiência autotélica_ na atividade de interesse
+  * Os valores da coluna `media` apresentam a média da predisposição ao fluxo
+  * Os valores das colunas `dimensao1` até `dimensao9` representam respetivamente:
+    * A predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
+    * A predisposição para perceber _fusão ação e atenção_ na atividade de interesse como `dimensao2`
+    * A predisposição para perceber _objetivos claros_ na atividade de interesse como `dimensao3`
+    * A predisposição para perceber _feedback_ como `dimensao4`
+    * A predisposição para perceber _concentração_ na atividade de interesse como `dimensao5`
+    * A predisposição para perceber _controle_ na atividade de interesse como `dimensao6`
+    * A predisposição para perceber _perda autoconsciência_ na atividade de interesse como `dimensao7`
+    * A predisposição para perceber _transformação do tempo_ na atividade de interesse como `dimensao8`
+    * A predisposição para perceber _experiência autotélica_ na atividade de interesse como `dimensao9`
+  * Os valores das colunas `Q1` até `Q36` representam respetivamente as respostas para os itens Q1 até Q36
+  
+### Tabela anonimizada da experiência do fluxo (survey-0-fss.csv)
 
-### Tabela com as respostas da experiência do fluxo (survey-0-dfs.csv)
+Arquivo na pasta "data" do projeto com o nome <../data/survey-fss.csv>
 
-Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) - Site por meio do qual você coletou as respostas e mova o arquivo na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
-
-
-  nome | nascimento | email | ... | atividade | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `media` | `Q1` | `Q2` | ... | `Q36`  
-  -----|------------|-------|-----|-----------|-------------|-------------|-----|--------------|---------|------|------|-----|------
-  Sia Wainwright | 02-04-1999 | sia_wainwirght1992@gmail.com | ... | lição da última semana | 2.35 | 4.20 | ... | 1.33 | 4.23 | 2 | 4 | ... | 5 
-  Jamila Weeks | 12-01-1995 | jamila2003@gmail.com | ... | lição da última semana | 4.25 | 3.35 | ... | 4.25 | 4.23 | 3 | 2 | ... | 3 
-  Albert Silva | 31-03-1984 | albert.silva@hotmail.com | ... |  lição da última semana | 2.20 | 4.65 | ... | 4.25 | 2.25 | 3 | 3 | ... | 4 
-  Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lição da última semana | 4.25 | 1.45 | ... | 1.35 | 2.45 | 2 | 4 | ... | 2 
-  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
+  UserID | ... | `media` | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `Q1` | `Q2` | ... | `Q36`  
+  -------|-----|---------|-------------|-------------|-----|--------------|------|------|-----|-------
+  7b3f904c | ... | 1.25 | 4.20 | 2.33 | ... | 4.23 | 2 | 4 | ... | 5 
+  c0ec43e5 | ... | 2.45 | 3.45 | 3.25 | ... | 1.23 | 3 | 2 | ... | 2 
+  8d9eca7e | ... | 4.20 | 2.65 | 1.25 | ... | 2.25 | 1 | 5 | ... | 1 
+  500813fb | ... | 3.75 | 1.55 | 1.35 | ... | 2.45 | 5 | 1 | ... | 2 
+  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... 
 
 Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
-  * Os valores da coluna `dimensao1` apresentam a informação de como os participantes perceberam _balanço de desafio/habilidade_ na atividade de interesse
-  * Os valores da coluna `dimensao2` apresentam a informação de como os participantes perceberam a _fusão ação e atenção_ na atividade de interesse
-  * Os valores da coluna `dimensao3` apresentam a informação de como os participantes perceberam os _objetivos claros_ na atividade de interesse
-  * Os valores da coluna `dimensao4` apresentam a informação de como os participantes perceberam o _feedback_ na atividade de interesse
-  * Os valores da coluna `dimensao5` apresentam a informação de como os participantes perceberam a _concentração_ na atividade de interesse
-  * Os valores da coluna `dimensao6` apresentam a informação de como os participantes perceberam o _controle_ na atividade de interesse
-  * Os valores da coluna `dimensao7` apresentam a informação de como os participantes perceberam a _perda autoconsciência_ na atividade de interesse
-  * Os valores da coluna `dimensao8` apresentam a informação de como os participantes perceberam a _transformação do tempo_ na atividade de interesse
-  * Os valores da coluna `dimensao9` apresentam a informação de como os participantes perceberam a _experiência autotélica_ na atividade de interesse
+  * Os valores da coluna `media` apresentam a média da predisposição ao fluxo
+  * Os valores das colunas `dimensao1` até `dimensao9` representam respetivamente:
+    * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
+    * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
+    * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
+    * A experiência na perceção do _feedback_ como `dimensao4`
+    * A experiência na perceção da _concentração_ na atividade de interesse como `dimensao5`
+    * A experiência na perceção do _controle_ na atividade de interesse como `dimensao6`
+    * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
+    * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
+    * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+  * Os valores das colunas `Q1` até `Q36` representam respetivamente as respostas para os itens Q1 até Q36
+  
+### Tabela anonimizada do perfil de jogador QPJ-BR (survey-qpj.csv)
 
-### Tabela com as respostas da experiência do fluxo (survey-0-qpj.csv)
+Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
 
-Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu repositório de [Google Forms](https://docs.google.com/forms/)
-e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj.csv>
+| UserID | ... | ItemAcom0 | ItemAcom3 | ... | realizacao | imersao | social |
+|--------|-----|-----------|-----------|-----|------------|---------|--------|
+| 7b3f904c | ... | 1 | 5 | ... | 2.34 | 1.32 | 4.25 | 
+| c0ec43e5 | ... | 2 | 3 | ... | 1.56 | 1.75 | 2.35 | 
+| 8d9eca7e | ... | 2 | 4 | ... | 1.64 | 2.25 | 1.55 | 
+| ... | ... | .. | ... | ... | ... | ... | ... | 
 
-| Carimbo de data/hora | Nome completo | Turma | email | ... estar em vantagem em relação aos outros jogadores? | ... | ... quanto tempo você passa customizando seu personagem durante a criação dele? |
-|----------------------|---------------|-------|-------|--------------------------------------------------------|-----|------------------------------|
-|  6/16/20 9:25        | Sia Wainwright | Zats | sia_wainwirght1992@gmail.com | 1 | ... | Frequentemente |                                                                 
-|  6/16/20 11:00       | Wiktoria Becker |Franklin | wilkit@example.com       | 5 | ... | Frequentemente |
-|  6/16/20 13:56       | Ellie-May Cervantes | Zats | eliane@yahoo.com | 2 | ... | Pouquíssimo tempo |                                                              
-|  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
-| ... | ... | ... | ... | ... | ... | ... |
 
 Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
@@ -99,8 +101,6 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
   * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
     média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
     <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
@@ -110,56 +110,6 @@ Para indicar os niveis de preferência por cada um dos componentes realização,
   * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
     média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
     <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
-
-
-### Tabela com as respostas do questionário de perfil de jogador (survey-qpj.csv)
-
-Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu repositório de [Google Forms](https://docs.google.com/forms/)
-e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj.csv>
-
-| Carimbo de data/hora | Nome completo | Turma | email | ... estar em vantagem em relação aos outros jogadores? | ... | ... quanto tempo você passa customizando seu personagem durante a criação dele? |
-|----------------------|---------------|-------|-------|--------------------------------------------------------|-----|------------------------------|
-|  6/16/20 9:25        | Sia Wainwright | Zats | sia_wainwirght1992@gmail.com | 1 | ... | Frequentemente |                                                                 
-|  6/16/20 11:00       | Wiktoria Becker |Franklin | wilkit@example.com       | 5 | ... | Frequentemente |
-|  6/16/20 13:56       | Ellie-May Cervantes | Zats | eliane@yahoo.com | 2 | ... | Pouquíssimo tempo |                                                              
-|  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
-| ... | ... | ... | ... | ... | ... | ... |
-
-Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
-  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
-  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
-  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
-  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
-  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
-  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
-  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
-  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
-  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
-  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
-  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
-  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
-  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
-  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
-  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
-  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
-  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
-  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
-  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
-
-Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
-  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
-    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
-    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
-  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
-    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
-    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
-  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
-    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
-    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
-
-
 
 ## Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless
 
