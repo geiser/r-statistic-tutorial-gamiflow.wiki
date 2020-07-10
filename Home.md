@@ -19,7 +19,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
     * [Scripts para identificação e remoção de respostas descuidadas](Identificação-e-remoção-das-respostas-descuidadas#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 * [2da Etapa: Realizando dos testes de hipóteses para as médias](#)
   * [Método 1: Como é feito usando o pacote rstatix](#)
-  * [Método 2: Como é feito usando na app statistic.geiser.tech](Testes de hipóteses para as médias na statistic.geiser.tech)
+  * [Método 2: Como é feito usando na app statistic.geiser.tech](Testes-de-hipóteses-para-as-médias-na-statistic.geiser.tech)
 
 ## 2da Etapa: Realizando dos testes de hipóteses para as médias
 
