@@ -89,7 +89,7 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos) e nos “cenários sem gamificação” (grupo controle)
 
-Dados necessários: Tabela anonimizada da predisposição (DFS) e experiência de fluxo (FSS) (exemplo no arquivo <../data/fss-dfs.csv>) 
+Dados necessários: Tabela anonimizada da predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo no arquivo <../data/fss-dfs.csv>) 
 
  | UserID | `cenario` | `fss.media` | `fss.dimensao1` | ... |  `fss.dimensao9` | `dfs.media` | `dfs.dimensao1` | ... |  `dfs.dimensao9` |  
  |--------|-----------|-------------|-----------------|-----|------------------|-------------|-----------------|-----|------------------|
@@ -103,17 +103,8 @@ Para valores númericos decimais nas dimensões/componentes da experiência de f
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
-  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
-    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` no questionario QPJ-Br 
-    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
-  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
-    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`  no questionario QPJ-Br
-    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
-  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
-    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
-    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
-  * Os valores da coluna `media` representam a média da experiência de fluxo
-  * Os valores das colunas `dimensao1` até `dimensao9` representam respetivamente:
+  * Os valores da coluna `fss.media` representam a média da experiência de fluxo
+  * Os valores das colunas `fss.dimensao1` até `fss.dimensao9` representam respetivamente:
     * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
     * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
     * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
@@ -123,6 +114,17 @@ Para valores númericos decimais nas dimensões/componentes da experiência de f
     * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
     * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+  * Os valores da coluna `dfs.media` representam a média da predisposição da experiência de fluxo
+  * Os valores das colunas `dfs.dimensao1` até `dfs.dimensao9` representam respetivamente:
+    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
+    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
+    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
+    * A predisposição na perceção do _feedback_ como `dimensao4`
+    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5`
+    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6`
+    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
+    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
+    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
@@ -130,7 +132,20 @@ Recomendações:
 
 ### Teste de hipótese H4
 
-Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+* **Hipótese Nula (H<sub>atl</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+
+Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisposição na experiência de fluxo (DFS), experiência de fluxo (FSS) (exemplo no arquivo <../data/qpj-fss-dfs.csv>) 
+
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `fss.media` | `fss.dimensao1` | ... |  `fss.dimensao9` | `dfs.media` | `dfs.dimensao1` | ... |  `dfs.dimensao9` |  
+ |--------|-----------|--------------|----------|-----------|-------------|-----------------|-----|------------------|-------------|------------------|------|------------------|
+ | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 | 
+ | c0ec43e5 | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |  
+ | 8d9eca7e | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |
+ | 500813fb | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |
+ |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
+
+
 
 ## Teste de hipóteses em referência ao engajamento
 
