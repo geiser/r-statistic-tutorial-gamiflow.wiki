@@ -18,7 +18,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
       * [Método 2: Variabilidade da resposta intraindividual (VRI)](02-Identificação-e-remoção-das-respostas-descuidadas#método-2-variabilidade-da-resposta-intraindividual-vri)
     * [Scripts para identificação e remoção de respostas descuidadas](02-Identificação-e-remoção-das-respostas-descuidadas#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 * 2da Etapa: Realizando dos testes de hipóteses para as médias
-  * [Método 1: Como é feito usando o pacote rstatix](#03-Testes-de-hipóteses-para-as-médias-com-o-pacote-rstatix)
+  * [Método 1: Como é feito usando o pacote rstatix](03-Testes-de-hipóteses-para-as-médias-com-o-pacote-rstatix)
   * [Método 2: Como é feito usando na app statistic.geiser.tech](04-Testes-de-hipóteses-para-as-médias-na-statistic.geiser.tech)
 
 
