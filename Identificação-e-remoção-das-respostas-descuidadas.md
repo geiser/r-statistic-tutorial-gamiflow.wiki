@@ -1,17 +1,21 @@
 # Identificação e remoção das respostas descuidadas
 
 **Conteúdo**
-* [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
-* [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
-  * [Passo 1: Definir a tabela anonimizada dos participantes](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
-  * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
+* [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
+* [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
+  * [Método 1: Índice de sequencia repetida mais longa comum](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
+  * [Método 2: Variabilidade da resposta intraindividual (VRI)](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
 * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-a-anonimização-dos-dados)
 
-## Como é feita a remoção de respostas descuidadas empregando o pacote careless
+## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
+
+
+
+## Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless
 
 Os dois métodos fundamentais para efetuar a remoção de respostas descuidadas são:
-1. D
-2. E
+1. Método 1: Índice de sequencia repetida mais longa comum
+2. Método 2: Variabilidade da resposta intraindividual (VRI)
 
 ### Método 1: Índice de sequencia repetida mais longa comum
 
@@ -55,7 +59,7 @@ Não há nenhuma regra geral para definir valores de corte baseado no índice da
 mas pode ser considerado como regra, índices com sequencias mais longas do que 2/3 parte do número total do itens.
 
 
-## Variabilidade da resposta intraindividual 
+## Método 2: Variabilidade da resposta intraindividual (VRI)
 
 A variabilidade da resposta intraindividual (VRI) é semelhante ao índice de sequência repetida mais longa comum da função `longstring()`.
 Esse indicador é definido como o desvio padrão de respostas de um indivíduo.
