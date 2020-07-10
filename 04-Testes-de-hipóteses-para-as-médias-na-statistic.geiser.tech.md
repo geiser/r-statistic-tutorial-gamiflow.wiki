@@ -48,13 +48,13 @@ Recomendações:
 
 Dados necessários: Tabela anonimizada da experiência de fluxo e perfis de jogador (exemplo no arquivo <../data/fss-qpj.csv>) 
 
-| UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... |  `dimensao9` |  
-|--------|---------|---------|-------------|-----|--------------|
-| 7b3f904c | gamificado | 1.25 | 4.20 | ... | 4.23 | 
-| c0ec43e5 | não gamificado | 2.45 | 3.45 | ... | 1.23 | 
-| 8d9eca7e | gamificado | 4.20 | 2.65 | ... | 2.25 | 
-| 500813fb | não gamificado | 3.75 | 1.55 | ... | 2.45 |
-|  ... |  ... |  ... |  ... |  ... |  ... | 
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... |  `dimensao9` |  
+ |--------|---------|---------|-------------|-----|--------------|
+ | 7b3f904c | gamificado | 1.25 | 4.20 | ... | 4.23 | 
+ | c0ec43e5 | não gamificado | 2.45 | 3.45 | ... | 1.23 | 
+ | 8d9eca7e | gamificado | 4.20 | 2.65 | ... | 2.25 | 
+ | 500813fb | não gamificado | 3.75 | 1.55 | ... | 2.45 |
+ |  ... |  ... |  ... |  ... |  ... |  ... | 
 
 Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
   
