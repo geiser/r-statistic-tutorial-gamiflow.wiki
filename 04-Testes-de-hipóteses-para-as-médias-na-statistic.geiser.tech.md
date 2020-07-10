@@ -1,5 +1,7 @@
 # Testes de hipóteses para as médias na statistic.geiser.tech
 
+Pode executar o 
+
 [https://statistic.geiser.tech/](https://statistic.geiser.tech/)
 
 ## Teste de hipóteses em referência na experiência de engajamento
@@ -40,8 +42,6 @@ Recomendações:
 * Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 ### Teste de hipótese H2
-
-
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa na experiência de fluxo dos participantes com diferentes perfis de jogador  nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos) e nos “cenários sem gamificação” (grupo controle)
@@ -86,7 +86,47 @@ Recomendações:
 
 ### Teste de hipótese H3
 
-Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos) e nos “cenários sem gamificação” (grupo controle)
+
+Dados necessários: Tabela anonimizada da predisposição (DFS) e experiência de fluxo (FSS) (exemplo no arquivo <../data/fss-dfs.csv>) 
+
+ | UserID | `cenario` | `fss.media` | `fss.dimensao1` | ... |  `fss.dimensao9` | `dfs.media` | `dfs.dimensao1` | ... |  `dfs.dimensao9` |  
+ |--------|-----------|-------------|-----------------|-----|------------------|-------------|-----------------|-----|------------------|
+ | 7b3f904c | gamificado | 4.25 | 4.20 | ... | 2.34 | 2.26 | 2.35 | ... | 3.35 | 
+ | c0ec43e5 | não gamificado | 4.55 | 2.20 | ... | 1.34 | 1.34 | 2.25 | ... | 2.15 |  
+ | 8d9eca7e | gamificado | 3.65 | 1.20 | ... | 1.34 | 1.23 | 2.33 | ... | 2.45 | 
+ | 500813fb | não gamificado | 4.35 | 2.20 | ... | 1.34 | 1.23 | 2.45 | ... | 1.65 |
+ |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | 
+
+Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` no questionario QPJ-Br 
+    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`  no questionario QPJ-Br
+    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
+    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
+  * Os valores da coluna `media` representam a média da experiência de fluxo
+  * Os valores das colunas `dimensao1` até `dimensao9` representam respetivamente:
+    * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
+    * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
+    * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
+    * A experiência na perceção do _feedback_ como `dimensao4`
+    * A experiência na perceção da _concentração_ na atividade de interesse como `dimensao5`
+    * A experiência na perceção do _controle_ na atividade de interesse como `dimensao6`
+    * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
+    * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
+    * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+
+Recomendações:
+* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+
 
 ### Teste de hipótese H4
 
