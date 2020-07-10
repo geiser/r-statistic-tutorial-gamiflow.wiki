@@ -9,20 +9,17 @@
 
 ## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
 
+### Tabela anonimizada de predisposição na experiência de fluxo (survey-dfs.csv)
 
+Arquivo na pasta "data" do projeto com o nome <../data/survey-dfs.csv>
 
-### Tabela com respostas anonimizadas da predisposição na experiência de fluxo (survey-dfs.csv)
-
-Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) - Site por meio do qual você coletou as respostas e mova o arquivo na pasta "raw-data" do projeto com o nome <../data/survey-dfs.csv>
-
-
-  nome | nascimento | email | ... | atividade | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `media` | `Q1` | `Q2` | ... | `Q36`  
-  -----|------------|-------|-----|-----------|-------------|-------------|-----|--------------|---------|------|------|-----|------
-  Sia Wainwright | 02-04-1999 | sia_wainwirght1992@gmail.com | ... | lições de matemática | 1.25 | 4.20 | ... | 2.33 | 4.23 | 2 | 4 | ... | 5 
-  Jamila Weeks | 12-01-1995 | jamila2003@gmail.com | ... | lições de matemática | 2.45 | 3.45 | ... | 3.25 | 1.23 | 3 | 2 | ... | 2 
-  Albert Silva | 31-03-1984 | albert.silva@hotmail.com | ... |  lições de matemática | 4.20 | 2.65 | ... | 1.25 | 2.25 | 1 | 5 | ... | 1 
-  Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lições de matemática | 3.75 | 1.55 | ... | 1.35 | 2.45 | 5 | 1 | ... | 2 
-  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
+  UserID | ... | `media` | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `Q1` | `Q2` | ... | `Q36`  
+  -------|-----|---------|-------------|-------------|-----|--------------|------|------|-----|-------
+  7b3f904c | ... | 1.25 | 4.20 | 2.33 | ... | 4.23 | 2 | 4 | ... | 5 
+  c0ec43e5 | ... | 2.45 | 3.45 | 3.25 | ... | 1.23 | 3 | 2 | ... | 2 
+  8d9eca7e | ... | 4.20 | 2.65 | 1.25 | ... | 2.25 | 1 | 5 | ... | 1 
+  500813fb | ... | 3.75 | 1.55 | 1.35 | ... | 2.45 | 5 | 1 | ... | 2 
+  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... 
 
 Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
