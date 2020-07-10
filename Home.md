@@ -11,13 +11,12 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
       * [Passo 1: Definir a tabela anonimizada dos participantes](Anonimização-dos-dados#passo-1-definir-a-tabela-anonimizada-dos-participantes)
       * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](Anonimização-dos-dados#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
     * [Scripts para a anonimização dos dados](Anonimização-dos-dados#scripts-para-a-anonimização-dos-dados)
-  * [Removendo as respostas descuidadas](Removendo-as-respostas-descuidadas)
-    * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
-    * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
-      * [Método 1: Índice de sequencia repetida mais longa comum](#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
-      * [Método 2: Variabilidade da resposta intraindividual (VRI)](#método-2-variabilidade-da-resposta-intraindividual-vri)
-    * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
-
+  * [Identificação e remoção das respostas descuidadas](Identificação-e-remoção-das-respostas-descuidadas)
+    * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](Identificação-e-remoção-das-respostas-descuidadas#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
+    * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](Identificação-e-remoção-das-respostas-descuidadas#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
+      * [Método 1: Índice de sequencia repetida mais longa comum](Identificação-e-remoção-das-respostas-descuidadas#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
+      * [Método 2: Variabilidade da resposta intraindividual (VRI)](Identificação-e-remoção-das-respostas-descuidadas#método-2-variabilidade-da-resposta-intraindividual-vri)
+    * [Scripts para identificação e remoção de respostas descuidadas](Identificação-e-remoção-das-respostas-descuidadas#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 
 
 ## 1ra Etapa: Tratamento prévio dos dados
