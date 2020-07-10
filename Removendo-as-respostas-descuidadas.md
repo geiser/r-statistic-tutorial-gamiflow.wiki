@@ -15,7 +15,7 @@ A forma classica de detectar respostas descuidadas é empregar a função longst
 O índice é definida como a medida da sequência consecutiva mais longa de respostas idênticas de uma pessoa.
 Por exemplo, imagine que alguem apresenta o seguinte conjunto de respostas para um questionario (QPJ-BR, FSS ou DFS) com respostas na escala 1-5:
 
-````r
+```r
 x <- c(4 , 4 , 4 , 3 , 3 , 3 , 3 , 3 , 4 , 4)
 ```
 
