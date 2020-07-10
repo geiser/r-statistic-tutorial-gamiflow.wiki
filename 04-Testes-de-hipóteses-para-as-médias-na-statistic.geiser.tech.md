@@ -50,10 +50,10 @@ Dados necessários: Tabela anonimizada da experiência de fluxo e perfis de joga
 
  | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... |  `dimensao9` |  
  |--------|-----------|--------------|----------|-----------|---------|-------------|-----|--------------|
- | 7b3f904c | gamificado | 1.25 | 4.20 | 2.34 | 4.23 | 2.35 | ... | 3.45 | 
- | c0ec43e5 | não gamificado | 1.25 | 4.20 | 2.34 | 4.23 | 2.35 | ... | 3.45 |  
- | 8d9eca7e | gamificado | 1.25 | 4.20 | 2.34 | 4.23 | 2.35 | ... | 3.45 | 
- | 500813fb | não gamificado | 1.25 | 4.20 | 2.34 | 4.23 | 2.35 | ... | 3.45 | 
+ | 7b3f904c | gamificado | 1.25 | 4.20 | 2.34 | 2.26 | 2.35 | ... | 3.35 | 
+ | c0ec43e5 | não gamificado | 2.35 | 3.20 | 1.34 | 1.23 | 2.35 | ... | 1.25 |  
+ | 8d9eca7e | gamificado | 1.45 | 1.20 | 1.34 | 1.23 | 4.55 | ... | 3.75 | 
+ | 500813fb | não gamificado | 2.25 | 3.20 | 1.34 | 4.33 | 2.25 | ... | 2.53 | 
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | 
 
 Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
