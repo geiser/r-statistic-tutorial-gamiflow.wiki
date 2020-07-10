@@ -22,28 +22,33 @@ x <- c(4 , 4 , 4 , 3 , 3 , 3 , 3 , 3 , 4 , 4)
 O índice de sequência repetida mais longa de respostas idênticas seria 5, já que a pessoa fornece a mesma resposta (`3`) cinco vezes seguidas.
 A lógica do índice de `longstring` é simples, se uma pessoa der a mesma resposta consecutiva em um questionario, isso pode ser considerado uma indicação de resposta descuidada.
 
-Agora, vamos aplicar longstring() nas respostas no questionário de predisposição da experiência de fluxo (DFS).
+Agora, vamos aplicar `longstring()` nas respostas no questionário de predisposição da experiência de fluxo (DFS).
+Previo a isso, selecionamos apenas respostas para os itens que iniciam com a letra Q, para isso empregamos o comando
+`select` e `starts_with`. Assim, aplicamos a função `longstring` nas respostas selecionadas na tabela `question_df_dat` e
+salvamos os índies na variável `careless_dfs_long`.
 
 ```r
 questions_dfs_dat <- select(dfs_dat, starts_with("Q")) # selecionar apenas respostas nas questões "Q"
-```
-
-```r
 (careless_dfs_long <- longstring(questions_dfs_dat))
 ```
 <pre>
-[1]  7  6  7  5  5  3  3  5  3  2 36  3  3  5  2  3  3  4  5  5  4  4  6  5  4  3 33  2  2  2  4  3
-[33]  4  2  3  3  3  3  2  2  2  3  3  2  5  3  5  4  5  5  4  4  4  4  4  4  3  5  3  4
+[1]   7  6  36  7  5  5  3  3  5  3  2  3  3  5  2  3  3  4  5  33  4  4  6  5  4  3  2  2  2  4  3  5
+[33]  4  2   3  3  3  3  2  2  2  3  3  2  5  3  5  4  5  5  4  4  4  4  4  4  3  5  3  4
 </pre>
 
-De acordo com esses resultados a maioria dos indices de longstring estão no intervalo de 3 até 7, mas há alguns longstring com valores muitos altos como de 36 e 33. Para melhor identificação deles vamos empregar vamos a graficar os resultados do longstring num boxplot empregando o comando:
+De acordo com esses resultados a maioria dos índices de sequência repetida estão no intervalo de 3 até 7,
+mas há alguns índices com valores muitos altos, com valores de 36 e 33. Para melhor identificação das
+respostas descuidadas fazemos boxplot dos índices empregando o comando:
 
 ```r
 Boxplot(careless_dfs_long, main = "Boxplot do Longstring para o DFS")
 ```
+![careless boxplot for DFS](figs/careless_dfs_boxplot.png)
 
-O boxplot mostra que as observações 11 e 27 têm claramente valores muito altos no longstring() - outliers, indicando que eles podem respostas descuidadas com indices de 36 e 33, respetivamente.
-Não há nenhuma regra geral para os valores de corte baseado no índice da funçao longstring(), mas em principio pode ser considerado como regra índices com sequencias mais longas do que 2/3 parte do número total do itens.
+O boxplot mostra que as observações 3 e 20 têm claramente valores muito altos no índices de sequência repetida,
+indicando que eles correspondem a respostas descuidadas.
+Não há nenhuma regra geral para definir valores de corte baseado no índice da funçao `longstring()`,
+mas pode ser considerado como regra, índices com sequencias mais longas do que 2/3 parte do número total do itens.
 
 
 ## Variabilidade da resposta intraindividual 
