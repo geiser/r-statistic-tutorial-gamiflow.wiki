@@ -5,7 +5,7 @@
 * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
   * [Método 1: Índice de sequencia repetida mais longa comum](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
   * [Método 2: Variabilidade da resposta intraindividual (VRI)](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
-* [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-a-anonimização-dos-dados)
+* [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 
 ## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
 
