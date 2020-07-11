@@ -160,15 +160,15 @@ Para valores númericos decimais, usar "." como separador decimal.
     <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
   * Os valores da coluna `dfs.media` representam a média da predisposição da experiência de fluxo
   * Os valores das colunas `dfs.dimensao1` até `dfs.dimensao9` representam respetivamente:
-    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
-    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
-    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
-    * A predisposição na perceção do _feedback_ como `dimensao4`
-    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5`
-    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6`
-    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
-    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
-    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dfs.dimensao1`
+    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dfs.dimensao2`
+    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dfs.dimensao3`
+    * A predisposição na perceção do _feedback_ como `dfs.dimensao4`
+    * A predisposição na perceção da _concentração_ na atividade de interesse como `dfs.dimensao5`
+    * A predisposição na perceção do _controle_ na atividade de interesse como `dfs.dimensao6`
+    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dfs.dimensao7`
+    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dfs.dimensao8`
+    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dfs.dimensao9`
   * Os valores da coluna `fss.media` representam a média da experiência de fluxo
   * Os valores das colunas `fss.dimensao1` até `fss.dimensao9` representam respetivamente:
     * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `fss.dimensao1`
@@ -183,7 +183,6 @@ Para valores númericos decimais, usar "." como separador decimal.
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
-
 
 
 ## Teste de hipóteses em referência ao engajamento
@@ -318,15 +317,15 @@ Para valores númericos decimais, usar "." como separador decimal.
     <pre>imersao = (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
   * Os valores da coluna `dfs.media` representam a média da predisposição da experiência de fluxo
   * Os valores das colunas `dfs.dimensao1` até `dfs.dimensao9` representam respetivamente:
-    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
-    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
-    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
-    * A predisposição na perceção do _feedback_ como `dimensao4`
-    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5`
-    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6`
-    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
-    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
-    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dfs.dimensao1`
+    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dfs.dimensao2`
+    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dfs.dimensao3`
+    * A predisposição na perceção do _feedback_ como `dfs.dimensao4`
+    * A predisposição na perceção da _concentração_ na atividade de interesse como `dfs.dimensao5`
+    * A predisposição na perceção do _controle_ na atividade de interesse como `dfs.dimensao6`
+    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dfs.dimensao7`
+    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dfs.dimensao8`
+    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dfs.dimensao9`
   * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
@@ -340,7 +339,7 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 
-Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+Dados necessários: Tabela anonimizada dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
 
  | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
  |--------|-----------|------------|------------|-------------|
@@ -369,20 +368,30 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 
-Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/qpj-prepos.csv>) 
 
- | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
- |--------|-----------|------------|------------|-------------|
- | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
- | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
- | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
- | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
- | ... | ... | ... | ... | ... | 
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `pos.nota` | `pre.nota` | `dif.nota` |
+ |--------|-----------|--------------|----------|-----------|------------|------------|------------|
+ | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 2.50 | 2.25 | 1.35 | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 3.45 | 1.25 | 1.15 | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 2.15 | 2.33 | 4.25 | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | ... | ... | ... | 
+
 
 Para valores númericos decimais, usar "." como separador decimal. 
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` no questionario QPJ-Br 
+    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`  no questionario QPJ-Br
+    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
+    <pre>imersao = (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
   * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
   * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
@@ -397,20 +406,33 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 
-Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+Dados necessários: Tabela anonimizada de predisposição na experiência de fluxo (DFS) e dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/dfs-prepos.csv>) 
 
- | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
- |--------|-----------|------------|------------|-------------|
- | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
- | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
- | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
- | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
- | ... | ... | ... | ... | ... | 
+
+ | UserID | `cenario` | `media` | `dimensao1` | ... | `dimensao9` | `pos.nota` | `pre.nota` | `dif.nota` |
+ |--------|-----------|---------|-------------|-----|-------------|------------|------------|------------|
+ | 7b3f904c | gamificado | 2.33 | 1.23 | ... | 2.44 | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 2.50 | 2.75 | ... | 3.25 | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 2.35 | 2.28 | ... | 1.15 | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 1.33 | 2.13 | ... | 2.33 | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
+
 
 Para valores númericos decimais, usar "." como separador decimal. 
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `media` representam a média da predisposição da experiência de fluxo
+  * Os valores das colunas `dimensao1` até `dimensao9` representam respetivamente:
+    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
+    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
+    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
+    * A predisposição na perceção do _feedback_ como `dimensao4`
+    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5`
+    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6`
+    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
+    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
+    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
   * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
   * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
