@@ -298,9 +298,9 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
  | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... | `dimensao9` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` |   
  |--------|-----------|--------------|----------|-----------|---------|-------------|-----|-------------|----------|---------------------|--------------|------------|-----|-------------|
  | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 100 | 4200 | 234 | 226 | ... | 335 |   
- | c0ec43e5 | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 130 | 5260 | 214 | 226 | ... | 435 |     
- | 8d9eca7e | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 200 | 5630 | 234 | 287 | ... | 352 |  
- | 500813fb | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 |  150 | 4225 | 234 | 246 | ... | 305 |
+ | c0ec43e5 | não gamificado | 2.33 | 1.23 | 1.55 | 3.45 | 1.33 | ... | 2.34 | 130 | 5260 | 214 | 226 | ... | 435 |     
+ | 8d9eca7e | gamificado | 3.45 | 2.20 | 3.34 | 3.45 | 2.25 | ... | 3.35 | 200 | 5630 | 234 | 287 | ... | 352 |  
+ | 500813fb | não gamificado | 4.54 | 4.22 | 2.35 | 4.75 | 1.25 | ... | 4.34 |  150 | 4225 | 234 | 246 | ... | 305 |
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 
 Para valores númericos decimais, usar "." como separador decimal. 
@@ -337,20 +337,23 @@ Recomendações:
 
 ### Teste de hipótese H9
 
-Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: 
 
 ### Teste de hipótese H10
 
-Não há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 
 ### Teste de hipótese H11
 
-Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+
 
 ### Teste de hipótese H12
 
-Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
-
-
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
 
 
