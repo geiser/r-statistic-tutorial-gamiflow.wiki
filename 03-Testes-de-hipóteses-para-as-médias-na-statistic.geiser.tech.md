@@ -340,6 +340,21 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 
+Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/pre-pos.csv>) 
+
+ | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.score` |
+ |--------|-----------|------------|------------|-------------|
+ | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | 
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
+  * 
 
 Recomendações:
 * Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
