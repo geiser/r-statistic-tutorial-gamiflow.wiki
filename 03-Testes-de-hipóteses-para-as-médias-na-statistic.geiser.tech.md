@@ -260,11 +260,11 @@ Dados necessários: Tabela anonimizada de predisposição da experiência de flu
 
  | UserID | `cenario` | `media` | `dimensao1` | ... |  `dimensao9` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` | 
  |--------|-----------|---------|-------------|-----|--------------|----------|---------------------|--------------|--------------|-----|-------------|
- | 7b3f904c | gamificado | 2.34 | 1.25 | ... | 4.38 | 100 | 4200 | 234 | 226 | ... | 335 | 100 | 
- | c0ec43e5 | não gamificado | 4.54 | 1.55 | ... | 2.33 | 130 | 5260 | 214 | 226 | ... | 435 | 102 |   
- | 8d9eca7e | gamificado | 3.34 | 2.25 | ... | 2.46 | 200 | 5630 | 234 | 287 | ... | 352 | 133 |  
- | 500813fb | não gamificado | 4.33 | 1.20 | ... | 3.38 | 150 | 4225 | 234 | 246 | ... | 305 | 120 |  
- | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
+ | 7b3f904c | gamificado | 2.34 | 1.25 | ... | 4.38 | 100 | 4200 | 234 | 226 | ... | 335 | 
+ | c0ec43e5 | não gamificado | 4.54 | 1.55 | ... | 2.33 | 130 | 5260 | 214 | 226 | ... | 435 |   
+ | 8d9eca7e | gamificado | 3.34 | 2.25 | ... | 2.46 | 200 | 5630 | 234 | 287 | ... | 352 |  
+ | 500813fb | não gamificado | 4.33 | 1.20 | ... | 3.38 | 150 | 4225 | 234 | 246 | ... | 305 |  
+ | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
 Para valores númericos decimais, usar "." como separador decimal. 
   
@@ -295,13 +295,13 @@ Recomendações:
 
 Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisposição na experiência de fluxo (DFS) e engajamento (exemplo no arquivo <../data/qpj-dfs-engajamento.csv>) 
 
- | UserID | `cenario` | `realizacao` | `social` | `imersao` | `dfs.media` | `dfs.dimensao1` | ... |  `dfs.dimensao9` | `fss.media` | `fss.dimensao1` | ... |  `fss.dimensao9`|  
- |--------|-----------|--------------|----------|-----------|-------------|-----------------|-----|------------------|-------------|------------------|------|------------------|
- | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 | 
- | c0ec43e5 | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |  
- | 8d9eca7e | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |
- | 500813fb | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |
- |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... | `dimensao9` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` |   
+ |--------|-----------|--------------|----------|-----------|---------|-------------|-----|-------------|----------|---------------------|--------------|------------|-----|-------------|
+ | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 100 | 4200 | 234 | 226 | ... | 335 |   
+ | c0ec43e5 | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 130 | 5260 | 214 | 226 | ... | 435 |     
+ | 8d9eca7e | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 200 | 5630 | 234 | 287 | ... | 352 |  
+ | 500813fb | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 |  150 | 4225 | 234 | 246 | ... | 305 |
+ |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 
 Para valores númericos decimais, usar "." como separador decimal. 
   
@@ -327,17 +327,8 @@ Para valores númericos decimais, usar "." como separador decimal.
     * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
     * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
     * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
-  * Os valores da coluna `fss.media` representam a média da experiência de fluxo
-  * Os valores das colunas `fss.dimensao1` até `fss.dimensao9` representam respetivamente:
-    * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `fss.dimensao1`
-    * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `fss.dimensao2`
-    * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `fss.dimensao3`
-    * A experiência na perceção do _feedback_ como `fss.dimensao4`
-    * A experiência na perceção da _concentração_ na atividade de interesse como `fss.dimensao5`
-    * A experiência na perceção do _controle_ na atividade de interesse como `fss.dimensao6`
-    * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `fss.dimensao7`
-    * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `fss.dimensao8`
-    * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `fss.dimensao9`
+  * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
+    indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
