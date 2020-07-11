@@ -338,22 +338,38 @@ Recomendações:
 ### Teste de hipótese H9
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
-* **Hipótese Alternativa (H<sub>alt</sub>)**: 
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+
+
+Recomendações:
+* Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
+* Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
+
 
 ### Teste de hipótese H10
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 
+Recomendações:
+* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+
 ### Teste de hipótese H11
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+
+Recomendações:
+* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
 
 
 ### Teste de hipótese H12
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+
+Recomendações:
+* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+
 
 
