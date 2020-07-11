@@ -133,7 +133,7 @@ Recomendações:
 ### Teste de hipótese H4
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
-* **Hipótese Nula (H<sub>atl</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+* **Hipótese Alternativa (H<sub>atl</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
 
 Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisposição na experiência de fluxo (DFS), experiência de fluxo (FSS) (exemplo no arquivo <../data/qpj-fss-dfs.csv>) 
 
@@ -146,16 +146,67 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
 
-
 ## Teste de hipóteses em referência ao engajamento
 
 ### Teste de hipótese H5
 
-Não há diferença significativa no engajamento dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no engajamento dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no engajamento dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
+
+Dados necessários: Tabela anonimizada do engajamento (exemplo no arquivo <../data/engagement.csv>) 
+
+ | UserID | `cenario` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` |  
+ |--------|-----------|----------|---------------------|--------------|--------------|-----|-------------|
+ | 7b3f904c | gamificado | 100 | 4200 | 234 | 226 | ... | 335 | 
+ | c0ec43e5 | não gamificado | 235 | 3200 | 134 | 123 | ... | 125 |  
+ | 8d9eca7e | gamificado | 145 | 1200 | 134 | 155 | ... | 375 | 
+ | 500813fb | não gamificado | 225 | 3200 | 147 | 233 | ... | 253 | 
+ | ... | ... | ... | ... | ... | ... | ... | ... |
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
+  * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
+    indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
+
+Recomendações:
+* Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
+* Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
+
 
 ### Teste de hipótese H6
 
-Não há diferença significativa no engajamento dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no engajamento dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
+* **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no engajamento dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
+
+Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e do engajamento (exemplo no arquivo <../data/qpj-engagement.csv>) 
+
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` |  
+ |--------|-----------|--------------|----------|-----------|----------|---------------------|--------------|--------------|-----|-------------|
+ | 7b3f904c | gamificado | 2.34 | 1.25 | 4.38 | 100 | 4200 | 234 | 226 | ... | 335 | 
+ | c0ec43e5 | não gamificado | 2.30 | 5.65 | 4.33 | 235 | 3200 | 134 | 123 | ... | 125 |  
+ | 8d9eca7e | gamificado | 1.23 | 3.56 | 4.53 | 145 | 1200 | 134 | 155 | ... | 375 | 
+ | 500813fb | não gamificado | 1.33 | 2.66 | 2.45 | 225 | 3200 | 147 | 233 | ... | 253 | 
+ | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` no questionario QPJ-Br 
+    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
+  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
+    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`  no questionario QPJ-Br
+    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
+  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
+    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
+  * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
+    indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
+
+
 
 ### Teste de hipótese H7
 
