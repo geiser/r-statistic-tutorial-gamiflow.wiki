@@ -89,9 +89,9 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa na experiência de fluxo para participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos) e nos “cenários sem gamificação” (grupo controle)
 
-Dados necessários: Tabela anonimizada da predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo no arquivo <../data/fss-dfs.csv>) 
+Dados necessários: Tabela anonimizada da predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo no arquivo <../data/dfs-fss.csv>) 
 
- | UserID | `cenario` | `dfs.media` | `dfs.dimensao1` | ... |  `dfs.dimensao9` | `fss.media` | `fss.dimensao1` | ... |  `fss.dimensao9` |  
+ | UserID | `cenario` | `media.dfs` | `dimensao1.dfs` | ... |  `dimensao9.dfs` | `media.fss` | `dimensao1.fss` | ... |  `dimensao9.fss` |  
  |--------|-----------|-------------|-----------------|-----|------------------|-------------|-----------------|-----|------------------|
  | 7b3f904c | gamificado | 4.25 | 4.20 | ... | 2.34 | 2.26 | 2.35 | ... | 3.35 | 
  | c0ec43e5 | não gamificado | 4.55 | 2.20 | ... | 1.34 | 1.34 | 2.25 | ... | 2.15 |  
@@ -103,28 +103,28 @@ Para valores númericos decimais nas dimensões/componentes da experiência de f
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
-  * Os valores da coluna `dfs.media` representam a média da predisposição da experiência de fluxo
-  * Os valores das colunas `dfs.dimensao1` até `dfs.dimensao9` representam respetivamente:
-    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
-    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
-    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
-    * A predisposição na perceção do _feedback_ como `dimensao4`
-    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5`
-    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6`
-    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
-    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
-    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
-  * Os valores da coluna `fss.media` representam a média da experiência de fluxo
-  * Os valores das colunas `fss.dimensao1` até `fss.dimensao9` representam respetivamente:
-    * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
-    * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2`
-    * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3`
-    * A experiência na perceção do _feedback_ como `dimensao4`
-    * A experiência na perceção da _concentração_ na atividade de interesse como `dimensao5`
-    * A experiência na perceção do _controle_ na atividade de interesse como `dimensao6`
-    * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
-    * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
-    * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
+  * Os valores da coluna `media.dfs` representam a média da predisposição da experiência de fluxo
+  * Os valores das colunas `dimensao1.dfs` até `dimensao9.dfs` representam respetivamente:
+    * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1.dfs`
+    * A predisposição na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2.dfs`
+    * A predisposição na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3.dfs`
+    * A predisposição na perceção do _feedback_ como `dimensao4.dfs`
+    * A predisposição na perceção da _concentração_ na atividade de interesse como `dimensao5.dfs`
+    * A predisposição na perceção do _controle_ na atividade de interesse como `dimensao6.dfs`
+    * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7.dfs`
+    * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8.dfs`
+    * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9.dfs`
+  * Os valores da coluna `media.fss` representam a média da experiência de fluxo
+  * Os valores das colunas `dimensao1.fss` até `dimensao9.fss` representam respetivamente:
+    * A experiência na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1.fss`
+    * A experiência na perceção da _fusão ação e atenção_ na atividade de interesse como `dimensao2.fss`
+    * A experiência na perceção dos _objetivos claros_ na atividade de interesse como `dimensao3.fss`
+    * A experiência na perceção do _feedback_ como `dimensao4.fss`
+    * A experiência na perceção da _concentração_ na atividade de interesse como `dimensao5.fss`
+    * A experiência na perceção do _controle_ na atividade de interesse como `dimensao6.fss`
+    * A experiência na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7.fss`
+    * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8.fss`
+    * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9.fss`
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
