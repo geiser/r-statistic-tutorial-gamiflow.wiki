@@ -7,7 +7,6 @@
   * [Método 2: Variabilidade da resposta intraindividual (VRI)](#método-2-variabilidade-da-resposta-intraindividual-vri)
 * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 
-***
 
 ## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
 
