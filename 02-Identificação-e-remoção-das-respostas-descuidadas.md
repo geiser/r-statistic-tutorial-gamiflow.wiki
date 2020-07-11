@@ -1,3 +1,5 @@
+# Identificação e remoção das respostas descuidadas
+
 **Conteúdo**
 * [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
 * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
@@ -5,7 +7,7 @@
   * [Método 2: Variabilidade da resposta intraindividual (VRI)](#método-2-variabilidade-da-resposta-intraindividual-vri)
 * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 
-# Identificação e remoção das respostas descuidadas
+***
 
 ## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
 
