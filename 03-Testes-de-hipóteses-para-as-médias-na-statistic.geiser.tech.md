@@ -315,7 +315,7 @@ Para valores númericos decimais, usar "." como separador decimal.
     <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
   * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
     média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
-    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
+    <pre>imersao = (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
   * Os valores da coluna `dfs.media` representam a média da predisposição da experiência de fluxo
   * Os valores das colunas `dfs.dimensao1` até `dfs.dimensao9` representam respetivamente:
     * A predisposição na perceção do _balanço de desafio/habilidade_ na atividade de interesse como `dimensao1`
@@ -340,9 +340,9 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes nos “cenários de aprendizagem com diferentes designs gamificados” (grupos de tratamentos)  e no “cenários sem gamificação” (grupo controle)
 
-Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/pre-pos.csv>) 
+Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
 
- | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.score` |
+ | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
  |--------|-----------|------------|------------|-------------|
  | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
  | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
@@ -353,8 +353,11 @@ Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-
 Para valores númericos decimais, usar "." como separador decimal. 
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
-  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
-  * 
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
+    <pre>dif.nota = pos.nota - pre.nota</pre>
 
 Recomendações:
 * Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
@@ -366,6 +369,26 @@ Recomendações:
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamentos) e no “cenário sem gamificação” (grupo controle)
 
+Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+
+ | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
+ |--------|-----------|------------|------------|-------------|
+ | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | 
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
+    <pre>dif.nota = pos.nota - pre.nota</pre>
+
+
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
 
@@ -373,6 +396,26 @@ Recomendações:
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição nos “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
+
+Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+
+ | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
+ |--------|-----------|------------|------------|-------------|
+ | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | 
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
+    <pre>dif.nota = pos.nota - pre.nota</pre>
+
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
@@ -382,6 +425,25 @@ Recomendações:
 
 * **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
 * **Hipótese Alternativa (H<sub>alt</sub>)**: Há diferença significativa no aprendizado dos participantes com diferentes níveis de predisposição e diferentes perfis de jogador nos “cenários de aprendizagem com diferentes design gamificados” (grupos de tratamento) e no “cenário sem gamificação” (grupo controle).
+
+Dados necessários: Tabela de dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
+
+ | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
+ |--------|-----------|------------|------------|-------------|
+ | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
+ | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
+ | 8d9eca7e | gamificado | 6.20 | 4.20 | 2.00 |
+ | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
+ | ... | ... | ... | ... | ... | 
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
+  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
+    <pre>dif.nota = pos.nota - pre.nota</pre>
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
