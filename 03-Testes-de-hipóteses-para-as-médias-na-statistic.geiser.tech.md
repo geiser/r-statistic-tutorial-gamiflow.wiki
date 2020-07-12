@@ -341,7 +341,7 @@ Recomendações:
 
 Dados necessários: Tabela anonimizada dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/prepos.csv>) 
 
- | UserID | `cenario` | `pos.nota` | `pre.nota` | `dif.nota` |
+ | UserID | `cenario` | `nota.pos` | `nota.pre` | `dif.nota` |
  |--------|-----------|------------|------------|-------------|
  | 7b3f904c | gamificado | 7.50 | 4.25 | 3.25 | 
  | c0ec43e5 | não gamificado | 6.55 | 4.20 | 2.35 | 
@@ -353,10 +353,10 @@ Para valores númericos decimais, usar "." como separador decimal.
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
-  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
-  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pos` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pre` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
-    <pre>dif.nota = pos.nota - pre.nota</pre>
+    <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
 * Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
@@ -370,7 +370,7 @@ Recomendações:
 
 Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/qpj-prepos.csv>) 
 
- | UserID | `cenario` | `realizacao` | `social` | `imersao` | `pos.nota` | `pre.nota` | `dif.nota` |
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `nota.pos` | `nota.pre` | `dif.nota` |
  |--------|-----------|--------------|----------|-----------|------------|------------|------------|
  | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 7.50 | 4.25 | 3.25 | 
  | c0ec43e5 | não gamificado | 2.50 | 2.25 | 1.35 | 6.55 | 4.20 | 2.35 | 
@@ -392,10 +392,10 @@ Para valores númericos decimais, usar "." como separador decimal.
   * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
     média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`  no questionario QPJ-Br
     <pre>imersao = (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
-  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
-  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pos` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pre` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
-    <pre>dif.nota = pos.nota - pre.nota</pre>
+    <pre>dif.nota = nota.pos - nota.pre</pre>
 
 
 Recomendações:
@@ -409,7 +409,7 @@ Recomendações:
 Dados necessários: Tabela anonimizada de predisposição na experiência de fluxo (DFS) e dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/dfs-prepos.csv>) 
 
 
- | UserID | `cenario` | `media` | `dimensao1` | ... | `dimensao9` | `pos.nota` | `pre.nota` | `dif.nota` |
+ | UserID | `cenario` | `media` | `dimensao1` | ... | `dimensao9` | `nota.pos` | `nota.pre` | `dif.nota` |
  |--------|-----------|---------|-------------|-----|-------------|------------|------------|------------|
  | 7b3f904c | gamificado | 2.33 | 1.23 | ... | 2.44 | 7.50 | 4.25 | 3.25 | 
  | c0ec43e5 | não gamificado | 2.50 | 2.75 | ... | 3.25 | 6.55 | 4.20 | 2.35 | 
@@ -433,10 +433,10 @@ Para valores númericos decimais, usar "." como separador decimal.
     * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
     * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
     * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
-  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
-  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pos` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pre` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
-    <pre>dif.nota = pos.nota - pre.nota</pre>
+    <pre>dif.nota = nota.pos - nota.pre</pre>
 
 
 Recomendações:
@@ -450,7 +450,7 @@ Recomendações:
 
 Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisposição na experiência de fluxo (DFS) e dos resultados das provinhas do pós-teste e pré-teste (exemplo no arquivo <../data/qpj-dfs-prepos.csv>) 
 
- | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... |  `dimensao9` | `pos.nota` | `pre.nota` | `dif.nota` |
+ | UserID | `cenario` | `realizacao` | `social` | `imersao` | `media` | `dimensao1` | ... |  `dimensao9` | `nota.pos` | `nota.pre` | `dif.nota` |
  |--------|-----------|--------------|----------|-----------|---------|-------------|-----|--------------|------------|------------|------------|
  | 7b3f904c | gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 7.50 | 4.25 | 3.25 | 
  | c0ec43e5 | não gamificado | 3.15 | 1.25 | 2.15 | 3.75 | 2.53 | ... | 1.34 | 6.55 | 4.20 | 2.35 | 
@@ -482,10 +482,10 @@ Para valores númericos decimais, usar "." como separador decimal.
     * A predisposição na perceção da _perda autoconsciência_ na atividade de interesse como `dimensao7`
     * A predisposição na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
     * A predisposição na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
-  * Os valores da coluna `pos.nota` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
-  * Os valores da coluna `pre.nota` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pos` apresentam a nota obtida pelos participantes durante o pós-teste, na provinha de conhecimento.
+  * Os valores da coluna `nota.pre` apresentam a nota obtida pelos participantes durante o pré-teste, na provinha de conhecimento.
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
-    <pre>dif.nota = pos.nota - pre.nota</pre>
+    <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
