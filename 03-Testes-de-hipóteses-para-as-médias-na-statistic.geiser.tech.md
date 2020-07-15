@@ -4,6 +4,13 @@ Pode executar o
 
 [https://statistic.geiser.tech/](https://statistic.geiser.tech/)
 
+
+<video style="width:100%" controls>
+  <source src="https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/tutorial/executing-shiny-app/video.avi?raw=true" type="video/avi">
+Your browser does not support the video tag.
+</video>
+
+
 ## Teste de hipóteses em referência na experiência de engajamento
 
 ### Teste de hipótese H1
