@@ -10,6 +10,10 @@ Pode executar o
 Your browser does not support the video tag.
 </video>
 
+<figure class="video_container">
+  <iframe src="https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/tutorial/executing-shiny-app/video.avi?raw=true" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
+
 
 ## Teste de hipóteses em referência na experiência de engajamento
 
