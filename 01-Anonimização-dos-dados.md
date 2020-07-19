@@ -47,8 +47,7 @@ Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [h
 
 Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
   * Os valores da coluna `dimensao1` apresentam a predisposição para perceber _balanço de desafio/habilidade_ na atividade de interesse
   * Os valores da coluna `dimensao2` apresentam a predisposição para perceber _fusão ação e atenção_ na atividade de interesse
@@ -75,8 +74,7 @@ Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [h
 
 Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
   * Os valores da coluna `dimensao1` apresentam a informação de como os participantes perceberam _balanço de desafio/habilidade_ na atividade de interesse
   * Os valores da coluna `dimensao2` apresentam a informação de como os participantes perceberam a _fusão ação e atenção_ na atividade de interesse
@@ -123,8 +121,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
-  * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-    Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+  * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
     média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
     <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
@@ -151,8 +148,7 @@ Além de definir as informações que permitiram identificar os respondentes da 
 o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
 Para indicar as notas da provinha de conhecimento no pré-teste usar ponto "." como separador decimal. 
   
-* Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-  Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+* Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
 * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pré-teste na provinha de conhecimento.
 
 ### Tabela com o resultado da provinha de conhecimento executado no pós-teste (pos-test.csv)
@@ -170,10 +166,32 @@ Estabelecer a tabela com informação dos resultado da provinha durante o pós-t
 Além de definir as informações que permitiram identificar os respondentes da provinha,
 o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste.
 Para indicar as notas da provinha de conhecimento no pós-teste usar ponto "." como separador decimal. 
-  
-* Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
-  Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
+
+* Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
 * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pós-teste na provinha de conhecimento.
+
+
+### Tabela com informações comportamentais do engajamento (engagement.csv)
+
+Estabelecer a tabela com informação de dados comportamentais de engajamento dos participantes no arquivo <../raw-data/engagement.csv>
+
+
+ | nome | email | ... | `cenario` | `pontos` | `tempo.permanencia` | `tentativas` | `submissões` | ... |  `escolhas` |  
+ |------|-------|-----|-----------|----------|---------------------|--------------|--------------|-----|-------------|
+ | Sia Wainwright | sia_wainwirght1992@gmail.com | ...  | 100 | 4200 | 234 | 226 | ... | 335 | 
+ | Jamila Weeks | jamila2003@gmail.com | ...| 235 | 3200 | 134 | 123 | ... | 125 |  
+ | Albert Silva | albert.silva@hotmail.com | ... | 145 | 1200 | 134 | 155 | ... | 375 | 
+ | Ellie-May Cervantes | eliane@yahoo.com | ... | 225 | 3200 | 147 | 233 | ... | 253 | 
+ | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
+
+Para valores númericos decimais, usar "." como separador decimal. 
+  
+  * Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
+  * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
+  * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
+    indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
+
+
 
 ### Pacote digest e funções básicas de manipulação de dados (se você empregar o software R)
 
