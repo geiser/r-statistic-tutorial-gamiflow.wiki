@@ -21,5 +21,18 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
   * [Alternativa 1: Como é feito usando na app statistic.geiser.tech](03-Testes-de-hipóteses-para-as-médias-na-statistic.geiser.tech)
   * [Alternativa 2: Como é feito usando o pacote rstatix](04-Testes-de-hipóteses-para-as-médias-com-o-pacote-rstatix)
   
+***
+
+# Vídeos tutorial de apoio
+
+* Como baixar o código para iniciar as Análises Estatíscas
+
+  [![Watch the video](https://img.youtube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
+
+* Como executar o Shiny-Statistic usando o r-studio
+
+  [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
+
+
 
 
