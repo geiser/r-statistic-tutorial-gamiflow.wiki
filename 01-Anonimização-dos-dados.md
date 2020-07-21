@@ -59,9 +59,9 @@ Para indicar os valores das dimensões/componentes do fluxo, você deve usar pon
   * Os valores da coluna `dimensao8` apresentam a predisposição para perceber _transformação do tempo_ na atividade de interesse
   * Os valores da coluna `dimensao9` apresentam a predisposição para perceber _experiência autotélica_ na atividade de interesse
 
-### Tabela com as respostas da experiência do fluxo (survey-0-dfs.csv)
+### Tabela com as respostas da experiência do fluxo (survey-0-fss.csv)
 
-Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) - Site por meio do qual você coletou as respostas e mova o arquivo na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
+Baixar as respostas do questionario de experiência de fluxo (FSS) do site [https://flow.lyralemos.com.br/research/](https://flow.lyralemos.com.br/research/) - Site por meio do qual você coletou as respostas e mova o arquivo na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-fss.csv>
 
 
   nome | nascimento | email | ... | atividade | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `media` | `Q1` | `Q2` | ... | `Q36`  
