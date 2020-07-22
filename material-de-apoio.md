@@ -4,11 +4,11 @@
 
 * Instalando R e R-Studio (vídeo) - necessário
 
-  [![Watch the video](https://img.youtube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
+  [![Watch the video](https://img.youtube.com/vi/cfwn_aJ2o7s/hqdefault.jpg)](https://www.youtube.com/embed/cfwn_aJ2o7s)
 
 * Manipulando variáveis (vídeo) - necessário
 
-  [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
+  [![Watch the video](https://img.youtube.com/vi/5kd5_p6fJ5k/hqdefault.jpg)](https://www.youtube.com/embed/5kd5_p6fJ5k)
 
 * Usando funções (vídeo) - necessário
 
