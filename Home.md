@@ -33,6 +33,10 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
   [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
 
+* Como subir seu projeto e iniciar as Análises Estatíscas no [https://rstudio.cloud/](https://rstudio.cloud/) <- alternativa ao rstudio desktop
+
+  [![Watch the video](https://img.youtube.com/vi/smMmkKKXuLw/hqdefault.jpg)](https://www.youtube.com/embed/smMmkKKXuLw)
+
 
 
 
