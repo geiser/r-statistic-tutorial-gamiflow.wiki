@@ -1,18 +1,23 @@
 # Testes de hipóteses para as médias na statistic.geiser.tech
 
-Pode executar o 
+Pode executar as análises estatisticas diretamente no website [https://statistic.geiser.tech/](https://statistic.geiser.tech/)
+(plataforma beta -  se não tiver boa conexão sugerimos executar no seu desktop/notebook)
 
-[https://statistic.geiser.tech/](https://statistic.geiser.tech/)
+Ou pode executar no seu desktop/notebook - pode seguindo as indicações
 
+* Como baixar o código do projeto para iniciar as Análises Estatíscas
 
-<video style="width:100%" controls>
-  <source src="https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/tutorial/executing-shiny-app/video.avi?raw=true" type="video/avi">
-Your browser does not support the video tag.
-</video>
+  [![Watch the video](https://img.yasoutube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
 
-<figure class="video_container">
-  <iframe src="https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/tutorial/executing-shiny-app/video.avi?raw=true" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
+* Como executar o Shiny-Statistic usando o r-studio
+
+  [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
+
+Uma outra alternativa é executar o projeto e baixar a aplicação para executar no rstudio-cloud
+
+* Como subir seu projeto e iniciar as Análises Estatíscas no [https://rstudio.cloud/](https://rstudio.cloud/) <- alternativa ao rstudio desktop
+
+  [![Watch the video](https://img.youtube.com/vi/smMmkKKXuLw/hqdefault.jpg)](https://www.youtube.com/embed/smMmkKKXuLw)
 
 
 ## Teste de hipóteses em referência na experiência de engajamento
