@@ -19,9 +19,9 @@
 
 O T-Test (teste t) é empregado quando queremos examinar e comparar dois grupos de dados, quando desejamos ver se os dois grupos de dados são diferentes. O T-Test é usado ​​para comparar as médias de dois grupos diferentes de dados, para descobrir se essas médias são significativamente diferentes entre si ou se são relativamente iguais. Se as médias forem significativamente diferentes, você pode dizer que a Variável Independente (_Indepedent Variable_- IV), variável sendo manipulada, teve um efeito na Variável Dependente (_Depedent Variable_ - DV), variável que esta sendo medida.
 
-> E.g. Se desejamos comparar os efeitos na "_motivação do estudante_" (DV) entre "_dois cenários de aprendizagem_" (IV),
-> _cenário 1_ e _cenário 2_, podemos usar o T-Test para comparar as médias desses dois grupos. Como pode ser apreciado
-> neste exemplo, a variavel que está sendo medida é a motivação e a variável que está sendo manipulada são os cenários de aprendizagem
+E.g. Se desejamos comparar os efeitos na "_motivação do estudante_" (DV) entre "_dois cenários de aprendizagem_" (IV),
+_cenário 1_ e _cenário 2_, podemos usar o T-Test para comparar as médias desses dois grupos. Como pode ser apreciado
+neste exemplo, a variavel que está sendo medida é a motivação e a variável que está sendo manipulada são os cenários de aprendizagem
  
 ## T-Test de amostras independentes (Two-Sample T-Test)
 
@@ -33,23 +33,23 @@ O design de experimentos deste tipo é chamado de design entre-sujeitos (_betwee
 
 Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o T-test na app shiny-statistic.
 
-> Suponha que você rodou um experimento para estudar o efeito de dois cenários de aprendizagem diferente - gamificado vs não gamificado (IV) na experiência de fluxo dos estudantes (DV). Isto é que há duas condições (grupos): gamificado e não-gamificao.
-> No seu experimênto, cada estudante participou apenas de uma tipo de cenário de aprendizagem.
-> Isto é que os participantes na primeira condição (cenário gamificado) não estão relacionados de forma alguma com os participantes na segunda condição (cenário sem gamificação). Como os participantes de cada condição não estão relacionados de nenhuma maneira, usaremos o T-test de amostras independentes (two independent sample t-test). Aqui estão os dados.
->
-> * Condição 1: gamificado
->   * Estudante 1: 3.41 (score da experiência de fluxo no questionário FSS) 
->   * Estudante 2: 5.25 
->   * Estudante 3: 4.25
->   * Estudante 4: 6.25
->   * Estudante 5: 3.50
+Suponha que você rodou um experimento para estudar o efeito de dois cenários de aprendizagem diferente - gamificado vs não gamificado (IV) na experiência de fluxo dos estudantes (DV). Isto é que há duas condições (grupos): gamificado e não-gamificao.
+No seu experimênto, cada estudante participou apenas de uma tipo de cenário de aprendizagem.
+Isto é que os participantes na primeira condição (cenário gamificado) não estão relacionados de forma alguma com os participantes na segunda condição (cenário sem gamificação). Como os participantes de cada condição não estão relacionados de nenhuma maneira, usaremos o T-test de amostras independentes (two independent sample t-test). Aqui estão os dados.
 
-> * Condição 2: não-gamificado
->   * Estudante 6: 1.41
->   * Estudante 7: 2.15 
->   * Estudante 8: 1.55
->   * Estudante 9: 1.15
->   * Estudante 10: 1.25
+ * Condição 1: gamificado
+   * Estudante 1: 3.41 (score da experiência de fluxo no questionário FSS) 
+   * Estudante 2: 5.25 
+   * Estudante 3: 4.25
+   * Estudante 4: 6.25
+   * Estudante 5: 3.50
+
+ * Condição 2: não-gamificado
+   * Estudante 6: 1.41
+   * Estudante 7: 2.15 
+   * Estudante 8: 1.55
+   * Estudante 9: 1.15
+   * Estudante 10: 1.25
 
 
 #### O que você quer saber
@@ -57,8 +57,8 @@ Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seu
 Com o t-test você deseja saber se há uma diferença significativa entre os dados coletados para cada condição.
 No exemplo, você quer saber se a gamificação realmente afeta a experiência de fluxo dos estudantes. Você está tentando responder a questão de pesquisa:
 
-> A experiência de fluxo aumenta ou diminui significativamente quando os estudantes participam de cenários gamificados? ou
-> não há diferença significativa na experiência de fluxo para cenários gamificados e cenários sem gamificação?
+A experiência de fluxo aumenta ou diminui significativamente quando os estudantes participam de cenários gamificados? ou
+não há diferença significativa na experiência de fluxo para cenários gamificados e cenários sem gamificação?
 
 #### Por que não apenas olhar para os dados?
  
