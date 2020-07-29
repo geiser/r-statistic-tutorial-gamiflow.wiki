@@ -31,6 +31,108 @@ O design de experimentos deste tipo é chamado de design entre-sujeitos (_betwee
 
 ### Como preparar os dados
 
+Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o T-test na app shiny-statistic.
+
+> Suponha que você rodou um experimento para estudar o efeito de dois cenários de aprendizagem diferente - gamificado vs não gamificado (IV) na experiência de fluxo dos estudantes (DV). Isto é que há duas condições (grupos): gamificado e não-gamificao.
+> No seu experimênto, cada estudante participou apenas de uma tipo de cenário de aprendizagem.
+> Isto é que os participantes na primeira condição (cenário gamificado) não estão relacionados de forma alguma com os participantes na segunda condição (cenário sem gamificação). Como os participantes de cada condição não estão relacionados de nenhuma maneira, usaremos o T-test de amostras independentes (two independent sample t-test). Aqui estão os dados.
+>
+> * Condição 1: gamificado
+>   * Estudante 1: 3.41 (score da experiência de fluxo no questionário FSS) 
+>   * Estudante 2: 5.25 
+>   * Estudante 3: 4.25
+>   * Estudante 4: 6.25
+>   * Estudante 5: 3.50
+
+> * Condição 2: não-gamificado
+>   * Estudante 6: 1.41
+>   * Estudante 7: 2.15 
+>   * Estudante 8: 1.55
+>   * Estudante 9: 1.15
+>   * Estudante 10: 1.25
+
+
+#### O que você quer saber
+
+Com o t-test você deseja saber se há uma diferença significativa entre os dados coletados para cada condição.
+No exemplo, você quer saber se a gamificação realmente afeta a experiência de fluxo dos estudantes. Você está tentando responder a questão de pesquisa:
+
+> A experiência de fluxo aumenta ou diminui significativamente quando os estudantes participam de cenários gamificados? ou
+> não há diferença significativa na experiência de fluxo para cenários gamificados e cenários sem gamificação?
+
+#### Por que não apenas olhar para os dados?
+ 
+
+Apenas olhando para os dados, você provavelmente pode ver que há uma diferença na memória de palavras entre as duas condições. Provavelmente, você pode ver que a memória de palavras na condição de açúcar parece ser muito melhor do que a memória de palavras na condição de sem açúcar. As pessoas geralmente parecem se lembrar de mais palavras quando comem açúcar. Então você deve estar se perguntando, por que não posso apenas olhar para os dados? Por que tenho que realizar este teste t? A razão é que não estamos apenas tentando descobrir se há uma diferença nas palavras lembradas entre cada grupo. Queremos saber se há uma diferença estatisticamente significativa. Ou seja, uma diferença real, conforme definido pelas estatísticas. O teste t poderá nos dizer isso.
+
+ 
+Duas colunas de dados
+
+ 
+
+Você utilizará as duas primeiras colunas do seu arquivo de dados SPSS para inserir os dados para o teste t de amostras independentes.
+
+ 
+
+A primeira coluna
+ 
+
+Nesta coluna, você deve digitar dois números diferentes para representar cada uma de suas duas condições. Por exemplo, você pode usar os números 1 e 2 para representar suas duas condições. Os 1s podem ser usados ​​para representar a condição de açúcar e os 2s podem ser usados ​​para representar a condição de ausência de açúcar. Veja o que estou falando abaixo. Você pode ver uma coluna de dados com 1s e 2s. Existem cinco 1s. Eles irão representar dados dos cinco participantes na primeira condição, o açúcar. Abaixo do 1s estão cinco 2s. Eles irão representar dados dos cinco participantes na segunda condição, sem açúcar. O número de 1s e 2s que você usa variará, dependendo de quantos participantes você tem em cada condição.
+
+ 
+
+
+
+ 
+
+ 
+
+O que não podemos simplesmente digitar nos nomes açúcar e sem açúcar?
+ 
+
+Isso facilitaria muito as coisas, não? Esta versão do SPSS não permitirá que você digite diretamente rótulos como açúcar e sem açúcar no arquivo de dados. Você pode converter os 1s e 2s nessas etiquetas, mas pouparei você disso por enquanto.
+
+ 
+
+Nomeie a primeira coluna
+ 
+
+Clique duas vezes na parte superior da primeira coluna para nomeá-lo. A caixa Definir variável será exibida e você poderá inserir um novo nome para a variável na área Nome da variável. Atribua um nome significativo à variável. Isso facilitará sua vida quando você analisar os dados e interpretar os resultados. Como esta coluna representa as duas condições do IV, é uma boa ideia usar as letras “IV” no nome da variável. Você também pode incluir uma palavra que descreva o que está sendo manipulado. No exemplo abaixo, decidi nomear minha variável "IVsugar". Eu decidi esse nome porque essa variável é um IV no qual a presença de açúcar está sendo manipulada. Clique em OK quando terminar de usar a caixa Definir variável e ela desaparecerá.
+
+ 
+
+ 
+
+ 
+
+A segunda coluna
+ 
+
+Nesta coluna, você deve digitar os dados reais coletados para cada participante em cada condição. No exemplo, cada ponto de dados representou o número de palavras lembradas.
+
+Insira seus dados uma condição por vez
+ 
+
+Comece inserindo os dados da primeira condição de sua experiência na segunda coluna do arquivo de dados. Neste exemplo, a primeira condição foi açúcar. Cada ponto de dados da condição de açúcar deve ser digitado ao lado de 1 da primeira coluna. Essa configuração informa ao SPSS que todos os pontos de dados próximos a 1 são da condição 1, açúcar.
+
+ 
+
+
+
+ 
+
+Agora para a próxima condição
+ 
+
+Quando você terminar de inserir os dados da primeira condição, é hora de passar para a segunda condição. Insira os dados da segunda condição abaixo dos dados da primeira condição. Cada ponto de dados da segunda condição deve ser digitado ao lado de um 2 da primeira coluna. Essa configuração informa ao SPSS que todos os pontos de dados próximos a 2 são da condição 2, sem açúcar.
+
+ 
+
+
+ 
+
+Nam
+
 ### Como analisar os dados
 
 ### Como interpretar os resultados da análise
