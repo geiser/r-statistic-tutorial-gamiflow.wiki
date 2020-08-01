@@ -1,7 +1,7 @@
 # Análises Estatísca em R (Pesquisa com Gamiflow)
 
 Seja bem-vindo ao tutorial de **análises estatistica** em R para pesquisas de gamificação na educação com o framework **Gamiflow**.
-Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](material-de-apoio), para ter alguma familiaridade básica com R e análises estatística.
+Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](material-de-apoio), para ter alguma familiaridade básica com R e análises estatística[^1].
 
 **Conteúdo**
 * 1ra Etapa: Tratamento prévio dos dados
@@ -38,5 +38,5 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
   [![Watch the video](https://img.youtube.com/vi/smMmkKKXuLw/hqdefault.jpg)](https://www.youtube.com/embed/smMmkKKXuLw)
 
 
-
+[^1]: this value eis ddd
 
