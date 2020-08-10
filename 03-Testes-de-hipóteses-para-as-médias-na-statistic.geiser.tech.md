@@ -97,6 +97,28 @@ Para valores númericos decimais nas dimensões/componentes da experiência de f
     * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `dimensao8`
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
 
+
+Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
+  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
+  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
+  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
+  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
+  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
+  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
+  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
+  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
+  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
+  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
+  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
+  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
+  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
+  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
+
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
 
@@ -197,6 +219,29 @@ Para valores númericos decimais, usar "." como separador decimal.
     * A experiência na perceção da _transformação do tempo_ na atividade de interesse como `fss.dimensao8`
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `fss.dimensao9`
 
+
+Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
+  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
+  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
+  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
+  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
+  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
+  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
+  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
+  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
+  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
+  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
+  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
+  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
+  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
+  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
+
+
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
 
@@ -261,10 +306,30 @@ Para valores númericos decimais, usar "." como separador decimal.
   * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
+
+Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
+  * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
+  * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
+  * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
+  * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+  * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
+  * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
+  * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
+  * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
+  * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+  * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
+  * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
+  * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
+  * `ItemSsoc7` para a questão `você gosta de ajudar outros jogadores?`
+  * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
+  * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
+  * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
+
 Recomendações:
 * Efetuar two-way ANOVA (factorial) para efetuar as comparações 
-
-
 
 ### Teste de hipótese H7
 
