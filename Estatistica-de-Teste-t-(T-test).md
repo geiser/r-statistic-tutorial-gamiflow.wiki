@@ -1,0 +1,92 @@
+
+**Conteúdo**
+
+* O que é o teste t (t-test)
+* Teste de amostras independentes (Two-Sample T-Test)
+  * Como preparar os dados
+  * Como analisar os dados
+  * Como interpretar os resultados da análise
+  * Como reportar os resultados da análise
+* T-Test pareado (Paired Sample T-Test)
+  * Como preparar os dados
+  * Como analisar os dados
+  * Como interpretar os resultados da análise
+  * Como reportar os resultados da análise
+
+***
+
+## O que é o T-Test?
+
+O T-Test (teste t) é empregado quando queremos examinar e comparar dois grupos de dados, quando desejamos ver se os dois grupos de dados são diferentes. O T-Test é usado ​​para comparar básicamente as médias de dois grupos diferentes de dados e descobrir se há diferença significativa entre ambos. A hipótese nula que é rejeitada corresponde a hipótese de que ambos grupos apresentam valores na média semalhante. De maneira formal, você tem como
+ * **Variável Independente (_Indepedent Variable_- IV)**: variável sendo manipulada (e.g. tratamento = {cenário A, cenário X}) ou característica que divide a amostra de estudo em dois grupos (e.g sexo = {másculino, femenino})
+ * **Variável Dependente (_Depedent Variable_ - DV)**: variável que esta sendo medida (e.g. nota de aprendizado, score, tempo no sistema).
+
+> E.g. Se desejamos comparar os efeitos na "_experiência de fluxo_" (DV) entre "_dois cenários de aprendizagem_" (IV),
+> _cenário gamificado_ e _cenário não gamificado_, podemos usar o T-Test para comparar as médias desses dois grupos e verificar se há diferença significativa para ambos cenários.
+
+Há dois tipos de teste t,
+ * O teste t de duas amostras independêntes (Independent Two-Sample T-Test) quando os participantes apenas fazem parte de um dos dois grupos nos quais a variável independente divide os participantes
+ * O teste t de duas amostras pareadas (Paired Two-Sample T-Test ) quando os participantes fazem partes de ambos grupos definidos pela variavel independênte, por exemplo quando os participantes primeiro fazem parte de um cenário de aprendizagem X e depois de um determinado tempo fazem parte do segundo cenário de aprendizagem Y.
+
+## Teste t de amostras independentes (Independent Two-Sample T-Test)
+
+Esses tipos de testes são usados ​​para comparar grupos de participantes que não estão relacionados de forma alguma. Os grupos são independentes um do outro. Portanto, os participantes de um grupo não têm relação com os participantes do segundo grupo. E.g. grupos de participantes masculinos vs femenino, os estudantes participaram apenas em um cenário dos dois possiveis (gamificado vs não gamificado). 
+
+> O design de experimentos deste tipo é definido pela Variável Independente denominada de design entre-sujeitos (_between-subjects_).
+
+### Como preparar os dados
+
+Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
+
+Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
+Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
+
+| UserID | Cenario | Score |
+| ------ |:-------:| -----:|
+| P01 | não gamificado | 3.23 |
+| P02 | gamificado      | 2.24 |
+| P03 | não gamificado      | 1.23 |
+| ... | ...           | ... |
+| P98 | gamificado | 3.34 |
+
+* A columna com o identificador do participantes (e.g. `UserID`)
+* A columna com as condições definida pela variável independente (e.g. `Cenario`)
+* A columna com o valor mesurado na variável dependente (e.g. `Score`)
+
+### Como efetuar o teste t em r-shiny-statistics
+
+
+
+### Como interpretar os resultados da análise
+
+### Como reportar os resultados da análise
+
+## T-Test pareado (Paired Sample T-Test)
+
+Esses tipos de testes são usados para comparar grupos relacionados de alguma forma. Existem muitas maneiras pelas quais os participantes de dois grupos podem estar relacionados. Uma maneira é que os participantes de um grupo sejam os mesmos que os do segundo segundo grupo. E.g. os estudantes participaram em dois cenários de aprendizagem diferentes (gamificado vs não gamificado).
+
+Uma outra maneira em que dois grupos estejam relacionados é que exista alguma relação natural no estudo empírico entre ambos grupos. Por exemplo, um estudo onde pares de gêmeos devem ser divididos para que um gêmeo participasse de um primeiro grupo enquanto o outro gêmeo participasse do segundo grupo, e a variável observada é o efeito fisico causado por dois exercícios físicos diferentes.
+
+
+Uma segunda maneira é que os participantes do primeiro grupo estejam geneticamente relacionados aos participantes do segundo grupo.
+
+O design de experimentos deste tipo é chamado de design de medidas repetidas ou design intra-sujeitos (_within-subject_). 
+
+
+
+ Uma terceira forma em que dois grupos estejam relacionados é que os participantes de um grupo são correspondidos aos participantes de um segundo grupo por algum atributo. Por exemplo, se um participante do primeiro grupo classifica alto nível de depressão, os pesquisadores podem tentar encontrar um participante no segundo grupo que também classifica alto nível de depressão.
+
+Esses tipos de testes são usados ​​para comparar grupos de participantes que não estão relacionados de forma alguma. Os grupos são independentes um do outro. Portanto, os participantes de um grupo não têm relação com os participantes do segundo grupo. E.g. grupos de participantes masculinos vs femenino, . 
+
+O design de experimentos deste tipo é chamado de design entre sujeitos (_between-subjects_).
+
+### Como preparar os dados
+
+### Como analisar os dados
+
+### Como interpretar os resultados da análise
+
+### Como reportar os resultados da análise
+
+
+
