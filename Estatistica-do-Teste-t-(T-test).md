@@ -87,6 +87,10 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 
    > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
 
+Em conjunto o relatório do teste t exemplo é:
+
+> O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2). Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande). Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+
 ## T-Test pareado (Paired Sample T-Test)
 
 Esses tipos de testes são usados para comparar grupos relacionados de alguma forma. Existem muitas maneiras pelas quais os participantes de dois grupos podem estar relacionados. Uma maneira é que os participantes de um grupo sejam os mesmos que os do segundo segundo grupo. E.g. os estudantes participaram em dois cenários de aprendizagem diferentes (gamificado vs não gamificado).
