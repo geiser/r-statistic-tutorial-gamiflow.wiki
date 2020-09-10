@@ -12,7 +12,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 # Vídeos tutorial de apoio
 
-* Como baixar o código do projeto do r-shiny statisticas para iniciar as análises estatíscas
+* Como baixar o código do projeto do rshiny-statistics statisticas para iniciar as análises estatíscas
 
   [![Watch the video](https://img.youtube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
 
