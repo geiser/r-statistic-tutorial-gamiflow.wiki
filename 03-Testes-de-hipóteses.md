@@ -5,19 +5,35 @@ Pode executar as análises estatisticas diretamente no website [https://statisti
 
 Ou pode executar no seu desktop/notebook - pode seguindo as indicações
 
-* Como baixar o código do projeto para iniciar as Análises Estatíscas
+* Como baixar o código do projeto do rshiny-statistics statisticas para iniciar as análises estatíscas
 
-  [![Watch the video](https://img.yasoutube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
+  [![Watch the video](https://img.youtube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
 
-* Como executar o Shiny-Statistic usando o r-studio
+* Como executar o rshiny-statistic usando o r-studio
 
   [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
 
-Uma outra alternativa é executar o projeto e baixar a aplicação para executar no rstudio-cloud
-
-* Como subir seu projeto e iniciar as Análises Estatíscas no [https://rstudio.cloud/](https://rstudio.cloud/) <- alternativa ao rstudio desktop
+* Como subir seu projeto e iniciar as análises estatíscas no [https://rstudio.cloud/](https://rstudio.cloud/) <- alternativa ao rstudio desktop
 
   [![Watch the video](https://img.youtube.com/vi/smMmkKKXuLw/hqdefault.jpg)](https://www.youtube.com/embed/smMmkKKXuLw)
+
+* Mini-tutorial de análises estatístico de testes de hipóteses em rshiny-statistics
+
+  [![Watch the video](https://img.youtube.com/vi/DEn4n4XeRx0/hqdefault.jpg)](https://www.youtube.com/embed/DEn4n4XeRx0)
+
+  [![Watch the video](https://img.youtube.com/vi/Joi_k_NmWvM/hqdefault.jpg)](https://www.youtube.com/embed/Joi_k_NmWvM)
+
+* Execução de teste t (independent two-sample t-test) de amostras independentes em rshiny-statistics
+
+  [![Watch the video](https://img.youtube.com/vi/zzGPqNTpu70/hqdefault.jpg)](https://www.youtube.com/embed/zzGPqNTpu70)
+
+* Execução de teste t (paired two-sample t-test) de amostras emparelhadas em rshiny-statistics
+
+* Execução de teste ANOVA fatorial (factorial ANOVA) - one-way ANOVA, two-way ANOVA and three-way ANOVA 
+
+* Execução de teste ANOVA com medidas repetidas (repeated/mixed ANOVA) - one-way ANOVA, two-way ANOVA and three-way mixed ANOVA
+
+* Execução de teste ANCOVA
 
 
 ## Teste de hipóteses em referência na experiência de engajamento
