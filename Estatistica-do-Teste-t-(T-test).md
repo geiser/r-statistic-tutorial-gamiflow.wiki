@@ -5,7 +5,7 @@
 * [Teste de amostras independentes (Two-Sample T-Test)](#teste-t-de-amostras-independentes-independent-two-sample-t-test)
   * [Como preparar os dados para o teste t de amostras independentes](#como-preparar-os-dados-para-o-teste-t-de-amostras-independentes)
   * [Como efetuar o teste t de amostras independêntes em r-shiny-statistics](#como-efetuar-o-teste-t-de-amostras-independêntes-em-r-shiny-statistics)
-  * [Como reportar os resultados do teste t de amostras independêntes](#como-reportar-os-resultados-do-teste-t-de-amostras-independentes)
+  * [Como reportar os resultados do teste t de amostras independêntes](#como-reportar-os-resultados-do-teste-t-de-amostras-independêntes)
 * T-Test pareado (Paired Sample T-Test)
   * Como preparar os dados
   * Como analisar os dados
