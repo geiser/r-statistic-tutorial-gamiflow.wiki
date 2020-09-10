@@ -4,7 +4,7 @@ Está primeira etapa do análises estátisco é necessária para identificar e r
 Por dados sensíveis, nos referimos aos dados indicados no art. 5º, inciso I, da "**Lei Geral de Proteção de Dados Pessoais**" (LGPD ou LGPDP), Lei nº 13.709/2018. Isso é dados que permitem a identificação pessoal dos participantes como email, nome e sobrenome que podem levar à identificação de uma pessoa. Esses dados devem ser considerados e tratados como dados sensíveis.
 
 A anonimização de dados pode ser feita em R ou também em qualquer outro programa de planilha eletrônica (excel, spreadsheet).
-Simplesmente preste atenção ao método e processo detalhado aqui em R.
+Simplesmente preste atenção ao método e processo detalhado aqui.
 
 **Conteúdo**
 * [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
