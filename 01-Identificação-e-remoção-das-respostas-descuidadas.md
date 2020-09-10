@@ -23,7 +23,7 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-dfs.csv>
   500813fb | ... | 3.75 | 1.55 | 1.35 | ... | 2.45 | 5 | 1 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... 
 
-Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+[Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
@@ -52,7 +52,7 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-fss.csv>
   500813fb | ... | 3.75 | 1.55 | 1.35 | ... | 2.45 | 5 | 1 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... 
 
-Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+[Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
   
   * Os valores da coluna `UserID` apresentam o identificador único dos participantes do estudo.
     Esse identificador possibilita anonimizam dados sensiveis de cada participante, dados que permitem a identificação dos participantes
@@ -80,7 +80,8 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
 | 8d9eca7e | ... | 2 | 4 | ... | 1.64 | 2.25 | 1.55 | 
 | ... | ... | .. | ... | ... | ... | ... | ... | 
 
-
+[Para indicar os valores numericos no componentes realização, imersão e social você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
+  
 Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
   * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
