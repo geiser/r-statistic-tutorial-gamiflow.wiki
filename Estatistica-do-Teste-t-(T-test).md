@@ -41,7 +41,7 @@ Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seu
 Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
 Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
 
-| id | cenario| score |
+| id | cenario| media |
 | ------ |:-------:| -----:|
 | P01 | não gamificado | 3.23 |
 | P02 | gamificado      | 2.24 |
@@ -49,9 +49,9 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 | ... | ...           | ... |
 | P98 | gamificado | 3.34 |
 
-* A columna com o identificador do participantes (e.g. `id` identificador do participante)
-* A columna com as condições definida pela variável independente (e.g. `cenario` se participou do cenário gamificado ou não)
-* A columna com o valor mesurado na variável dependente (e.g. a `media` da experiência de fluxo)
+* A columna com o identificador do participante (e.g. `id` é a columna com o identificador do participante)
+* A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
+* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
 
 ### Como efetuar o teste t em r-shiny-statistics
 
