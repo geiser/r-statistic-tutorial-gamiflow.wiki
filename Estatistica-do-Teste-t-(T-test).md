@@ -56,7 +56,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 
   [![Watch the video](https://img.youtube.com/vi/zzGPqNTpu70/hqdefault.jpg)](https://www.youtube.com/embed/zzGPqNTpu70)
 
-### Como reportar os resultados da análise
+### Como reportar os resultados do teste t de amostras independêntes
 
 É uma boa ideia relatar os resultados do teste t (t-test) empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
 
@@ -121,7 +121,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 
   [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
 
-### Como reportar os resultados da análise
+### Como reportar os resultados do teste t emparelhado
 
 É uma boa ideia relatar os resultados do teste t (t-test) empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
 
