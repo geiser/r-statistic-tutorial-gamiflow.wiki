@@ -30,9 +30,16 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
   [![Watch the video](https://img.youtube.com/vi/Joi_k_NmWvM/hqdefault.jpg)](https://www.youtube.com/embed/Joi_k_NmWvM)
 
-* Execução de teste t (t-test) de amostras independentes em rshiny-statistics
+* Execução de teste t (independent two-sample t-test) de amostras independentes em rshiny-statistics
 
-  [![Watch the video](https://img.youtube.com/vi/DEn4n4XeRx0/hqdefault.jpg)](https://www.youtube.com/embed/DEn4n4XeRx0)
+  [![Watch the video](https://img.youtube.com/vi/zzGPqNTpu70/hqdefault.jpg)](https://www.youtube.com/embed/zzGPqNTpu70)
 
+* Execução de teste t (paired two-sample t-test) de amostras emparelhadas em rshiny-statistics
+
+* Execução de teste ANOVA fatorial (factorial ANOVA) - one-way ANOVA, two-way ANOVA and three-way ANOVA 
+
+* Execução de teste ANOVA com medidas repetidas (repeated/mixed ANOVA) - one-way ANOVA, two-way ANOVA and three-way mixed ANOVA
+
+* Execução de teste ANCOVA
 
 
