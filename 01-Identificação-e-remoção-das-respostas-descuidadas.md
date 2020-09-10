@@ -1,16 +1,17 @@
 # Identificação e remoção das respostas descuidadas
 
 **Conteúdo**
-* [Pré-requisitos: Tabelas com dados anonimizados dos experimentos](#pré-requisitos-tabelas-com-dados-anonimizados-dos-experimentos)
+* [Tabelas com as respostas dos questionários coletados durante o experimento](#)
+* [Como é feita a identificação e remoção das respostas descuidas em rshiny-statistics](#)
 * [Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless](#como-é-feita-a-identificação-e-remoção-de-respostas-descuidadas-empregando-o-pacote-careless)
   * [Método 1: Índice de sequencia repetida mais longa comum](#método-1-Índice-de-sequencia-repetida-mais-longa-comum)
   * [Método 2: Variabilidade da resposta intraindividual (VRI)](#método-2-variabilidade-da-resposta-intraindividual-vri)
-* [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
+  * [Scripts para identificação e remoção de respostas descuidadas](#scripts-para-identificação-e-remoção-de-respostas-descuidadas)
 
 
-## Pré-requisitos: Tabelas com dados anonimizados dos experimentos
+## Tabelas com as respostas dos questionários coletados durante o experimento
 
-### Tabela anonimizada de predisposição na experiência de fluxo (survey-dfs.csv)
+### DFS-2: Predisposição na experiência de fluxo (survey-0-dfs.csv)
 
 Arquivo na pasta "data" do projeto com o nome <../data/survey-dfs.csv>
 
@@ -39,7 +40,7 @@ Para indicar os valores das dimensões/componentes do fluxo, você deve usar pon
     * A predisposição para perceber _experiência autotélica_ na atividade de interesse como `dimensao9`
   * Os valores das colunas `Q1` até `Q36` representam respetivamente as respostas para os itens Q1 até Q36
   
-### Tabela anonimizada da experiência do fluxo (survey-0-fss.csv)
+### FSS-2: Experiência do fluxo (survey-0-fss.csv)
 
 Arquivo na pasta "data" do projeto com o nome <../data/survey-fss.csv>
 
@@ -68,7 +69,7 @@ Para indicar os valores das dimensões/componentes do fluxo, você deve usar pon
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
   * Os valores das colunas `Q1` até `Q36` representam respetivamente as respostas para os itens Q1 até Q36
   
-### Tabela anonimizada do perfil de jogador QPJ-BR (survey-qpj.csv)
+### QPJ-BR: Perfil de jogador (survey-qpj.csv)
 
 Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
 
