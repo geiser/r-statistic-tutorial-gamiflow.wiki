@@ -2,7 +2,7 @@
 **Conteúdo**
 
 * [O que é o teste t (t-test)?](#o-que-é-o-teste-t-t-test)
-* [Teste de amostras independentes (Two-Sample T-Test)](#teste-t-de-amostras-independentes-independent-two-sample-t-test)
+* [Teste de amostras independentes (Independent Two-Sample T-Test)](#teste-t-de-amostras-independentes-independent-two-sample-t-test)
   * [Como preparar os dados para o teste t de amostras independentes](#como-preparar-os-dados-para-o-teste-t-de-amostras-independentes)
   * [Como efetuar o teste t de amostras independêntes em r-shiny-statistics](#como-efetuar-o-teste-t-de-amostras-independêntes-em-r-shiny-statistics)
   * [Como reportar os resultados do teste t de amostras independêntes](#como-reportar-os-resultados-do-teste-t-de-amostras-independêntes)
