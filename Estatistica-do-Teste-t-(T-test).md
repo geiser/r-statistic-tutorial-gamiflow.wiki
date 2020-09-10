@@ -1,10 +1,9 @@
 
 **Conteúdo**
 
-* O que é o teste t (t-test)
-* Teste de amostras independentes (Two-Sample T-Test)
+* [O que é o T-Test?](#o-que-é-o-t-test)
+* [Teste de amostras independentes (Two-Sample T-Test)](#teste-t-de-amostras-independentes-independent-two-sample-t-test)
   * Como preparar os dados
-  * Como analisar os dados
   * Como interpretar os resultados da análise
   * Como reportar os resultados da análise
 * T-Test pareado (Paired Sample T-Test)
@@ -13,9 +12,9 @@
   * Como interpretar os resultados da análise
   * Como reportar os resultados da análise
 
-***
 
-## O que é o T-Test?
+
+## O que é o teste t (t-test)?
 
 O T-Test (teste t) é empregado quando queremos examinar e comparar dois grupos de dados, quando desejamos ver se os dois grupos de dados são diferentes. O T-Test é usado ​​para comparar básicamente as médias de dois grupos diferentes de dados e descobrir se há diferença significativa entre ambos. A hipótese nula que é rejeitada corresponde a hipótese de que ambos grupos apresentam valores na média semalhante. De maneira formal, você tem como
  * **Variável Independente (_Indepedent Variable_- IV)**: variável sendo manipulada (e.g. tratamento = {cenário A, cenário X}) ou característica que divide a amostra de estudo em dois grupos (e.g sexo = {másculino, femenino})
