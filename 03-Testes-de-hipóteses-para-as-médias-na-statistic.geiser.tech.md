@@ -54,7 +54,7 @@ Para valores númericos decimais nas dimensões/componentes da experiência de f
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
 
 Recomendações:
-* Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
+* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
 * Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 ### Teste de hipótese H2
@@ -271,7 +271,7 @@ Para valores númericos decimais, usar "." como separador decimal.
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
+* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
 * Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 
@@ -440,7 +440,7 @@ Para valores númericos decimais, usar "." como separador decimal.
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* Efetuar two-sample t-test se somente se tem dois cenários (e.g. gamificado vs não gamificado)
+* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
 * Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 
