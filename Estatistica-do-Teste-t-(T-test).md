@@ -25,7 +25,7 @@ O T-Test (teste t) é empregado quando queremos examinar e comparar dois grupos 
 
 Há dois tipos de teste t,
  * O teste t de duas amostras independêntes (Independent Two-Sample T-Test) quando os participantes apenas fazem parte de um dos dois grupos nos quais a variável independente divide os participantes
- * O teste t de duas amostras pareadas (Paired Two-Sample T-Test ) quando os participantes fazem partes de ambos grupos definidos pela variavel independênte, por exemplo quando os participantes primeiro fazem parte de um cenário de aprendizagem X e depois de um determinado tempo fazem parte do segundo cenário de aprendizagem Y.
+ * O teste t de duas amostras emparelhadas (Paired Two-Sample T-Test ) quando os participantes fazem partes de ambos grupos definidos pela variavel independênte, por exemplo quando os participantes primeiro fazem parte de um cenário de aprendizagem X e depois de um determinado tempo fazem parte do segundo cenário de aprendizagem Y.
 
 ## Teste t de amostras independentes (Independent Two-Sample T-Test)
 
