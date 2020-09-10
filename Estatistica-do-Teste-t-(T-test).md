@@ -1,11 +1,11 @@
 
 **Conteúdo**
 
-* [O que é o T-Test?](#o-que-é-o-t-test)
+* [O que é o teste t (t-test)?](#o-que-é-o-teste-t-t-test)
 * [Teste de amostras independentes (Two-Sample T-Test)](#teste-t-de-amostras-independentes-independent-two-sample-t-test)
-  * Como preparar os dados
-  * Como interpretar os resultados da análise
-  * Como reportar os resultados da análise
+  * [Como preparar os dados para o teste t de amostras independentes](#como-preparar-os-dados-para-o-teste-t-de-amostras-independentes)
+  * [Como efetuar o teste t de amostras independêntes em r-shiny-statistics](#como-efetuar-o-teste-t-de-amostras-independêntes-em-r-shiny-statistics)
+  * [Como reportar os resultados do teste t de amostras independêntes](#como-reportar-os-resultados-do-teste-t-de-amostras-independentes)
 * T-Test pareado (Paired Sample T-Test)
   * Como preparar os dados
   * Como analisar os dados
@@ -33,7 +33,7 @@ Esses tipos de testes são usados ​​para comparar grupos de participantes qu
 
 > O design de experimentos deste tipo é definido pela Variável Independente denominada de design entre-sujeitos (_between-subjects_).
 
-### Como preparar os dados
+### Como preparar os dados para o teste t de amostras independentes
 
 Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
 
@@ -52,7 +52,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 * A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
 * A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
 
-### Como efetuar o teste t em r-shiny-statistics
+### Como efetuar o teste t de amostras independêntes em r-shiny-statistics
 
   [![Watch the video](https://img.youtube.com/vi/zzGPqNTpu70/hqdefault.jpg)](https://www.youtube.com/embed/zzGPqNTpu70)
 
