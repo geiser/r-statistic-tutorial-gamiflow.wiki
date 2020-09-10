@@ -80,7 +80,6 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
 | 8d9eca7e | ... | 2 | 4 | ... | 1.64 | 2.25 | 1.55 | 
 | ... | ... | .. | ... | ... | ... | ... | ... | 
 
-[Para indicar os valores numericos no componentes realização, imersão e social você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
   
 Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
@@ -103,7 +102,8 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
-Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
+[Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
+     
   * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
     média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
     <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
