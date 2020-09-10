@@ -90,32 +90,67 @@ Em conjunto o relatório do teste t exemplo é:
 
 > O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2). Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande). Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
 
-## T-Test pareado (Paired Sample T-Test)
+## Teste t de amostras emparelhadas (Paired Two-Sample T-Test)
 
-Esses tipos de testes são usados para comparar grupos relacionados de alguma forma. Existem muitas maneiras pelas quais os participantes de dois grupos podem estar relacionados. Uma maneira é que os participantes de um grupo sejam os mesmos que os do segundo segundo grupo. E.g. os estudantes participaram em dois cenários de aprendizagem diferentes (gamificado vs não gamificado).
+Esses tipos de testes são usados para comparar grupos relacionados de alguma forma. Existem muitas maneiras pelas quais os participantes de dois grupos podem estar relacionados. Uma maneira é que os participantes do primeiro tratamento (condição 1) sejam os mesmos que os do segundo tratamento (condição 2). E.g. os estudantes participaram em dois cenários de aprendizagem diferentes (gamificado vs não gamificado).
 
-Uma outra maneira em que dois grupos estejam relacionados é que exista alguma relação natural no estudo empírico entre ambos grupos. Por exemplo, um estudo onde pares de gêmeos devem ser divididos para que um gêmeo participasse de um primeiro grupo enquanto o outro gêmeo participasse do segundo grupo, e a variável observada é o efeito fisico causado por dois exercícios físicos diferentes.
+Uma outra maneira em que dois grupos estejam relacionados é que a variável messurada esteja alguma forma relaçionada à condição natural no estudo empírico definida como variável independente. Por exemplo, um estudo onde os participantes são pares de gêmeos, divididos em dois grupos, e a variável messurada é o efeito fisico causado por dois exercícios físicos diferentes.
 
+> O design de experimentos deste tipo é chamado de design de medidas repetidas ou design intra-sujeitos (_within-subject_). 
 
-Uma segunda maneira é que os participantes do primeiro grupo estejam geneticamente relacionados aos participantes do segundo grupo.
+### Como preparar os dados para o teste t de amostras emparelhadas
 
-O design de experimentos deste tipo é chamado de design de medidas repetidas ou design intra-sujeitos (_within-subject_). 
+Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
 
+Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
+Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
 
+| id | cenario| media |
+|:-------|:-------:|------:|
+| P01 | não gamificado | 3.23 |
+| P02 | gamificado      | 2.24 |
+| P03 | não gamificado      | 1.23 |
+| ... | ...           | ... |
+| P98 | gamificado | 3.34 |
 
- Uma terceira forma em que dois grupos estejam relacionados é que os participantes de um grupo são correspondidos aos participantes de um segundo grupo por algum atributo. Por exemplo, se um participante do primeiro grupo classifica alto nível de depressão, os pesquisadores podem tentar encontrar um participante no segundo grupo que também classifica alto nível de depressão.
+* A columna com o identificador do participante (e.g. `id` é a columna com o identificador do participante)
+* A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
+* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
 
-Esses tipos de testes são usados ​​para comparar grupos de participantes que não estão relacionados de forma alguma. Os grupos são independentes um do outro. Portanto, os participantes de um grupo não têm relação com os participantes do segundo grupo. E.g. grupos de participantes masculinos vs femenino, . 
+### Como efetuar o teste t de amostras independêntes em r-shiny-statistics
 
-O design de experimentos deste tipo é chamado de design entre sujeitos (_between-subjects_).
-
-### Como preparar os dados
-
-### Como analisar os dados
-
-### Como interpretar os resultados da análise
+  [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
 
 ### Como reportar os resultados da análise
 
+É uma boa ideia relatar os resultados do teste t (t-test) empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
 
+1. **Tipo de teste**
 
+   Você pode relatar os resultados empregando o seguinte modelo.
+
+   > O teste t de amostras independentes foi conduzido para comparar (o que é messurado como DV - variável dependente) _________ em (nível/condição 1) ________ e (nível/condição 2) ________ condições.”
+
+   Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
+
+   > O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2)
+
+2. **Diferenças significativas entre as condições**
+ 
+   Você pode indicar as diferenças significativas entre as médias das condições usando o modelo seguinte onde "adj M" é a média estimada DP é o "Desvio Padrão" (DP - SD, Standard Deviation).
+   
+   > Houve uma diferença significativa na média (o que é messurado como DV - variável dependente) _________ para (a condição 1) "_________" (adj M = _________, DP = _________) e (a condição 2) "_________" (adj M = _________, DP = _________) com t(_________) = _________, p < _________ e Cohen’s d = _________ (_________)
+
+   Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
+
+   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande)
+
+3. **Resultados em palavras que qualquer pessoa possa entender**
+
+   Empregando o exemplo apresentado nesta seção
+
+   > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+
+Em conjunto o relatório do teste t exemplo é:
+
+> O teste t de 
