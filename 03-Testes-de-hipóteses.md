@@ -53,7 +53,7 @@ Dados necessários: Tabela anonimizada da experiência de fluxo (FSS) (exemplo n
 | 500813fb | não gamificado | 3.75 | 1.55 | ... | 2.45 |
 |  ... |  ... |  ... |  ... |  ... |  ... | 
 
-Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
+[Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -88,7 +88,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e da experi
  | 500813fb | não gamificado | 2.25 | 3.20 | 1.34 | 4.33 | 2.25 | ... | 2.53 | 
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
+[Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -153,7 +153,7 @@ Dados necessários: Tabela anonimizada da predisposição na experiência de flu
  | 500813fb | não gamificado | 4.35 | 2.20 | ... | 1.34 | 1.23 | 2.45 | ... | 1.65 |
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal. 
+[Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -199,7 +199,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
  | 500813fb | não gamificado | 4.25 | 4.20 | 2.35 | 3.45 | 2.25 | ... | 1.34 | 2.26 | 2.35 | ... | 3.35 |
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -279,7 +279,7 @@ Dados necessários: Tabela anonimizada do engajamento (exemplo no arquivo <../da
  | 500813fb | não gamificado | 225 | 3200 | 147 | 233 | ... | 253 | 
  | ... | ... | ... | ... | ... | ... | ... | ... |
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -306,7 +306,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e do engaja
  | 500813fb | não gamificado | 1.33 | 2.66 | 2.45 | 225 | 3200 | 147 | 233 | ... | 253 | 
  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
@@ -362,7 +362,7 @@ Dados necessários: Tabela anonimizada de predisposição da experiência de flu
  | 500813fb | não gamificado | 4.33 | 1.20 | ... | 3.38 | 150 | 4225 | 234 | 246 | ... | 305 |  
  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
@@ -399,7 +399,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
  | 500813fb | não gamificado | 4.54 | 4.22 | 2.35 | 4.75 | 1.25 | ... | 4.34 |  150 | 4225 | 234 | 246 | ... | 305 |
  |  ... |  ...  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
@@ -446,7 +446,7 @@ Dados necessários: Tabela anonimizada dos resultados das provinhas do pós-test
  | 500813fb | não gamificado | 3.70 | 1.20 | 1.50 |
  | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
@@ -476,7 +476,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e dos resul
  | ... | ... | ... | ... | ... | ... | ... | ... | 
 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
@@ -515,7 +515,7 @@ Dados necessários: Tabela anonimizada de predisposição na experiência de flu
  | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
@@ -555,7 +555,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
  | 500813fb | não gamificado | 2.33 | 2.25 | 4.35 | 2.45 | 2.33 | ... | 1.34 | 3.70 | 1.20 | 1.50 |
  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | 
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante.
