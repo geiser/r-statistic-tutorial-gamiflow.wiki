@@ -55,7 +55,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ√
 
 ### Como efetuar o teste t em r-shiny-statistics
 
-
+  [![Watch the video](https://img.youtube.com/vi/zzGPqNTpu70/hqdefault.jpg)](https://www.youtube.com/embed/zzGPqNTpu70)
 
 ### Como reportar os resultados da an√°lise
 
