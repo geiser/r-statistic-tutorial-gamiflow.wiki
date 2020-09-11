@@ -38,9 +38,10 @@ Esses tipos de testes são usados ​​para comparar grupos de participantes qu
 Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
 
 Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
+Os estudantes participantes foram divididos em dois grupos, metade deles participou do cenário sem gamificação e a outra metade participou do cenário gamificado. 
 Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
 
-| id | cenario| media |
+| UserID | cenario| media |
 |:-------|:-------:|------:|
 | P01 | não gamificado | 3.23 |
 | P02 | gamificado      | 2.24 |
@@ -48,7 +49,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 | ... | ...           | ... |
 | P98 | gamificado | 3.34 |
 
-* A columna com o identificador do participante (e.g. `id` é a columna com o identificador do participante)
+* A columna com o identificador do participante (e.g. `UserID` é a columna com o identificador do participante)
 * A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
 * A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
 
@@ -102,20 +103,21 @@ Uma outra maneira em que dois grupos estejam relacionados é que a variável mes
 
 Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
 
-Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
-Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
+Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) em dois cenários de aprendizagem diferentes - gamificado vs não gamificado.
+Os estudantes participantes do experimento primeiro participaram do cenário "não gamificado" durante o primeiro período de tempo `t1` e todos eles durante um período de tempo `t2` participaram do cenário "gamificado".
+Assim, para conduzir um teste t em r-shiny-statistics de duas amostras emparelhadas deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
 
-| id | cenario| media |
-|:-------|:-------:|------:|
-| P01 | não gamificado | 3.23 |
-| P02 | gamificado      | 2.24 |
-| P03 | não gamificado      | 1.23 |
-| ... | ...           | ... |
-| P98 | gamificado | 3.34 |
+| UserID | t1 (não gamificado) | t2 (gamificado) |
+|:-------|--------------------:|----------------:|
+| P01 | 2.34 | 3.23 |
+| P02 | 1.23 | 2.24 |
+| P03 | 2.34 | 1.23 |
+| ... | ... | ... |
+| P98 | 1.75 | 3.34 |
 
-* A columna com o identificador do participante (e.g. `id` é a columna com o identificador do participante)
-* A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
-* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
+* A columna com o identificador do participante (e.g. `UserID` é a columna com o identificador do participante)
+* A columna com informação da variável dependente mesurada durante o primeiro período (e.g. a `t1 (não gamificado)` como a média da experiência de fluxo mesurada para cada participante durante o primeiro período, quando os estudantes foram participantes do cenário não gamificado)
+* A columna com informação da variável dependente mesurada durante o segundo período (e.g. a `t2 (gamificado)` como a média da experiência de fluxo mesurada para cada participante durante o segundo período, quando os estudantes foram participantes do cenário gamificado)
 
 ### Como efetuar o teste t de amostras independêntes em r-shiny-statistics
 
