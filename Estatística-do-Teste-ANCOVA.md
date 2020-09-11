@@ -1,0 +1,1 @@
+# Estatística do teste ANCOVA
