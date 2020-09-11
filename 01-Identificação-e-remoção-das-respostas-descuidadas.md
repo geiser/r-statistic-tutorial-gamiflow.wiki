@@ -258,8 +258,8 @@ De acordo com os resultados obtidos, são respostas descuidadas items que corres
 
 ## Scripts para identificação e remoção de respostas descuidadas
 
-* O arquivo [00-careless-DFS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-DFS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de predisposição da experiência de fluxo DFS.
-* O arquivo [00-careless-FSS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-FSS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário da experiência de fluxo FSS.
-* O arquivo [00-careless-QPJ.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/00-careless-QPJ.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de perfil de jogador QPJ-Br.
+* O arquivo [01-careless-DFS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/01-careless-DFS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de predisposição da experiência de fluxo DFS.
+* O arquivo [01-careless-FSS.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/01-careless-FSS.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário da experiência de fluxo FSS.
+* O arquivo [01-careless-QPJ.R](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/01-careless-QPJ.R) apresenta o script de R para identificação e remoção de respostas descuidadas no questionário de perfil de jogador QPJ-Br.
 
 Se você precisa fazer a identificação e remoção de respostas descuidadas em outros questionários, pode usar o mesmo processo apresentado nesta seção, fazendo copias de alguns dos scripts apresentados nesta seção.
