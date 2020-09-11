@@ -145,7 +145,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras emparelha
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande)
+   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem não gamificado" (adj M = , DP = ) e o "cenário de aprendizagem gamificado" (adj M = , DP = ) com t() = , p <  e Cohen’s d =  ()
 
 3. **Resultados em palavras que qualquer pessoa possa entender**
 
