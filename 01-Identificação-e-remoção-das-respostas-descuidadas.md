@@ -114,13 +114,50 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
     média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
     <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
 
+## Como é feita a identificação e remoção das respostas descuidas em rshiny-statistics
+
+  [![Watch the video](https://img.youtube.com/vi/vYKO6Q5Lq-Q/hqdefault.jpg)](https://www.youtube.com/embed/vYKO6Q5Lq-Q)
+
+Os dois métodos fundamentais para efetuar a remoção de respostas descuidadas são:
+1. Método 1: Índice de sequencia repetida mais longa comum (longstring)
+2. Método 2: Variabilidade da resposta intraindividual (VRI)
+
+### Método 1: Índice de sequencia repetida mais longa comum (longstring)
+
+A forma classica de detectar respostas descuidadas é empregar o índice de sequencia repetida mais longa comum denominada `longstring`.
+O `longstring` é definida como a medida da sequência consecutiva mais longa de respostas idênticas de uma pessoa.
+Por exemplo, imagine que alguem responda um questionario com respostas na escala 1-5:
+
+```r
+x <- c(4 , 4 , 4 , 3 , 3 , 3 , 3 , 3 , 4 , 4)
+```
+
+O índice de sequência repetida mais longa de respostas idênticas para a sequência apresenta acima é de 5, já que a pessoa fornece a mesma resposta (`3`) cinco vezes seguidas.
+
+
+### Método 2: Variabilidade da resposta intraindividual (VRI)
+
+A variabilidade da resposta intraindividual (VRI) é semelhante ao índice de sequência repetida mais longa comum.
+O `VRI` é o indicador definido como o desvio padrão de respostas de um indivíduo.
+Considere, o seguinte conjunto de respostas dos itens como exemplo:
+
+```r
+x <- c(4 , 5 , 4 , 5 , 4 , 5 , 4 , 5 , 4 , 5) 
+```
+
+O indivíduo alterna entre a opção 4 e a opção 5 em todos os itens.
+Assim, o padrão de respostas apresenta uma desviação estandar de 0.52704627669473,
+valor que corresponde a um índice baixo de variabilidade da resposta intraindividual (VRI),
+a qual correspondente a uma resposta descuidada.
+
+
 ## Como é feita a identificação e remoção de respostas descuidadas empregando o pacote careless
 
 Os dois métodos fundamentais para efetuar a remoção de respostas descuidadas são:
-1. Método 1: Índice de sequencia repetida mais longa comum
+1. Método 1: Índice de sequencia repetida mais longa comum (longstring)
 2. Método 2: Variabilidade da resposta intraindividual (VRI)
 
-### Método 1: Índice de sequencia repetida mais longa comum
+### Método 1: Índice de sequencia repetida mais longa comum (longstring)
 
 A forma classica de detectar respostas descuidadas é empregar a função longstring() - denominada o índice de sequencia repetida mais longa comum.
 O índice é definida como a medida da sequência consecutiva mais longa de respostas idênticas de uma pessoa.
@@ -162,7 +199,7 @@ Não há nenhuma regra geral para definir valores de corte baseado no índice da
 mas pode ser considerado como regra, índices com sequencias mais longas do que 2/3 parte do número total do itens.
 
 
-## Método 2: Variabilidade da resposta intraindividual (VRI)
+### Método 2: Variabilidade da resposta intraindividual (VRI)
 
 A variabilidade da resposta intraindividual (VRI) é semelhante ao índice de sequência repetida mais longa comum da função `longstring()`.
 Esse indicador é definido como o desvio padrão de respostas de um indivíduo.
