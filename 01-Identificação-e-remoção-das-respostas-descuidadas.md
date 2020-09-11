@@ -1,4 +1,3 @@
-# Identificação e remoção das respostas descuidadas
 
 **Conteúdo**
 * [Tabelas com as respostas dos questionários coletados durante o experimento](#tabelas-com-as-respostas-dos-questionários-coletados-durante-o-experimento)
@@ -116,7 +115,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
 
 ## Como é feita a identificação e remoção das respostas descuidas em rshiny-statistics
 
-  [![Watch the video](https://img.youtube.com/vi/vYKO6Q5Lq-Q/hqdefault.jpg)](https://www.youtube.com/embed/vYKO6Q5Lq-Q)
+[![Watch the video](https://img.youtube.com/vi/vYKO6Q5Lq-Q/hqdefault.jpg)](https://www.youtube.com/embed/vYKO6Q5Lq-Q)
 
 Os dois métodos fundamentais para efetuar a remoção de respostas descuidadas são:
 1. Método 1: Índice de sequencia repetida mais longa comum (longstring)
@@ -191,7 +190,6 @@ respostas descuidadas fazemos boxplot dos índices empregando o comando:
 ```r
 Boxplot(careless_dfs_long, main = "Boxplot do Longstring para o DFS")
 ```
-![careless boxplot for DFS](https://raw.githubusercontent.com/geiser/r-statistic-tutorial-gamiflow/master/figs/careless_dfs_boxplot.png)
 
 O boxplot mostra que as observações 3 e 20 têm claramente valores muito altos no índices de sequência repetida,
 indicando que eles correspondem a respostas descuidadas.
