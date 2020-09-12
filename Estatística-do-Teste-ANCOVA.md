@@ -20,23 +20,25 @@ O teste ANCOVA pode ser também entendido como uma extensão do teste ANOVA que 
 
 ## Como preparar os dados para o teste ANCOVA
 
-Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste t na aplicação rshiny-statistic.
+Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seus dados para rodar o teste ANCOVA na aplicação rshiny-statistic.
 
-Suponha que você fez um experimento para estudar o efeitos na experiência de fluxo dos estudantes (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - gamificado vs não gamificado (IV - _variável independente_).
-Os estudantes participantes foram divididos em dois grupos, metade deles participou do cenário sem gamificação e a outra metade participou do cenário gamificado. 
-Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independêntes deverá ser preparadada uma tabela com no mínimo os dados seguintes: 
+> Suponha que você fez um experimento para estudar o efeitos na "experiência de fluxo dos estudantes" (DV - _variável dependente_) de dois cenários de aprendizagem diferentes - "gamificado vs não gamificado" (IV - _variável independente entre sujeitos_) empregando como ajuste a "predisposição na experiência de fluxo" (Cov - _covariável_). Os estudantes participantes foram divididos em dois grupos, metade deles participou do cenário sem gamificação e a outra metade participou do cenário gamificado. 
 
-| UserID | cenario| media |
-|:-------|:-------:|------:|
-| P01 | não gamificado | 3.23 |
-| P02 | gamificado      | 2.24 |
-| P03 | não gamificado      | 1.23 |
-| ... | ...           | ... |
-| P98 | gamificado | 3.34 |
+Assim, para conduzir um teste ANCOVA em rshiny-statistics deverá ser preparadada uma tabela no excel ou no google spreadsheet com no mínimo os dados seguintes: 
+
+| UserID | cenario| media.fss | media.dfs |
+|:-------|:-------:|:--------:|:---------:|
+| P01 | não gamificado | 3.23 | 1.23 |
+| P02 | gamificado      | 2.24 | 1.12 |
+| P03 | não gamificado      | 1.23 | 1.00 |
+| ... | ...           | ... | ... |
+| P98 | gamificado | 3.34 | 1.23 |
 
 * A columna com o identificador do participante (e.g. `UserID` é a columna com o identificador do participante)
-* A columna com informação da variável independente que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
-* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
+* A columna com informação da variável independente entre sujeitos que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
+* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media.fss` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
+* A columna com informação da covariável onde é indicado valor mesurado para cada participante (e.g. a `media.dfs` da predisposição na experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
+
 
 ## Como efetuar o teste ANCOVA em rshiny-statistics
 
@@ -44,13 +46,13 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras independ�
 
 ## Como reportar os resultados do teste ANCOVA
 
-É uma boa ideia relatar os resultados do teste t (t-test) empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
+É uma boa ideia relatar os resultados do teste ANCOVA empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
 
 1. **Tipo de teste**
 
    Você pode relatar os resultados empregando o seguinte modelo.
 
-   > O teste t de amostras independentes foi conduzido para comparar (o que é messurado como DV - variável dependente) _________ em (nível/condição 1) ________ e (nível/condição 2) ________ condições.”
+   > O teste ANCOVA foi conduzido para comparar (o que é messurado como DV - variável dependente) _________ em (nível/condição 1) ________ e (nível/condição 2) ________ condições.”
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
