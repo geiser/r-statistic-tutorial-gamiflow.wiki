@@ -6,24 +6,17 @@
 * [Como efetuar o teste ANCOVA em rshiny-statistics](#como-efetuar-o-teste-ancova-em-rshiny-statistics)
 * [Como reportar os resultados do teste ANCOVA](#como-reportar-os-resultados-do-teste-ancova)
 
-## O que é o teste t (t-test)?
+## O que é o teste ANCOVA?
 
-O T-Test (teste t) é empregado quando queremos examinar e comparar dois grupos de dados, quando desejamos ver se os dois grupos de dados são diferentes. O T-Test é usado ​​para comparar básicamente as médias de dois grupos diferentes de dados e descobrir se há diferença significativa entre ambos. A hipótese nula que é rejeitada corresponde a hipótese de que ambos grupos apresentam valores na média semalhante. De maneira formal, você tem como
- * **Variável Independente (_Indepedent Variable_- IV)**: variável sendo manipulada (e.g. tratamento = {cenário A, cenário X}) ou característica que divide a amostra de estudo em dois grupos (e.g sexo = {másculino, femenino})
- * **Variável Dependente (_Depedent Variable_ - DV)**: variável que esta sendo medida (e.g. nota de aprendizado, score, tempo no sistema).
+O teste ANCOVA é usada para comparar as médias entre dois ou mais grupos levando em consideração a variabilidade de uma outra variável continua, chamada de covariável. Em outras palavras, ANCOVA permite comparar as médias de dois ou mais grupos independentes considerando o grau de dependência entre a variável mesurada e a covariável.
 
-> E.g. Se desejamos comparar os efeitos na "_experiência de fluxo_" (DV) entre "_dois cenários de aprendizagem_" (IV),
-> _cenário gamificado_ e _cenário não gamificado_, podemos usar o T-Test para comparar as médias desses dois grupos e verificar se há diferença significativa para ambos cenários.
+> Por exemplo, você pode querer comparar os resultados de uma “prova de aprendizagem” (variável messurada - DV dependent variable - variável dependente) por “diferentes sexo” (variável independente entre sujeitos - between-subject independent variable) levando em consideração o “conhecimento prévio” (covariável).
 
-Há dois tipos de teste t,
- * O teste t de duas amostras independêntes (Independent Two-Sample T-Test) quando os participantes apenas fazem parte de um dos dois grupos nos quais a variável independente divide os participantes
- * O teste t de duas amostras emparelhadas (Paired Two-Sample T-Test ) quando os participantes fazem partes de ambos grupos definidos pela variavel independênte, por exemplo quando os participantes primeiro fazem parte de um cenário de aprendizagem X e depois de um determinado tempo fazem parte do segundo cenário de aprendizagem Y.
+O teste ANCOVA pode ser também entendido como uma extensão do teste ANOVA que incorpora uma variável covariável, a qual é considerada variável de ajuste para as variáveis independentes entre sujeitos do experimento.
 
-Teste t de amostras independentes (Independent Two-Sample T-Test)
-
-Esses tipos de testes são usados ​​para comparar grupos de participantes que não estão relacionados de forma alguma. Os grupos são independentes um do outro. Portanto, os participantes de um grupo não têm relação com os participantes do segundo grupo. E.g. grupos de participantes masculinos vs femenino, os estudantes participaram apenas em um cenário dos dois possiveis (gamificado vs não gamificado). 
-
-> O design de experimentos deste tipo é definido pela Variável Independente denominada de design entre-sujeitos (_between-subjects_).
+ * **Variável Dependente (_Depedent Variable_ - DV)**: variável que esta sendo messurada (e.g. nota de aprendizado, score, tempo no sistema).
+ * **Variável Independente entre Sujeitos (_Between-Subject Indepedent Variable_- IV)**: variável continua sendo manipulada (e.g. tratamento = {cenário A, cenário X}) ou característica que divide a amostra de estudo diferentes grupos (e.g sexo = {másculino, femenino})
+ * **Covariável (_Covariate_ - Cov)**: variável de ajuste usada para medir variabilidade conjunta com a variável dependente, variável que está sendo messurada. Quando há covariância positiva, se há valores maiores na covariável é esperado que existam valores na variável mesurada (variável dependente), e o mesmo vale para os valores menores. Quando há covariância negativa, se há valores maiores na covariável é esperado valores menores na variável messurada e se há valores menores na covarável é esparado valores maiors na variável.
 
 ## Como preparar os dados para o teste ANCOVA
 
