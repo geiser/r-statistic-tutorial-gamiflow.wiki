@@ -121,7 +121,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras emparelha
 
 ### Como efetuar o teste t de amostras independêntes em r-shiny-statistics
 
-  [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
+  [![Watch the video](https://img.youtube.com/vi/SlZIFdrQr9o/hqdefault.jpg)](https://www.youtube.com/embed/SlZIFdrQr9o)
 
 ### Como reportar os resultados do teste t emparelhado
 
@@ -141,18 +141,20 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras emparelha
  
    Você pode indicar as diferenças significativas entre as médias das condições usando o modelo seguinte onde "adj M" é a média estimada DP é o "Desvio Padrão" (DP - SD, Standard Deviation).
    
-   > Houve uma diferença significativa na média (o que é messurado como DV - variável dependente) _________ para (a condição 1) "_________" (adj M = _________, DP = _________) e (a condição 2) "_________" (adj M = _________, DP = _________) com t(_________) = _________, p < _________ e Cohen’s d = _________ (_________)
+   > Houve uma diferença significativa na média (o que é messurado como DV - variável dependente) _________ para (a condição 1) "_________" (M = _________, DP = _________) e (a condição 2) "_________" (M = _________, DP = _________) com t(_________) = _________, p < _________ e Cohen’s d = _________ (_________)
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem não gamificado" (adj M = , DP = ) e o "cenário de aprendizagem gamificado" (adj M = , DP = ) com t() = , p <  e Cohen’s d =  ()
+   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem não gamificado" (no primeiro período) (M = 2, DP = 0.85) e o "cenário de aprendizagem gamificado" (no segundo período) (M = 3.25, DP = 0.91) com t(55) = -9.8231, p < 0.001 e Cohen’s d = -1.3127 (large)
 
 3. **Resultados em palavras que qualquer pessoa possa entender**
 
    Empregando o exemplo apresentado nesta seção
 
-   > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+   > Os resultados sugerem que a gamificação tem um efeito positivo na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
 
 Em conjunto o relatório do teste t exemplo é:
 
-> O teste t de 
+> O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2). Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem não gamificado" (no primeiro período) (M = 2, DP = 0.85) e o "cenário de aprendizagem gamificado" (no segundo período) (M = 3.25, DP = 0.91) com t(55) = -9.8231, p < 0.001 e Cohen’s d = -1.3127 (large). Os resultados sugerem que a gamificação tem um efeito positivo na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+
+
