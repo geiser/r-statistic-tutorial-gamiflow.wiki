@@ -6,12 +6,10 @@
   * [Como preparar os dados para o teste t de amostras independentes](#como-preparar-os-dados-para-o-teste-t-de-amostras-independentes)
   * [Como efetuar o teste t de amostras independêntes em r-shiny-statistics](#como-efetuar-o-teste-t-de-amostras-independêntes-em-r-shiny-statistics)
   * [Como reportar os resultados do teste t de amostras independêntes](#como-reportar-os-resultados-do-teste-t-de-amostras-independêntes)
-* T-Test pareado (Paired Sample T-Test)
-  * Como preparar os dados
-  * Como analisar os dados
-  * Como interpretar os resultados da análise
-  * Como reportar os resultados da análise
-
+* [Teste t de amostras emparelhadas (Paired Two-Sample T-Test)](#teste-t-de-amostras-emparelhadas-paired-two-sample-t-test)
+  * [Como preparar os dados para o teste t de amostras emparelhadas](#como-preparar-os-dados-para-o-teste-t-de-amostras-emparelhadas)
+  * [Como efetuar o teste t de amostras emparelhadas em r-shiny-statistics](#como-efetuar-o-teste-t-de-amostras-emparelhadas-em-r-shiny-statistics)
+  * [Como reportar os resultados do teste t emparelhado](#como-reportar-os-resultados-do-teste-t-emparelhado)
 
 
 ## O que é o teste t (t-test)?
@@ -119,7 +117,7 @@ Assim, para conduzir um teste t em r-shiny-statistics de duas amostras emparelha
 * A columna com informação da variável dependente mesurada durante o primeiro período (e.g. a `t1 (não gamificado)` como a média da experiência de fluxo mesurada para cada participante durante o primeiro período, quando os estudantes foram participantes do cenário não gamificado)
 * A columna com informação da variável dependente mesurada durante o segundo período (e.g. a `t2 (gamificado)` como a média da experiência de fluxo mesurada para cada participante durante o segundo período, quando os estudantes foram participantes do cenário gamificado)
 
-### Como efetuar o teste t de amostras independêntes em r-shiny-statistics
+### Como efetuar o teste t de amostras emparelhadas em r-shiny-statistics
 
   [![Watch the video](https://img.youtube.com/vi/SlZIFdrQr9o/hqdefault.jpg)](https://www.youtube.com/embed/SlZIFdrQr9o)
 
