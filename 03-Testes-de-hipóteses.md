@@ -136,7 +136,13 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `realizacao` ou `social` ou `imersao`
+  * Variável dependentes: `media`, `dimensao1`, `dimensao2`, ... ,  `dimensao9`
+* Se não há linearidade entre as covariâças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Variável dependentes: `media`, `dimensao1`, `dimensao2`, ... ,  `dimensao9`
 
 ### Teste de hipótese H3
 
@@ -181,8 +187,13 @@ Dados necessários: Tabela anonimizada da predisposição na experiência de flu
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9.fss`
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
-
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
+  * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`)
+  * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
 
 ### Teste de hipótese H4
 
@@ -259,7 +270,13 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
 
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
+  * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
+* Se não há linearidade entre as covariânças efetuar three-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`)
+  * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
 
 
 ## Teste de hipóteses em referência ao engajamento
@@ -345,7 +362,13 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `realizacao` ou `social` ou `imersao`
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
 
 ### Teste de hipótese H7
 
@@ -381,7 +404,13 @@ Dados necessários: Tabela anonimizada de predisposição da experiência de flu
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
 
 
 ### Teste de hipótese H8
@@ -427,7 +456,14 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
+* Se não há linearidade entre as covariânças efetuar three-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
+  * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
+
 
 ## Teste de hipóteses em referência ao aprendizado
 
@@ -456,9 +492,13 @@ Dados necessários: Tabela anonimizada dos resultados das provinhas do pós-test
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
-* Efetuar one-way ANOVA (factorial) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
-
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `nota.pre`
+  * Variável dependentes: `nota.pos`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`nota.pre`)
+  * Variável dependentes: `nota.pos`
 
 ### Teste de hipótese H10
 
@@ -494,9 +534,14 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e dos resul
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
-
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `realizacao` ou `social` ou `imersao`
+  * Variável dependentes: `dif.nota`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Variável dependentes: `dif.nota`
 
 ### Teste de hipótese H11
 
@@ -535,9 +580,14 @@ Dados necessários: Tabela anonimizada de predisposição na experiência de flu
   * Os valores da coluna `dif.nota` apresentam a diferença nos scores da nota obtida pelos participantes durante o pós-teste e pré-teste.
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
-
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario`
+  * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
+  * Variável dependentes: `dif.nota`
+* Se não há linearidade entre as covariânças efetuar two-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
+  * Variável dependentes: `dif.nota`
 
 
 ### Teste de hipótese H12
@@ -585,6 +635,11 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* Efetuar two-way ANOVA (factorial) para efetuar as comparações 
-
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
+  * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
+  * Variável dependentes: `dif.nota`
+* Se não há linearidade entre as covariânças efetuar three-way ANOVA (factorial) empregando
+  * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
+  * Variável dependentes: `dif.nota`
 
