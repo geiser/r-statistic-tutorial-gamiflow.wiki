@@ -1,12 +1,20 @@
 
 **Conteúdo**
 
-* [O que é o teste ANCOVA?](#o-que-é-o-teste-ancova)
-* [Como preparar os dados para o teste ANCOVA](#como-preparar-os-dados-para-o-teste-ancova)
-* [Como efetuar o teste ANCOVA em rshiny-statistics](#como-efetuar-o-teste-ancova-em-rshiny-statistics)
-* [Como reportar os resultados do teste ANCOVA](#como-reportar-os-resultados-do-teste-ancova)
+* [O que é o teste ANOVA?](#o-que-é-o-teste-anova)
+* [Teste ANOVA fatorial (factorial ANOVA)](#teste-anova-fatorial-factorial-anova)
+  * [Como preparar os dados para o teste ANOVA fatorial](#como-preparar-os-dados-para-o-teste-anova-fatorial)
+  * [Como efetuar o teste ANOVA fatorial em rshiny-statistics](#como-efetuar-o-teste-anova-fatorial-em-rshiny-statistics)
+  * [Como reportar os resultados do teste ANOVA fatorial](#como-reportar-os-resultados-do-teste-anova-fatorial)
 
-## O que é o teste ANCOVA?
+## O que é o teste ANOVA?
+
+
+Às vezes, queremos examinar mais de dois grupos de dados e compará-los. Queremos ver se mais de dois grupos de dados são diferentes. Embora possamos usar testes-T para comparar as médias de dois grupos diferentes de dados, precisamos de um tipo diferente de teste ao comparar três ou mais grupos.
+
+ 
+
+Podemos usar um teste ANOVA de uma via para comparar três ou mais grupos ou condições em um experimento. Uma ANOVA de 1 via pode ajudá-lo a descobrir se as médias para cada grupo / condição são significativamente diferentes umas das outras ou se são relativamente iguais. Se as médias forem significativamente diferentes, você pode dizer que a variável que está sendo manipulada, sua variável independente (IV), teve um efeito sobre a variável que está sendo medida, sua variável dependente (DV). Provavelmente, você será solicitado a fazer dois tipos populares de testes ANOVA de uma via no SPSS, portanto, falaremos sobre cada um.
 
 O teste ANCOVA é usada para comparar as médias entre dois ou mais grupos levando em consideração a variabilidade de uma outra variável continua, chamada de covariável. Em outras palavras, ANCOVA permite comparar as médias de dois ou mais grupos independentes considerando o grau de dependência entre a variável mesurada e a covariável.
 
