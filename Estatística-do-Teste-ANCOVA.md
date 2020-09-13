@@ -42,38 +42,53 @@ Assim, para conduzir um teste ANCOVA em rshiny-statistics deverá ser preparadad
 
 ## Como efetuar o teste ANCOVA em rshiny-statistics
 
-  [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
+  [![Watch the video](https://img.youtube.com/vi/kSDY78TxsLc/hqdefault.jpg)](https://www.youtube.com/embed/kSDY78TxsLc)
 
 ## Como reportar os resultados do teste ANCOVA
 
-É uma boa ideia relatar os resultados do teste ANCOVA empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 3 partes, o tipo de teste, as diferenças significativas entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
+É uma boa ideia relatar os resultados do teste ANCOVA empregando o estilo APA. Isso ajudará ao leitor a compreender melhor os resultados. O estilo APA dos resultados consiste básicamente de 4 partes, o tipo de teste, a diferença entre factores, as diferenças entre as condições e indicar os resultados em palavras que qualquer pessoa possa entender.
 
 1. **Tipo de teste**
 
    Você pode relatar os resultados empregando o seguinte modelo.
 
-   > O teste ANCOVA foi conduzido para comparar (o que é messurado como DV - variável dependente) _________ em (nível/condição 1) ________ e (nível/condição 2) ________ condições.”
+   > Após controlar (covariância) _________ como covariânça, o teste ANCOVA entre os fatores (variáveis independentes entre sujeito - IV) _________ (descrever cada um dos níveis/condições ________ ) foi conduzida para determinar a diferença estatisticamente significativa no (o que é messurado como DV - variável dependente) _________.”
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2)
+   > Após controlar a "predisposição da experiência de fluxo" (media.dfs - como covariânça), o teste ANCOVA entre os fatores "cenário" (nas condições "não gamificado", "gamificado") foi conduzido para determinar a diferença estatisticamente significativa na "experiência de fluxo" (media.fss).
 
-2. **Diferenças significativas entre as condições**
+2. **Diferenças entre fatores**
  
-   Você pode indicar as diferenças significativas entre as médias das condições usando o modelo seguinte onde "adj M" é a média estimada DP é o "Desvio Padrão" (DP - SD, Standard Deviation).
+   Você pode indicar as diferenças significativas entre os fatores do teste ANCOVA usando o modelo seguinte.
    
-   > Houve uma diferença significativa na média (o que é messurado como DV - variável dependente) _________ para (a condição 1) "_________" (adj M = _________, DP = _________) e (a condição 2) "_________" (adj M = _________, DP = _________) com t(_________) = _________, p < _________ e Cohen’s d = _________ (_________)
+   > Para a (variável dependente) "_________", houve efeitos estatisticamente significativos para o fator (variáveis independentes entre sujeito - between-subject IV) "_________" com F (__,__) = _________, p = _________ e ges = _________ (tamanho do efeito).
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande)
+   > Para a "experência de fluxo" (media.fss), houve efeitos estatisticamente significativos para o fator "cenário" com F(1,48) = 52.85, p < 0.0001 e ges = 0.524 (tamanho de efeito)
 
-3. **Resultados em palavras que qualquer pessoa possa entender**
+3. **Diferenças entre condições**
+
+   Você pode indicar as diferenças significativas do teste EMMs (Estimated Marginal Means) que determina a diferença entre as médias das condições do teste ANCOVA mediante o modelo seguinte, onde "adj M" é a média estimada e SE é o "Erro Padrão".
+
+   > Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método (método de p ajuste empregado) "_________". Para a (variável dependente - DV - o que é messurado) "_________", as médias dos mínimos quadrados para o (variável independente entre sujeitos) _________ = (condição/nivel 1) "_________" (adj M = _________, SE = _________) foi significativamente diferente do (variável independente entre sujeitos) _________  = (condição/nivel 2) "_________" (adj M = _________, SE = _________) com p.adj = _________.
+
+   Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
+
+   > Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" media.fss, as médias dos mínimos quadrados para o cenário = "gamificado" (adj M = 3,278, SE = 0,1259) foi significativamente diferente do cenário = "não gamificado" (adj M = 2,3597, SE = 0,1214) com p.adj = 0.0003.
+
+4. **Resultados em palavras que qualquer pessoa possa entender**
 
    Empregando o exemplo apresentado nesta seção
 
-   > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+   > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo dependente de sua predisposição na experiência de fluxo. Especificamente, nossos resultados sugerem que, a experiência de fluxo está diretamente relacionada com a predisposição da experiência de fluxo e que quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+
+   Para efetuar a análises é em palavras que qualquer pessoa pode entender deve-se observar o teste de linearidade, teste no qual é indicado a relação entre a predisposição de fluxo e experiência de fluxo como apresentado nas figuras a seguir.
+
+   ![linearity test example](https://raw.githubusercontent.com/geiser/r-statistic-tutorial-gamiflow/master/imgs/linearity-test.png)
 
 Em conjunto o relatório do teste t exemplo é:
 
-> O teste t de amostras independentes foi conduzido para comparar a "experiência de fluxo" no "cénario de aprendizagem gamificado" (condição 1) e no "cenário de aprendizagem não gamificado" (condição 2). Houve uma diferença significativa na média da "experiência de fluxo" para o "cenário de aprendizagem gamificado" (adj M = 3.5494, DP = 0.497) e o "cenário de aprendizagem não gamificado" (adj M = 2.3462, DP = 0.520) com t(37) = 10.3536, p < 0.0001 e Cohen’s d = 3.1424 (grande). Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+> Após controlar a "predisposição da experiência de fluxo" (media.dfs - como covariânça), o teste ANCOVA entre os fatores "cenário" (nas condições "não gamificado", "gamificado") foi conduzido para determinar a diferença estatisticamente significativa na "experiência de fluxo" (media.fss). Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" media.fss, as médias dos mínimos quadrados para o cenário = "gamificado" (adj M = 3,278, SE = 0,1259) foi significativamente diferente do cenário = "não gamificado" (adj M = 2,3597, SE = 0,1214) com p.adj = 0.0003. Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo dependente de sua predisposição na experiência de fluxo. Especificamente, nossos resultados sugerem que, a experiência de fluxo está diretamente relacionada com a predisposição da experiência de fluxo e que quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+
