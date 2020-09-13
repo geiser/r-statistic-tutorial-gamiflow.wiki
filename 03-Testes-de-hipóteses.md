@@ -136,7 +136,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `media`, `dimensao1`, `dimensao2`, ... ,  `dimensao9`
@@ -187,7 +187,7 @@ Dados necessários: Tabela anonimizada da predisposição na experiência de flu
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9.fss`
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
@@ -253,7 +253,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
   * `ItemAcom6` para a questão `com que frequência tenta provocar ou irritar de propósito outros jogadores?`
   * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
-  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
+  * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` n
   * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
   * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
   * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
@@ -270,7 +270,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
 
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
@@ -362,7 +362,7 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
@@ -404,7 +404,7 @@ Dados necessários: Tabela anonimizada de predisposição da experiência de flu
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
@@ -456,7 +456,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
@@ -492,7 +492,7 @@ Dados necessários: Tabela anonimizada dos resultados das provinhas do pós-test
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `nota.pre`
   * Variável dependentes: `nota.pos`
@@ -535,7 +535,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br) e dos resul
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `dif.nota`
@@ -581,7 +581,7 @@ Dados necessários: Tabela anonimizada de predisposição na experiência de flu
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `dif.nota`
@@ -635,7 +635,7 @@ Dados necessários: Tabela anonimizada de perfis de jogador (QPJ-Br), da predisp
     <pre>dif.nota = nota.pos - nota.pre</pre>
 
 Recomendações:
-* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA)
+* [Efetuar ANCOVA](Estatística-do-Teste-ANCOVA) empregando:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `dif.nota`
