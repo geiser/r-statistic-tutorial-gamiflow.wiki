@@ -10,7 +10,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 * [2da Etapa: Realizando os testes de hipóteses para as médias](03-Testes-de-hipóteses)
   
 
-# Vídeos tutorial de apoio
+# Vídeos tutoriais
 
 * Como baixar o código do projeto do rshiny-statistics statisticas para iniciar as análises estatíscas
 
