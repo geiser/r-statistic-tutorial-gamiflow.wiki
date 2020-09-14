@@ -70,7 +70,7 @@ Dados necessários: Tabela anonimizada da experiência de fluxo (FSS) (exemplo n
     * A experiência na perceção da _experiência autotélica_ na atividade de interesse como `dimensao9`
 
 Recomendações:
-* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
+* [Efetuar o teste t (t-test)](Estatistica-do-Teste-t-(T-test)) se somente se tem dois cenários (e.g. gamificado vs não gamificado)
 * [Efetuar one-way ANOVA (factorial)](Estatística-do-teste-ANOVA) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 ### Teste de hipótese H2
@@ -140,7 +140,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `media`, `dimensao1`, `dimensao2`, ... ,  `dimensao9`
-* Se não há linearidade entre as covariâças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariâças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Variável dependentes: `media`, `dimensao1`, `dimensao2`, ... ,  `dimensao9`
 
@@ -191,7 +191,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`)
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
 
@@ -274,7 +274,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
-* Se não há linearidade entre as covariânças [efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media.dfs` ou `dimensao1.dfs` ou `dimensao2.dfs` ou ... ou  `dimensao9.dfs`)
   * Variável dependentes: `media.fss`, `dimensao1.fss`, `dimensao2.fss`, ... ,  `dimensao9.fss`
 
@@ -304,7 +304,7 @@ Dados necessários: Tabela anonimizada do engajamento (exemplo no arquivo <../da
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
 Recomendações:
-* [Efetuar o teste t (t-test) se somente se tem dois cenários (e.g. gamificado vs não gamificado)](Estatistica-do-Teste-t-(T-test))
+* [Efetuar o teste t (t-test)](Estatistica-do-Teste-t-(T-test)) se somente se tem dois cenários (e.g. gamificado vs não gamificado)
 * [Efetuar one-way ANOVA (factorial)](Estatística-do-teste-ANOVA) se há mais de dos cenários (e.g. gamificado 1 vs gamificado 2 vs não gamificado)
 
 
@@ -366,7 +366,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
 
@@ -408,7 +408,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
 
@@ -460,7 +460,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
-* Se não há linearidade entre as covariânças [efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
   * Variável dependentes: `pontos`, `tempo.permanencia`, `tentativas`, `submissões`, ... ,  `escolhas`
 
@@ -496,7 +496,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `nota.pre`
   * Variável dependentes: `nota.pos`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`nota.pre`)
   * Variável dependentes: `nota.pos`
 
@@ -539,7 +539,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `realizacao` ou `social` ou `imersao`
   * Variável dependentes: `dif.nota`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Variável dependentes: `dif.nota`
 
@@ -585,7 +585,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario`
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `dif.nota`
-* Se não há linearidade entre as covariânças [efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar two-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
   * Variável dependentes: `dif.nota`
 
@@ -639,7 +639,7 @@ Recomendações:
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`)
   * Covariância: `media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`
   * Variável dependentes: `dif.nota`
-* Se não há linearidade entre as covariânças [efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
+* Se não há linearidade entre as covariânças, [Efetuar three-way ANOVA (factorial)](Estatística-do-teste-ANOVA) empregando
   * Variáveis independentes entre sujeitos: `cenario` e (`realizacao` ou `social` ou `imersao`) e (`media` ou `dimensao1` ou `dimensao2` ou ... ou  `dimensao9`)
   * Variável dependentes: `dif.nota`
 
