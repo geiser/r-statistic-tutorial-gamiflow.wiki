@@ -40,12 +40,15 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
 * Execução de teste ANCOVA em rshiny-statistics
 
+  [![Watch the video](https://img.youtube.com/vi/kSDY78TxsLc/hqdefault.jpg)](https://www.youtube.com/embed/kSDY78TxsLc)
 
+* Execução de teste ANOVA fatorial (factorial ANOVA) em rshiny-statistics (one-way ANOVA, two-way ANOVA and three-way ANOVA) 
 
-* Execução de teste ANOVA fatorial (factorial ANOVA) - one-way ANOVA, two-way ANOVA and three-way ANOVA 
-
-
+  [![Watch the video](https://img.youtube.com/vi/MRhdolkQWdM/hqdefault.jpg)](https://www.youtube.com/embed/MRhdolkQWdM)
 
 * Execução de teste ANOVA com medidas repetidas (repeated/mixed ANOVA) - one-way ANOVA, two-way ANOVA and three-way mixed ANOVA
+
+  [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
+
 
 
