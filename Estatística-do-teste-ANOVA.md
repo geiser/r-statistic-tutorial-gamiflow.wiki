@@ -49,7 +49,7 @@ Assim, para conduzir um teste ANCOVA em rshiny-statistics deverá ser preparadad
 
 ### Como efetuar o teste ANCOVA fatorial em rshiny-statistics
 
-  [![Watch the video](https://img.youtube.com/vi//hqdefault.jpg)](https://www.youtube.com/embed/)
+  [![Watch the video](https://img.youtube.com/vi/MRhdolkQWdM/hqdefault.jpg)](https://www.youtube.com/embed/MRhdolkQWdM)
 
 ### Como reportar os resultados do teste ANCOVA fatorial
 
@@ -59,50 +59,54 @@ Assim, para conduzir um teste ANCOVA em rshiny-statistics deverá ser preparadad
 
    Você pode relatar os resultados empregando o seguinte modelo.
 
-   > Após controlar (covariância) _________ como covariânça, o teste ANCOVA entre os fatores (variáveis independentes entre sujeito - IV) _________ (descrever cada um dos níveis/condições ________ ) foi conduzida para determinar a diferença estatisticamente significativa no (o que é messurado como DV - variável dependente) _________.”
+   > O teste de ANOVA fatorial entre os fatores (variável independente - IV) “_________” ( (condições definidas pela variável independente) _________, _________  e _________),  (variável independente - IV) “_________” ( (condições definidas pela variável independente) _________, _________  e _________)  e  (variável independente - IV) “_________” ( (condições definidas pela variável independente) _________, _________  e _________)  foi conduzido para determinar a diferença estatisticamente significativa na (variável dependente - DV) “_________”.
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Após controlar a "predisposição da experiência de fluxo" (media.dfs - como covariânça), o teste ANCOVA entre os fatores "cenário" (nas condições "não gamificado", "gamificado") foi conduzido para determinar a diferença estatisticamente significativa na "experiência de fluxo" (media.fss).
+   > O teste de ANOVA fatorial entre os fatores “cenário” (gamificado e não gamificado) e “sexo” (masculino e femenino) foi conduzido para determinar a diferença estatisticamente significativa na “experiência de fluxo” (variável _media_).
 
 2. **Diferenças entre fatores**
  
-   Você pode indicar as diferenças significativas entre os fatores do teste ANCOVA usando o modelo seguinte.
+   Você pode indicar as diferenças significativas entre os fatores do teste ANOVA usando o modelo seguinte.
    
-   > Para a (variável dependente) "_________", houve efeitos estatisticamente significativos para o fator (variáveis independentes entre sujeito - between-subject IV) "_________" com F (__,__) = _________, p = _________ e ges = _________ (tamanho do efeito).
+   > Para a (variável dependente - DV) "_________", houve efeitos estatisticamente significativos no fator (variável independente 1 entre sujeitos) "_________" com F(___,___) = ____, p = _____ e ges = ______ (tamanho do efeito); no fator (variável independente 2 entre sujeitos) "_________" com F(___,___) = ____, p = _____ e ges = ______ (tamanho do efeito); .... ; e no fator (variável independente N entre sujeitos)  F(___,___) = ____, p = _____ e ges = ______ (tamanho do efeito); e a interação entre os fatores (interações entre as variáveis: IV1 x IV2, ... , IVN x IVM) "_________" e "_________" com F(___,___) = ____, p = _____ e ges = ______ (tamanho do efeito).
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Para a "experência de fluxo" (media.fss), houve efeitos estatisticamente significativos para o fator "cenário" com F(1,48) = 52.85, p < 0.0001 e ges = 0.524 (tamanho de efeito)
+   > Para a "experiência em fluxo", houve efeitos estatisticamente significativos no fator "cenário" com F(1,46) = 219.074, p < 0.0001 e ges = 0.826 (tamanho do efeito); e no fator "sexo" com F(1,46) = 152.996, p < 0.0001 e ges = 0.769 (tamanho do efeito); e a interação entre os fatores "cenário" e "sexo" com F(1,46) = 123.701, p < 0.0001 e ges = 0.729 (tamanho do efeito).
 
 3. **Diferenças entre condições**
 
-   Você pode indicar as diferenças significativas do teste EMMs (Estimated Marginal Means) que determina a diferença entre as médias das condições do teste ANCOVA mediante o modelo seguinte, onde "adj M" é a média estimada e SE é o "Erro Padrão".
+   Você pode indicar as diferenças significativas do teste EMMs (Estimated Marginal Means) que determina a diferença entre as médias das condições do teste ANOVA mediante o modelo seguinte, onde "adj M" é a média estimada e SE é o "Erro Padrão".
 
-   > Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método (método de p ajuste empregado) "_________". Para a (variável dependente - DV - o que é messurado) "_________", as médias dos mínimos quadrados para o (variável independente entre sujeitos) _________ = (condição/nivel 1) "_________" (adj M = _________, SE = _________) foi significativamente diferente do (variável independente entre sujeitos) _________  = (condição/nivel 2) "_________" (adj M = _________, SE = _________) com p.adj = _________.
+   > Comparações entre as condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método (método de ajuste do p-value) "_________". Para a (variável dependente - DV) "_________", as médias dos mínimos quadrados no (fator - variavel independente - IV) _________= "_________"  foram significativamente diferentes para o (condição 1 da variável independente - IV) _________= (valor da condição 1) “_________” (adj M = _________, SE = _________), (condição 2 da variável independente - IV) _________= (valor da condição 2) “_________” (adj M = _________, SE = _________), ....  e (condição da variável independente - IV) _________= (valor da condição N) “_________” (adj M = _________, SE = _________) com p. adj = _________, e  ...
 
    Assim para o exemplo apresentado nesta seção, o relátorio é formulado como:
 
-   > Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" media.fss, as médias dos mínimos quadrados para o cenário = "gamificado" (adj M = 3,278, SE = 0,1259) foi significativamente diferente do cenário = "não gamificado" (adj M = 2,3597, SE = 0,1214) com p.adj = 0.0003.
+   > Comparações entre as condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" (_media_), as médias dos mínimos quadrados no sexo="femenino"  foram significativamente diferentes para o cenário=“gamificado” (adj M = 4.1155, SE = 0.0955) e o cenário = “não gamificado” (adj M = 1.599, SE = 0.0998) com p. adj < 0.0001, e as médias dos mínimos quadrados no sexo="masculino" foram significativamente diferentes para o cenário = “gamificado”  (adj M = 1.8736, SE = 0.0955) e o cenário = “não gamificado” (adj M = 1.4526, SE = 0.0854) com p. adj = 0,002, e as médias dos mínimos quadrados no cenário="gamificado" foram significativamente diferente para o sexo = "femenino" (adj M = 4.155, SE = 0.0955) e sexo = "masculino" (adj M = 1.8736, SE = 0.0955) com p.adj < 0.0001.
+
 
 4. **Resultados em palavras que qualquer pessoa possa entender**
 
    Empregando o exemplo apresentado nesta seção
 
-   > Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo dependente de sua predisposição na experiência de fluxo. Especificamente, nossos resultados sugerem que, a experiência de fluxo está diretamente relacionada com a predisposição da experiência de fluxo e que quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+   > O teste de ANOVA fatorial entre os fatores “cenário” (gamificado e não gamificado) e “sexo” (masculino e femenino) foi conduzido para determinar a diferença estatisticamente significativa na “experiência de fluxo” (variável _media_). Para a "experiência em fluxo", houve efeitos estatisticamente significativos no fator "cenário" com F(1,46) = 219.074, p < 0.0001 e ges = 0.826 (tamanho do efeito); e no fator "sexo" com F(1,46) = 152.996, p < 0.0001 e ges = 0.769 (tamanho do efeito); e a interação entre os fatores "cenário" e "sexo" com F(1,46) = 123.701, p < 0.0001 e ges = 0.729 (tamanho do efeito). Comparações entre as condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" (_media_), as médias dos mínimos quadrados no sexo="femenino"  foram significativamente diferentes para o cenário=“gamificado” (adj M = 4.1155, SE = 0.0955) e o cenário = “não gamificado” (adj M = 1.599, SE = 0.0998) com p. adj < 0.0001, e as médias dos mínimos quadrados no sexo="masculino" foram significativamente diferentes para o cenário = “gamificado”  (adj M = 1.8736, SE = 0.0955) e o cenário = “não gamificado” (adj M = 1.4526, SE = 0.0854) com p. adj = 0,002, e as médias dos mínimos quadrados no cenário="gamificado" foram significativamente diferente para o sexo = "femenino" (adj M = 4.155, SE = 0.0955) e sexo = "masculino" (adj M = 1.8736, SE = 0.0955) com p.adj < 0.0001. Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, estudantes brasileiros do sexo masculino tem melhor experiência de fluxo quando participam de cenários gamificados do que quando eles participam em cenários não gamificados. Estudantes brasileiros do sexo femenino também tem melhor experiência de fluxo quando participam de cenários gamificado do que quando elas participam em cenários não gamificados. Em cenários gamificados, os estudantes brasileiros do sexo femenino apresetam melhor experiência de fluxo que os estudantes brasileiros do sexo masculino.
 
-   Para efetuar a análises é em palavras que qualquer pessoa pode entender deve-se observar o teste de linearidade, teste no qual é indicado a relação entre a predisposição de fluxo e experiência de fluxo como apresentado nas figuras a seguir.
 
-   ![linearity test example](https://raw.githubusercontent.com/geiser/r-statistic-tutorial-gamiflow/master/imgs/linearity-test.png)
+   Para efetuar a análises é em palavras que qualquer pessoa pode entender é bom observar os gráficos boxplots do teste ANOVA.
 
-Em conjunto o relatório do teste t exemplo é:
+   ![anova example 1](https://raw.githubusercontent.com/geiser/r-statistic-tutorial-gamiflow/master/imgs/anova1-example.png)
+   ![anova example 2](https://raw.githubusercontent.com/geiser/r-statistic-tutorial-gamiflow/master/imgs/anova2-example.png)
 
-> Após controlar a "predisposição da experiência de fluxo" (media.dfs - como covariânça), o teste ANCOVA entre os fatores "cenário" (nas condições "não gamificado", "gamificado") foi conduzido para determinar a diferença estatisticamente significativa na "experiência de fluxo" (media.fss). Comparações entre condições usando Estimated Marginal Means (EMMs) foram efetuadas para encontrar diferenças significativas com valores de p ajustados usando o método "bonferroni". Para a "experiência de fluxo" media.fss, as médias dos mínimos quadrados para o cenário = "gamificado" (adj M = 3,278, SE = 0,1259) foi significativamente diferente do cenário = "não gamificado" (adj M = 2,3597, SE = 0,1214) com p.adj = 0.0003. Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo dependente de sua predisposição na experiência de fluxo. Especificamente, nossos resultados sugerem que, a experiência de fluxo está diretamente relacionada com a predisposição da experiência de fluxo e que quando estudantes brasileiros participam do cenário gamificado, eles tem melhor experiência de fluxo.
+Em conjunto o relatório do teste ANOVA é:
+
+> Os resultados sugerem que a gamificação tem um efeito na experiência de fluxo. Especificamente, nossos resultados sugerem que, estudantes brasileiros do sexo masculino tem melhor experiência de fluxo quando participam de cenários gamificados do que quando eles participam em cenários não gamificados. Estudantes brasileiros do sexo femenino também tem melhor experiência de fluxo quando participam de cenários gamificado do que quando elas participam em cenários não gamificados. Em cenários gamificados, os estudantes brasileiros do sexo femenino apresetam melhor experiência de fluxo que os estudantes brasileiros do sexo masculino.
 
 
 ## Teste ANOVA de medidas repetidas (repeated measures ANOVA)
 
 Esse tipo de teste é usado quando os grupos definidos pelas variáveis independentes estão relacionados de alguma forma. Uma das formas mais comuns em que os grupos estão relacionados é que os participantes do primeiro grupo são também os participantes dos outros grupos. Isso é chamado de design de medidas repetidas (within-subject design).
- 
+
+
 
 
