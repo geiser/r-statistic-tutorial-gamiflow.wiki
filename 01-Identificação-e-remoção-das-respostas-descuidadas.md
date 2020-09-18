@@ -88,7 +88,7 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
   Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `realizacao` é calculada:
   <pre>realizacao = (C+H+E+S+M+F+G)/7</pre> 
 
-  Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
   * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
   * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
@@ -104,7 +104,7 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
   Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `imersao` é calculada:
   <pre>social = (N+R+T+L+J+O+P)/7</pre> 
 
-  Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
   * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
   * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
@@ -118,7 +118,7 @@ Arquivo na pasta "data" do projeto com o nome <../data/survey-qpj.csv>
   Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `socializacao` é calculada:
   <pre>imersao = (Q+I+D+U+K)/5</pre> 
 
-  Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
   * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
   * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
