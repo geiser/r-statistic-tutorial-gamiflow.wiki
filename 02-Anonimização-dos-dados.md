@@ -86,7 +86,7 @@ Para indicar os valores das dimensões/componentes do fluxo, você deve usar pon
   * Os valores da coluna `dimensao8` apresentam a informação de como os participantes perceberam a _transformação do tempo_ na atividade de interesse
   * Os valores da coluna `dimensao9` apresentam a informação de como os participantes perceberam a _experiência autotélica_ na atividade de interesse
 
-### Tabela com as respostas da experiência do fluxo (survey-0-qpj.csv)
+### Tabela com as respostas do perfil de jogador (survey-0-qpj.csv)
 
 Baixar as respostas do questionario de perfil de jogador (QPJ-Br) do seu repositório de [Google Forms](https://docs.google.com/forms/)
 e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj.csv>
@@ -99,7 +99,16 @@ e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj
 |  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
 | ... | ... | ... | ... | ... | ... | ... |
 
-Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para cada item da coluna do questionario QPJ-Br
+[Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
+     
+* Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
+  média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
+  <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
+    
+  Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `realizacao` é calculada:
+  <pre>realizacao = (C+H+E+S+M+F+G)/7</pre> 
+
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemAcom0` para a questão `qual é a importância de estar em vantagem em relação aos outros jogadores?`
   * `ItemAcom3` para a questão `qual é a importância de observar seu desempenho em relação a outros jogadores?`
   * `ItemAcom5` para a questão `qual é a importância de derrotar outros jogadores?`
@@ -107,11 +116,29 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemAcom8` para a questão `você gosta de fazer coisas que incomodam outros jogadores?`
   * `ItemAcom9` para a questão `qual é a importância de competir com outros jogadores?` 
   * `ItemAAva2` para a questão `qual é a importância de tornar-se muito bom em um jogo?`
+
+* Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+  média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
+  <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
+
+  Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `imersao` é calculada:
+  <pre>social = (N+R+T+L+J+O+P)/7</pre> 
+
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemIcus0` para a questão `com que frequência pensa em itens ou características que poderiam ser mudadas para customizar a aparência do seu personagem ou o jogo em si?`
   * `ItemIcus1` para a questão `qual é a importância de que estejam combinando em cor e estilo as armadura ou roupas de seu personagem ou que as peças do jogo tenham uma aparência interessante?`
   * `ItemIcus3` para a questão `qual é a importância de que a aparência do seu personagem seja diferente da aparência de outros personagens?`
   * `ItemIcus9` para a questão `quanto tempo você passa customizando seu personagem durante a criação dele?`
   * `ItemIrol8` para a questão `você gosta de estar imerso em um mundo de fantasia?`
+
+* Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
+  média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
+  <pre>imersao = (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
+
+  Se vc emprego o template disponivel no site [https://bit.ly/2ZORbi9](https://bit.ly/2ZORbi9), então a columna `socializacao` é calculada:
+  <pre>imersao = (Q+I+D+U+K)/5</pre> 
+
+  Os valores seguintes apresentam as etiquetas atribuidos a cada item da coluna do questionario QPJ-Br
   * `ItemSrel0` para a questão `você gosta de conversa com outros jogadores (on-line) sobre seus problemas/questões pessoais?`
   * `ItemSrel1` para a questão `com que frequência outros jogadores (on-line) te ofereceram ajuda quando você teve um problema na vida real?`
   * `ItemSrel9` para a questão `com que frequência tem conversas significativas com outros jogadores?`
@@ -119,18 +146,6 @@ Os valores seguintes apresentam a correspondencia de etiquetas atribuidos para c
   * `ItemSsoc8` para a questão `você gosta de conhecer outros jogadores?`
   * `ItemSsoc9` para a questão `com que frequência conversar com outros jogadores?`
   * `ItemStra2` para a questão `com que frequência procura fazer parte de um grupo em jogos?`
-
-Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal.   
-  * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
-  * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
-    média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
-    <pre>realizacao = (ItemAcom0+ItemAcom3+ItemAcom5+ItemAcom6+ItemAcom8+ItemAcom9+ItemAAva2)/7</pre>
-  * Os valores da coluna `social` apresentam a média da preferência de cada participante pelo componentes de _imersão_,
-    média dos valores nos itens: `ItemSrel0`, `ItemSrel1`, `ItemSrel9`, `ItemSsoc7`, `ItemSsoc8`, `ItemSsoc9` e `ItemStra2`
-    <pre>social = (ItemSrel0+ItemSrel1+ItemSrel9+ItemSsoc7+ItemSsoc8+ItemSsoc9+ItemStra2)/7</pre>
-  * Os valores da coluna `imersao` apresentam a média da preferência de cada participante pelo componentes de _socialização_,
-    média dos valores nos itens: `ItemIcus0`, `ItemIcus1`, `ItemIcus3`, `ItemIcus9` e `ItemIrol8`
-    <pre>imersao= (ItemIcus0+ItemIcus1+ItemIcus3+ItemIcus9+ItemIrol8)/5</pre>
 
 ### Tabela com o resultado da provinha de conhecimento executado no pré-teste (pre-test.csv)
 
