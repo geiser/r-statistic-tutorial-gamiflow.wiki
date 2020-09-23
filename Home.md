@@ -16,7 +16,7 @@ Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](mat
 
   [![Watch the video](https://img.youtube.com/vi/Dcpdo4MW2g4/hqdefault.jpg)](https://www.youtube.com/embed/Dcpdo4MW2g4)
 
-* Como executar o rshiny-statistic usando o r-studio
+* Como executar o rshiny-statistic usando o [r-studio](https://rstudio.com/)
 
   [![Watch the video](https://img.youtube.com/vi/5qjEO99wZuE/hqdefault.jpg)](https://www.youtube.com/embed/5qjEO99wZuE)
 
