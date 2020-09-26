@@ -8,6 +8,7 @@ Simplesmente preste atenção ao método e processo detalhado aqui.
 
 **Conteúdo**
 * [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
+* [Como é feita a anonimização de dados de forma manual](#como-é-feita-a-anonimização-de-dados-de-forma-manual)
 * [Como é feita a anonimização de dados empregando o pacote digest](#como-é-feita-a-anonimização-de-dados-empregando-o-pacote-digest)
   * [Passo 1: Definir a tabela anonimizada dos participantes](#passo-1-definir-a-tabela-anonimizada-dos-participantes)
   * [Passo 2: Empregar a tabela anonimizada para remover dados sensíveis](#passo-2-empregar-a-tabela-anonimizada-para-remover-dados-sensíveis)
