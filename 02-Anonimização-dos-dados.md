@@ -206,11 +206,36 @@ Para valores númericos decimais, usar "." como separador decimal.
   * Os valores das colunas `pontos`, `tempo.permanencia`, `tentativas`, `submissões` e `escolhas` correspondem com medidas comportamentais
     indiretas de engajamento coletadas no experimento (pense em medidas relacionadas com atenção, esforço, persitência e estratégia).
 
+## Como é feita a anonimização de dados de forma manual
+
+Recomendamos empregar o metodo manual quando você tem menos do que `n < 100` participantes.
+Empregando quaisquer programa de Planilha eletrônica (e.g. Excel, and Google-Sheets), você de subtituir as informações sensíveis por códigos de sua preferencia. Assim, por exemplo, o nome `Sia Wainwright` em todas as tabelas deve ser substituído por `P01`. O mesmo deve ser feito para todas as informações sensiveis tais como email e outras.
+
+Como resultado da anonimização espera-se por exemplo que as duas tabela <../raw-data/participants.csv> e  <../raw-data/fss.csv>  fiquem como exemplificadas embaixo.
+
+  nome | email | ... | `cenario` 
+  -----|-------|-----|----------
+  P01 | p01e | ... | gamificado
+  P02 | p02e | ... | não gamificado
+  P03 | p03e | ... | gamificado
+  P04 | p04e | ... | não gamificado
+  ... | ...| ...  | ... | ... 
 
 
-### Pacote digest e funções básicas de manipulação de dados (se você empregar o software R)
+  nome | nascimento | email | ... | atividade | `dimensao1` | `dimensao2` | ... |  `dimensao9` | `media` | `Q1` | `Q2` | ... | `Q36`  
+  -----|------------|-------|-----|-----------|-------------|-------------|-----|--------------|---------|------|------|-----|------
+  P01 | 02-04-1999 | p01e | ... | lições de matemática | 1.25 | 4.20 | ... | 2.33 | 4.23 | 2 | 4 | ... | 5 
+  P02 | 12-01-1995 | p02e | ... | lições de matemática | 2.45 | 3.45 | ... | 3.25 | 1.23 | 3 | 2 | ... | 2 
+  P03 | 31-03-1984 | p03e | ... |  lições de matemática | 4.20 | 2.65 | ... | 1.25 | 2.25 | 1 | 5 | ... | 1 
+  P04 | 02-04-1973 | p04e | ... |  lições de matemática | 3.75 | 1.55 | ... | 1.35 | 2.45 | 5 | 1 | ... | 2 
+  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
 
-Para a anonimição dos dados empregando o R software, vamos utilizar o pacote `digest` e também os pacotes `readr` e `dplyr` que serão utilizados respetivamente para leitura de arquivos CVS e manipulação de tabelas _data.frame_
+
+
+## Como é feita a anonimização de dados empregando o pacote digest
+
+Recomendamos empregar a anonimização usando o pacote `digest` do R software quando você tem mais de `n > 100` participantes no seu experimento. 
+Além do pacote `digest` e também necessario os pacotes `readr` e `dplyr` utilizados respetivamente para leitura de arquivos CVS e manipulação de tabelas.
 
 ```r
 wants <- c('digest', 'readr', 'dplyr')           # definir pacotes necessários
@@ -221,8 +246,6 @@ library(readr)      # carregar funçoes para leitura de arquivos CVS
 library(digest)     # carregar funçoes para anonimizar dados
 library(dplyr)      # carregar funçoes para manipular data.frames
 ```
-
-## Como é feita a anonimização de dados empregando o pacote digest
 
 Os dois passos fundamentais para efetuar a anonimização dos dados são:
 1. Definir a tabela anonimizada dos participantes e sua distribuição entre cenários gamificados e não gamificados
