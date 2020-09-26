@@ -3,8 +3,10 @@
 Está primeira etapa do análises estátisco é necessária para identificar e remover dados sensíveis da coleta de dados durante seu estudo empírico.
 Por dados sensíveis, nos referimos aos dados indicados no art. 5º, inciso I, da "**Lei Geral de Proteção de Dados Pessoais**" (LGPD ou LGPDP), Lei nº 13.709/2018. Isso é dados que permitem a identificação pessoal dos participantes como email, nome e sobrenome que podem levar à identificação de uma pessoa. Esses dados devem ser considerados e tratados como dados sensíveis.
 
-A anonimização de dados pode ser feita em R ou também em qualquer outro programa de planilha eletrônica (excel, spreadsheet).
+A anonimização de dados pode ser feita em R ou também em qualquer outro programa de planilha eletrônica (excel, googlesheet).
 Simplesmente preste atenção ao método e processo detalhado aqui.
+
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
 
 **Conteúdo**
 * [Pré-requisitos: Tabelas com dados dos experimentos](#pré-requisitos-tabelas-com-dados-dos-experimentos)
@@ -46,7 +48,7 @@ Baixar as respostas do questionario de predisposição ao fluxo (DFS) do site [h
   Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lições de matemática | 3.75 | 1.55 | ... | 1.35 | 2.45 | 5 | 1 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
 
-Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `media` apresentam a média da predisposição ao fluxo, média dos valores das `dimensao1` até `dimensao9`
@@ -73,7 +75,7 @@ Baixar as respostas do questionario de experiência de fluxo (FSS) do site [http
   Ellie-May Cervantes | 02-04-1973 | eliane@yahoo.com | ... |  lição da última semana | 4.25 | 1.45 | ... | 1.35 | 2.45 | 2 | 4 | ... | 2 
   ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... |  ... | ...
 
-Para indicar os valores das dimensões/componentes do fluxo, você deve usar ponto "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores das colunas `nome`, `nascimento` e `email` apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `media` apresentam a média da experiência ao fluxo, média dos valores das `dimensao1` até `dimensao9`
@@ -100,7 +102,7 @@ e copiar ele na pasta "raw-data" do projeto com o nome <../raw-data/survey-0-qpj
 |  6/16/20 13:23       | Albert Silva | Johnson | albert.silva@hotmail.com | 3 | ... | Não sei ao certo |  
 | ... | ... | ... | ... | ... | ... | ... |
 
-[Para indicar os niveis de preferência por cada um dos componentes realização, social e imersão, você deve usar ponto "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics) 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
      
 * Os valores da coluna `realizacao` apresentam a média da preferência de cada participante pelo componentes de _realização_,
   média dos valores nos itens: `ItemAcom0`, `ItemAcom3`, `ItemAcom5`, `ItemAcom6`, `ItemAcom8`, `ItemAcom9` e `ItemAAva2` 
@@ -162,7 +164,7 @@ Estabelecer a tabela com informação dos resultado da provinha durante o pré-t
 
 Além de definir as informações que permitiram identificar os respondentes da provinha,
 o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste. 
-Para indicar as notas da provinha de conhecimento no pré-teste usar ponto "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
 * Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
 * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pré-teste na provinha de conhecimento.
@@ -181,7 +183,7 @@ Estabelecer a tabela com informação dos resultado da provinha durante o pós-t
 
 Além de definir as informações que permitiram identificar os respondentes da provinha,
 o mais importante aqui é definir adequadamente a **nota** de cada participante durante o pré-teste.
-Para indicar as notas da provinha de conhecimento no pós-teste usar ponto "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
 
 * Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
 * Os valores da coluna `nota` apresentam a nota obtida pelos participantes durante o pós-teste na provinha de conhecimento.
@@ -200,7 +202,7 @@ Estabelecer a tabela com informação de dados comportamentais de engajamento do
  | Ellie-May Cervantes | eliane@yahoo.com | ... | 225 | 3200 | 147 | 233 | ... | 253 | 
  | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 
-Para valores númericos decimais, usar "." como separador decimal. 
+[Para valores númericos decimais, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores das colunas `nome`, `email` entre outros apresentam dados para identificação dos participantes no estudo.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
