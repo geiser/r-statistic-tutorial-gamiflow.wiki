@@ -3,7 +3,7 @@
 Seja bem-vindo ao tutorial de **análises estatistica** em R para pesquisas de gamificação na educação com o framework **Gamiflow**.
 Prévio a seguir com o tutorial, recomendamos assistir o [material de apoio](material-de-apoio), para ter alguma familiaridade básica com R e análises estatística<sup>[[1](#references)]</sup>.
 
-- Instalar o software (https://github.com/geiser/r-statistic-tutorial-gamiflow#instalar-a-aplicação)
+* Instalar o software: https://github.com/geiser/r-statistic-tutorial-gamiflow#instalar-a-aplicação
 
 **Conteúdo**
 * 1ra Etapa: Tratamento prévio dos dados
