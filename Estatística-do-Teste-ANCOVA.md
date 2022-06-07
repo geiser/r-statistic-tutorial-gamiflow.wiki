@@ -26,18 +26,18 @@ Vamos empregar o seguinte exemplo para ajudar você a entender como preparar seu
 
 Assim, para conduzir um teste ANCOVA em rshiny-statistics deverá ser preparadada uma tabela no excel ou no google spreadsheet com no mínimo os dados seguintes: 
 
-| UserID | cenario| media.fss | media.dfs |
-|:-------|:-------:|:--------:|:---------:|
-| P01 | não gamificado | 3.23 | 1.23 |
-| P02 | gamificado      | 2.24 | 1.12 |
-| P03 | não gamificado      | 1.23 | 1.00 |
-| ... | ...           | ... | ... |
-| P98 | gamificado | 3.34 | 1.23 |
+| UserID | cenario| media.dsf | dfs.i1 | dfs.i2 | ... | dfs.i9 | media.fss | fss.i1 | fss.i2 | ... | fss.i9 |
+|:-------|:-------|----------:|:------:|:------:|-----|:------:|----------:|:------:|:------:|-----|:------:|
+| P01 | não gamificado | 3.23 |    2   |    1   | ... |    3   |  2.31     |   2    |   4    | ... |   1    |
+| P02 | gamificado     | 2.24 |    3   |    1   | ... |    2   |  3.43     |   1    |   2    | ... |   3    |
+| P03 | não gamificado | 1.23 |    5   |    4   | ... |    2   |  2.00     |   5    |   3    | ... |   2    |
+| ... | ...            |  ... |   ...  |   ...  | ... |   ...  |  ...      |  ...   |  ...   | ... | ...    |
+| P98 | gamificado     | 3.34 |    1   |    3   | ... |    2   |  4.00     |   3    |   5    | ... |   1    |
 
-* A columna com o identificador do participante (e.g. `UserID` é a columna com o identificador do participante)
-* A columna com informação da variável independente entre sujeitos que define as duas condições a serem avaliadas (e.g. `cenario` é a columna com informação da variável independente que indica se o respondente participou do cenário gamificado ou não)
-* A columna com informação da variável dependente onde é indicado valor mesurado para cada participante (e.g. a `media.fss` da experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
-* A columna com informação da covariável onde é indicado valor mesurado para cada participante (e.g. a `media.dfs` da predisposição na experiência de fluxo mesurada para cada participante do cenário gamificado ou não)
+* **UserID**: A columna com o identificador do participante.
+* **cenário**: A columna com informação da variavel independente entre sujeitos que define as duas condições a serem avaliadas (e.g. cenário gamificado ou não-gamificado)
+* **media.dfs**: A columna com informação da covariável. Isso é o valor mesurado para cada participante antes da condução do estudo (e.g. a predisposição do estado de fluxo). O valor dessa informação é a média das respostas de cada participante coletadas nas columnas (dfs.i1 até dfs.i9).
+* **media.fss**: A columna com informação da covariável. Isso é o valor mesurado para cada participante finalizada a condução do estudo (e.g. o estado de fluxo). O valor dessa informação é a média das respostas de cada participante coletadas nas columnas (fss.i1 até fss.i9) - respostas as.
 
 
 ## Como efetuar o teste ANCOVA em rshiny-statistics
