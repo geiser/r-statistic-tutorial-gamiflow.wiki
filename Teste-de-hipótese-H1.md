@@ -13,7 +13,7 @@ Tabela de predisposição na experiência de fluxo (DFS) e experiência de fluxo
  | 5003fb | não gamificado |  2.00 |       2  | ... |         2 |  1.33 |        5 | ... | 1 |
  |   ...  |  ...           |  ...  |      ... | ... |       ... |   ... |      ... | ... | ... | 
 
-[Para valores númericos decimais nas dimensões/componentes da experiência de fluxo, usar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
+[Para valores númericos empregar "." como separador decimal](Formatação-de-números,-datas-e-moedas-para-rshiny-statistics)
   
   * Os valores da coluna `UserID` correspondem com o identificador único dos participantes.
   * Os valores da coluna `cenario` indicam os cenários (gamificados ou não) ao qual foi atribuido cada participante
