@@ -1,7 +1,7 @@
 
 ## Passo 1: Preparação dos dados 
 
-Tabela de predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo a seguir) 
+Elabore a tabela de dados da predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (como mostrado no exemplo a seguir). Tabela completa disponível em [https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/raw-data/data-for-evaluation-flow.csv](https://github.com/geiser/r-statistic-tutorial-gamiflow/blob/master/raw-data/data-for-evaluation-flow.csv) 
 
  | ID | cenario | `realizacao` | Acom0 | Acom5 | Acom9 | AAva2 | Acom3 | Acom8 | Acom6 | `social` | Ssoc6 | Ssoc7 | Ssoc8 | Srel1 | Stra2 | Srel0 | Srel9 | `imersao` | Icus3 | Icus1 | Irol8 | Icus0 | Icus9 | `dfs` | dfs.i1 | dfs.i2 | dfs.i3 | dfs.i4 | dfs.i5 | dfs.i6 | dfs.i7 | dfs.i8 | dfs.i9 | `fss` | fss.i1 | fss.i2 | fss.i3 | fss.i4 | fss.i5 | fss.i6 | fss.i7 | fss.i8 | fss.i9 |
  |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
