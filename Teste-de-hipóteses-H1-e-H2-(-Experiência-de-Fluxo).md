@@ -1,6 +1,4 @@
 
-* **Hipótese Nula (H<sub>null</sub>)**: Não há diferença significativa na experiência de fluxo dos participantes no “cenários de aprendizagem com diferentes design gamificados” (grupo de tratamentos) e no “cenário sem gamificação” (grupo controle)
-
 ## Passo 1: Preparação dos dados para efetuar a avaliação das hipóteses nula H1 e H2
 
 Tabela de predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo a seguir) 
