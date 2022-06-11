@@ -1,5 +1,5 @@
 
-## Passo 1: Preparação dos dados para efetuar a avaliação das hipóteses nula H1 e H2
+## Passo 1: Preparação dos dados 
 
 Tabela de predisposição na experiência de fluxo (DFS) e experiência de fluxo (FSS) (exemplo a seguir) 
 
